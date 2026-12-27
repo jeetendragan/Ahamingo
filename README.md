@@ -40,7 +40,11 @@ You can use Claude instead of a model on your Mac, with your own [Claude API key
 
 ## Install
 
-For now you build it yourself, with Apple's Command Line Tools 26 or later (`xcode-select --install`):
+1. Download `Ahamingo.zip` from the [latest release](https://github.com/jeetendragan/Ahamingo/releases/latest), open it, and move **Ahamingo** to your Applications folder. The download is for Macs with Apple silicon.
+2. Open it. macOS says it can't check the app, because Ahamingo isn't registered with Apple yet. Click **Done**, not Move to Trash.
+3. Open **System Settings › Privacy & Security**, scroll down to the message about Ahamingo, click **Open Anyway** and confirm. The button is there for about an hour after you try to open the app, and you do this once.
+
+If you'd rather not, build it yourself with Apple's Command Line Tools 26 or later (`xcode-select --install`):
 
 ```bash
 git clone https://github.com/jeetendragan/Ahamingo.git
@@ -48,7 +52,7 @@ cd Ahamingo
 ./build.sh && open "/Applications/Ahamingo.app"
 ```
 
-The welcome tour then sets everything up:
+The first time it opens, a welcome tour sets everything up:
 
 1. **Accessibility** lets Ahamingo read the text under your pointer. It's required.
 2. **Screen Recording** helps with PDFs, images and Chrome. It's optional, and so is **Microphone**, for spoken questions.
