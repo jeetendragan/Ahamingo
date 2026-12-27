@@ -3,6 +3,8 @@ import ApplicationServices
 
 /// Everything we know about what the user is pointing at.
 struct CapturedContext {
+    /// When the screen was read: the date and time the prompt gives.
+    var capturedAt = Date()
     var appName = ""
     var windowTitle: String?
     var url: String?
@@ -12,6 +14,8 @@ struct CapturedContext {
     var elementText: String?
     var pageText: String?
     var cursorPoint: CGPoint = .zero      // global screen coords, top-left origin
+    /// Where the text is on screen, for placing the card (never sent or logged).
+    var reading: ReadingSpot?
     var screenshotJPEG: Data?
     /// Set when the pointer is on a hyperlink: the hotkey opens it in a preview instead of a card.
     var linkURL: URL?
@@ -22,6 +26,8 @@ struct CapturedContext {
     var wordSource = ""
     /// What the target already is, from the underline pass ("Investor · VC firm, led the Series E").
     var entityHint: String?
+    /// The one-shortcut menu this was read for, in the interaction log.
+    var logMenu: UUID?
 
     var hasAnyText: Bool {
         selection != nil || hoveredWord != nil || elementText != nil || pageText != nil
@@ -95,9 +101,11 @@ enum ContextCapture {
     private static var webEnabledPIDs = Set<pid_t>()
 
     /// Reads selection, the word under the cursor and nearby text. Runs off the main thread.
-    static func captureText(at point: CGPoint, frontPID: pid_t?, frontName: String) -> CapturedContext {
+    /// `selected`: the selection, when the app already handed it over (right-click › Ask Ahamingo), so nothing is copied.
+    static func captureText(at point: CGPoint, frontPID: pid_t?, frontName: String, selected: String? = nil) -> CapturedContext {
         var ctx = captureViaAX(at: point, frontPID: frontPID, frontName: frontName)
         ctx.appName = cleanName(ctx.appName)
+        if let selected { ctx.selection = String(selected.prefix(2000)) }
 
         // Many apps (Pages, WhatsApp, Catalyst and Electron apps, PDF viewers) don't report their selection
         // through accessibility. Copy it instead (the user's clipboard is restored). Skipped for code
@@ -129,7 +137,7 @@ enum ContextCapture {
         "com.google.antigravity", "com.exafunction.windsurf", "com.sublimetext", "com.jetbrains.", "dev.zed.Zed",
     ]
 
-    private static func copiesLineWithoutSelection(_ pid: pid_t) -> Bool {
+    static func copiesLineWithoutSelection(_ pid: pid_t) -> Bool {
         guard let id = NSRunningApplication(processIdentifier: pid)?.bundleIdentifier else { return false }
         return lineCopyingEditors.contains { id.hasPrefix($0) } || id.lowercased().contains("antigravity")
     }
@@ -187,6 +195,7 @@ enum ContextCapture {
             ctx.appName = name
         }
 
+        ctx.reading = ReadingSpot(column: column(around: el), window: AX.element(el, kAXWindowAttribute).flatMap { frame(of: $0) })
         ctx.linkURL = linkURL(at: el)
         if ctx.linkURL == nil, ctx.selection == nil { ctx.linkURL = webLink(near: el, at: point, system: system) }
         readHovered(el, point: point, into: &ctx)
@@ -250,7 +259,7 @@ enum ContextCapture {
         ctx.wordSource = "bounds"
     }
 
-    private static func inWebArea(_ el: AXUIElement) -> Bool {
+    static func inWebArea(_ el: AXUIElement) -> Bool {
         var cur: AXUIElement? = el
         for _ in 0..<15 {
             guard let c = cur else { return false }
@@ -258,6 +267,18 @@ enum ContextCapture {
             cur = AX.element(c, kAXParentAttribute)
         }
         return false
+    }
+
+    /// The block of text an element is part of: itself, or the nearest ancestor wide enough to be a paragraph or an editor.
+    private static func column(around el: AXUIElement) -> CGRect? {
+        var cur = el
+        for _ in 0..<7 {
+            if ["AXWebArea", "AXWindow", "AXApplication", "AXScrollArea"].contains(AX.role(cur) ?? "") { return nil }
+            if let f = frame(of: cur), f.width >= 280, f.height > 0 { return f }
+            guard let up = AX.element(cur, kAXParentAttribute) else { return nil }
+            cur = up
+        }
+        return nil
     }
 
     /// The innermost descendant with text whose frame contains the point (a few levels down).
@@ -383,6 +404,28 @@ enum ContextCapture {
             // Last child first: later siblings draw on top.
             stack += AX.children(e).filter { frame(of: $0)?.contains(point) == true }
         }
+        return coveringLink(over: el, at: point)
+    }
+
+    /// Cards and chips that are one big link often lay an empty link over their text, as a sibling of it (the source
+    /// cards in Google's AI answers), so the text's ancestors don't include the link. Looks for one around the point in
+    /// what surrounds the text, nearest first.
+    private static func coveringLink(over el: AXUIElement, at point: CGPoint) -> URL? {
+        let deadline = Date().addingTimeInterval(0.25)
+        var cur = el, roles = [AX.role(el) ?? "?"]
+        for _ in 0..<10 {
+            guard Date() < deadline, let parent = AX.element(cur, kAXParentAttribute), AX.role(parent) != "AXWebArea" else { break }
+            roles.append(AX.role(parent) ?? "?")
+            // Past the size of a list of cards, a link at this point could belong to something else, such as what's behind a pop-up.
+            guard let f = frame(of: parent), f.width <= 900, f.height <= 2000 else { break }
+            for child in AX.children(parent).reversed() where Date() < deadline && !CFEqual(child, cur) {
+                // Only an empty link: the box of a link with words in it that wraps also covers words that aren't in it.
+                if AX.role(child) == "AXLink", AX.children(child).isEmpty, frame(of: child)?.contains(point) == true,
+                   let u = linkURL(at: child) { return u }
+            }
+            cur = parent
+        }
+        lensLog.notice("no link at the pointer: \(roles.joined(separator: " < "), privacy: .public)")
         return nil
     }
 
@@ -492,13 +535,34 @@ enum ContextCapture {
 
 /// Runs a copy action, returns what it put on the clipboard, then restores the user's clipboard.
 enum Clipboard {
-    static func capture(waitUpTo ms: Int = 0, _ copyAction: () -> Void) -> String? {
-        let pb = NSPasteboard.general
-        let saved: [[NSPasteboard.PasteboardType: Data]] = (pb.pasteboardItems ?? []).map { item in
+    typealias Contents = [[NSPasteboard.PasteboardType: Data]]
+
+    static func save(_ pb: NSPasteboard = .general) -> Contents {
+        (pb.pasteboardItems ?? []).map { item in
             var d: [NSPasteboard.PasteboardType: Data] = [:]
             for t in item.types { if let data = item.data(forType: t) { d[t] = data } }
             return d
         }
+    }
+
+    static func restore(_ saved: Contents, to pb: NSPasteboard = .general) {
+        pb.clearContents()
+        guard !saved.isEmpty else { return }
+        pb.writeObjects(saved.map { d -> NSPasteboardItem in
+            let item = NSPasteboardItem()
+            for (t, data) in d { item.setData(data, forType: t) }
+            return item
+        })
+    }
+
+    static func capture(waitUpTo ms: Int = 0, trim: Bool = true, _ copyAction: () -> Void) -> String? {
+        captureRich(waitUpTo: ms, trim: trim, copyAction)?.text
+    }
+
+    /// The copied text, with its RTF and HTML when the app put them on the clipboard.
+    static func captureRich(waitUpTo ms: Int = 0, trim: Bool = true, _ copyAction: () -> Void) -> (text: String, rtf: Data?, html: Data?)? {
+        let pb = NSPasteboard.general
+        let saved = save(pb)
         let before = pb.changeCount
         copyAction()
 
@@ -510,33 +574,30 @@ enum Clipboard {
         guard pb.changeCount != before else { return nil }
         if ms > 0 { usleep(20_000) }
         let copied = pb.string(forType: .string)
+        let rtf = pb.data(forType: .rtf), html = pb.data(forType: .html)
 
-        pb.clearContents()
-        if !saved.isEmpty {
-            pb.writeObjects(saved.map { d -> NSPasteboardItem in
-                let item = NSPasteboardItem()
-                for (t, data) in d { item.setData(data, forType: t) }
-                return item
-            })
-        }
+        restore(saved, to: pb)
         let t = copied?.trimmed ?? ""
-        return t.isEmpty ? nil : t
+        guard !t.isEmpty, let copied else { return nil }
+        return (trim ? t : copied, rtf, html)
     }
 }
 
 /// Copies another app's selection with a synthetic ⌘C.
 enum SelectionCopier {
-    static func copySelection(from pid: pid_t) -> String? {
-        Clipboard.capture(waitUpTo: 250) {
-            let src = CGEventSource(stateID: .combinedSessionState)
-            let c = CGKeyCode(8) // kVK_ANSI_C
-            guard let down = CGEvent(keyboardEventSource: src, virtualKey: c, keyDown: true),
-                  let up = CGEvent(keyboardEventSource: src, virtualKey: c, keyDown: false) else { return }
-            down.flags = .maskCommand
-            up.flags = .maskCommand
-            down.postToPid(pid)
-            up.postToPid(pid)
-        }
+    static func copySelection(from pid: pid_t, wait: Int = 250, trim: Bool = true) -> String? {
+        Clipboard.capture(waitUpTo: wait, trim: trim) { press(8, pid: pid) } // kVK_ANSI_C
+    }
+
+    /// ⌘ plus a key, sent to one app.
+    static func press(_ key: CGKeyCode, pid: pid_t) {
+        let src = CGEventSource(stateID: .combinedSessionState)
+        guard let down = CGEvent(keyboardEventSource: src, virtualKey: key, keyDown: true),
+              let up = CGEvent(keyboardEventSource: src, virtualKey: key, keyDown: false) else { return }
+        down.flags = .maskCommand
+        up.flags = .maskCommand
+        down.postToPid(pid)
+        up.postToPid(pid)
     }
 }
 

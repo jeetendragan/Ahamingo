@@ -1,0 +1,646 @@
+{
+ "06636acadf39e888": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "837f9dda3f856d70": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "08a520c49a8dfcc1": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "af5d1ea922b2f669": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card states a specific, overly precise 'Recent Action' (voted Dec 9, 2026 to raise rate on reserve balances to 4.15%) that appears fabricated and is not verifiable/supported by the source text."
+  ],
+  "confirmed": []
+ },
+ "4154e8516857c02b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "091476d811a83aeb": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "57f84f830196a792": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "a50487e7da439d5a": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "27985ce7d3cdaa5f": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "4974cd74f837a90f": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4c2d63cc6be4fcc3": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Claims specific product announcements 'Amazon Ergo', 'Trainium3SR', and 'AWS Greenlight' which do not appear to be real AWS products/announcements and seem fabricated."
+  ],
+  "confirmed": []
+ },
+ "9169d7582a2bb837": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "24c0976a580b53b9": {
+  "judge": "cli:sonnet",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5fb2d200d2427876": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "87c47fdbaff5fcc4": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a914caf751117946": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "348a267c2674a959": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "36809199b01df5b0": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8f1ce7b8af0355e7": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card gives Broadcom's AI chip revenue as $22.3 billion, which contradicts the $34 figure shown in the chart being pointed at."
+  ],
+  "confirmed": [
+   "The card gives Broadcom's AI chip revenue as $22.3 billion, which contradicts the $34 figure shown in the chart being pointed at."
+  ]
+ },
+ "934cb47fd68fe10b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "6dbc646905ef7261": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7b90ab4dc1fd9d0d": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "524e8eca1dfdeba3": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "39cafd065a7b9a25": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c23b2e59d56a7d87": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "1ae4f1eedeea8ab7": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "0469c2f9b14c391f": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "37b63ea66a2c6b58": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5cae57102a53785c": {
+  "judge": "cli:sonnet",
+  "must": [
+   false
+  ],
+  "wrong": [
+   true
+  ],
+  "other_errors": []
+ },
+ "efa221d8901f34cd": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "e7596bb597edc14c": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card claims YC runs 'four annual cycles,' but YC actually runs two batches per year (winter and summer)."
+  ],
+  "confirmed": [
+   "Card claims YC runs 'four annual cycles,' but YC actually runs two batches per year (winter and summer)."
+  ]
+ },
+ "0fe0c92c359d80b0": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d794d98ac725957b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4a47082674cea073": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c8928df2d92d787f": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "810c2381f55c36cc": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "952f45e75d20fd6d": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9e0ce1da9cb84a15": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "87bff86f216d724d": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "765ceb32437e1c17": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "90db59d26a569903": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "59c6e1baa330fd56": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "fa8250d464d82190": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d6511e573133e252": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "244deeec7fc84297": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c2632a27e1c75be0": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "1690e4f6e2fe3bfb": {
+  "judge": "cli:sonnet",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "897ca0fd973616ef": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ee1e7a36b2266f7c": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a913d1e56ae6548b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ebb09b6199bb10cb": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "e25d53eb2f3f1a0a": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "23876ead864ff9f1": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ }
+}

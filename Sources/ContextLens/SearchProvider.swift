@@ -7,6 +7,58 @@ struct SearchHit {
     let title: String
     let url: String
     let text: String
+    /// Found by Wikipedia because the chosen search didn't work.
+    var fallback = false
+}
+
+/// Recent results by provider and words, so a follow-up, a repeated lookup or the ratings search on a card opened
+/// again doesn't search the same words twice (searches take 0.3 s to 3 s, and public engines block a Mac that searches
+/// too often). In memory only, for 30 minutes, since results go stale; news moves faster than that only rarely.
+/// Speed tests (LAT_SEARCH_CACHE=<file>) keep them on disk for good, so runs compare the same results.
+enum SearchCache {
+    private static let lock = NSLock()
+    nonisolated(unsafe) private static var kept: [String: (hits: [SearchHit], at: Date)] = [:]
+    nonisolated(unsafe) private static var loaded = false
+    private static let file = ProcessInfo.processInfo.environment["LAT_SEARCH_CACHE"].map { URL(fileURLWithPath: $0) }
+    static let lifetime: TimeInterval = 30 * 60
+    nonisolated(unsafe) private static var restUntil: [SearchProvider: Date] = [:]
+    static func rest(_ p: SearchProvider) { lock.withLock { restUntil[p] = Date().addingTimeInterval(10 * 60) } }
+    static func resting(_ p: SearchProvider) -> Bool { lock.withLock { (restUntil[p] ?? .distantPast) > Date() } }
+
+    private static func key(_ p: SearchProvider, _ q: String) -> String {
+        p.rawValue + "|" + q.lowercased().split(whereSeparator: \.isWhitespace).joined(separator: " ")
+    }
+
+    static func hits(_ p: SearchProvider, _ q: String) -> [SearchHit]? {
+        lock.withLock {
+            loadOnce()
+            guard let k = kept[key(p, q)], file != nil || Date().timeIntervalSince(k.at) < lifetime else { return nil }
+            return k.hits
+        }
+    }
+
+    static func keep(_ hits: [SearchHit], _ p: SearchProvider, _ q: String) {
+        lock.withLock {
+            kept[key(p, q)] = (hits, Date())
+            if file == nil, kept.count > 200 {   // the oldest go first
+                for (k, _) in kept.sorted(by: { $0.value.at < $1.value.at }).prefix(kept.count - 200) { kept[k] = nil }
+            }
+            save()
+        }
+    }
+
+    private static func loadOnce() {
+        guard !loaded, let file else { return }
+        loaded = true
+        let d = (try? JSONSerialization.jsonObject(with: Data(contentsOf: file))) as? [String: [[String: String]]] ?? [:]
+        for (k, v) in d { kept[k] = (v.map { SearchHit(title: $0["title"] ?? "", url: $0["url"] ?? "", text: $0["text"] ?? "") }, Date()) }
+    }
+
+    private static func save() {
+        guard let file else { return }
+        let d = kept.mapValues { $0.hits.map { ["title": $0.title, "url": $0.url, "text": $0.text] } }
+        try? JSONSerialization.data(withJSONObject: d).write(to: file, options: .atomic)
+    }
 }
 
 /// Where open source models search, chosen in Settings › AI.
@@ -40,13 +92,20 @@ enum SearchProvider: String, CaseIterable, Identifiable {
 
     /// Searches, falling back to Wikipedia when the service is down, refuses, or finds nothing.
     func hits(for query: String) async -> [SearchHit] {
+        if let known = SearchCache.hits(self, query) { return known }
+        // A provider that just answered with nothing because its engines refuse us is skipped for a while, rather than
+        // waiting for it again on every search.
+        if self != .wikipedia, SearchCache.resting(self) {
+            return ((try? await Wikipedia.search(query)) ?? []).map { var h = $0; h.fallback = true; return h }
+        }
         do {
             let found = try await search(query)
-            if !found.isEmpty { return found }
+            if !found.isEmpty { SearchCache.keep(found, self, query); return found }
         } catch {
             lensLog.notice("search: \(rawValue, privacy: .public) failed: \(error.localizedDescription, privacy: .public)")
         }
-        return self == .wikipedia ? [] : (try? await Wikipedia.search(query)) ?? []
+        guard self != .wikipedia else { return [] }
+        return ((try? await Wikipedia.search(query)) ?? []).map { var h = $0; h.fallback = true; return h }
     }
 
     func search(_ query: String) async throws -> [SearchHit] {
@@ -58,7 +117,13 @@ enum SearchProvider: String, CaseIterable, Identifiable {
         let status = (response as? HTTPURLResponse)?.statusCode ?? 0
         guard status == 200 else { throw ClaudeError(message: Self.explain(status, self), status: status) }
         guard let json = try? JSONSerialization.jsonObject(with: data) else {
-            throw ClaudeError(message: "The answer wasn't JSON, so there's nothing Context Lens can read.")
+            throw ClaudeError(message: "The answer wasn't JSON, so there's nothing Ahamingo can read.")
+        }
+        // SearXNG says so when its engines time out or are blocked ("too many requests"): rest it if nothing came back.
+        if self == .searxng, let d = json as? [String: Any], (d["results"] as? [Any])?.isEmpty ?? true,
+           let down = d["unresponsive_engines"] as? [Any], !down.isEmpty {
+            SearchCache.rest(self)
+            lensLog.notice("search: searxng engines not answering (\(down.count)), using Wikipedia for 10 minutes")
         }
         guard let hits = SearchResults.find(in: json) else {
             throw ClaudeError(message: "It answered, but there was no list of results with titles and links in it.")
@@ -195,29 +260,21 @@ enum SearchResults {
     }
 }
 
-/// Search API keys, in ~/Library/Application Support/Context Lens/search-keys.json, readable only by the user.
-/// A file rather than the Keychain, like the Claude key (see AppSettings): the Keychain would ask again after every rebuild.
+/// Search API keys, one JSON object in the Keychain (KeyVault).
 enum SearchKeys {
-    private static var file: URL {
-        FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Library/Application Support/Context Lens/search-keys.json")
-    }
     private static func all() -> [String: String] {
-        (try? JSONDecoder().decode([String: String].self, from: Data(contentsOf: file))) ?? [:]
+        KeyVault.shared.read(.search).flatMap { try? JSONDecoder().decode([String: String].self, from: $0) } ?? [:]
     }
     static func get(_ p: SearchProvider) -> String { all()[p.rawValue] ?? "" }
     static func set(_ key: String, for p: SearchProvider) throws {
         var keys = all()
+        guard (keys[p.rawValue] ?? "") != key.trimmed else { return }
         keys[p.rawValue] = key.trimmed.isEmpty ? nil : key.trimmed
-        let fm = FileManager.default
-        try fm.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
-        // Created private, so the keys are never readable by others even for a moment.
-        if !fm.fileExists(atPath: file.path) { fm.createFile(atPath: file.path, contents: nil, attributes: [.posixPermissions: 0o600]) }
-        try JSONEncoder().encode(keys).write(to: file)
-        try fm.setAttributes([.posixPermissions: 0o600], ofItemAtPath: file.path)
+        try KeyVault.shared.write(.search, keys.isEmpty ? nil : JSONEncoder().encode(keys))
     }
 }
 
-/// A SearXNG server: the copy Scripts/setup-searxng.sh installed, which Context Lens starts when a lookup needs it and
+/// A SearXNG server: the copy Scripts/setup-searxng.sh installed, which Ahamingo starts when a lookup needs it and
 /// stops when it quits, or one the user runs elsewhere (defaults `searxngURL`). It must allow json under search › formats.
 enum SearXNG {
     static let home = FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Library/Application Support/Context Lens/searxng")
@@ -309,8 +366,8 @@ struct SearchSection: View {
         case .searxng:
             TextField("Address", text: $searxngURL, prompt: Text(SearXNG.ownAddress))
             note(SearXNG.isInstalled
-                 ? "Installed on this Mac. Context Lens starts it when a lookup needs it. Leave the address empty to use it."
-                 : "To install it on this Mac, run Scripts/setup-searxng.sh in the Context Lens source folder. Or enter the address of a server you already run.")
+                 ? "Installed on this Mac. Ahamingo starts it when a lookup needs it. Leave the address empty to use it."
+                 : "To install it on this Mac, run Scripts/setup-searxng.sh in the Ahamingo source folder. Or enter the address of a server you already run.")
         case .tavily:
             keyField("API key (optional)")
             note("Works without a key for light use. A free key raises the limit.")
@@ -321,7 +378,7 @@ struct SearchSection: View {
             TextField("Key header (optional)", text: $header, prompt: Text("X-API-Key, or Authorization"))
             keyField("API key")
             TextField("JSON to send (optional)", text: $bodyJSON, prompt: Text(#"{"query": "{query}"}"#))
-            note("Copy these from the search API's documentation. {query} is replaced with the search words, and {key} with your key. If the header is Authorization, type the key as \"Bearer your-key\". Fill in the JSON only if the API needs a POST. Context Lens finds the titles and links in the answer by itself.")
+            note("Copy these from the search API's documentation. {query} is replaced with the search words, and {key} with your key. If the header is Authorization, type the key as \"Bearer your-key\". Fill in the JSON only if the API needs a POST. Ahamingo finds the titles and links in the answer by itself.")
         }
         HStack {
             Button(testing ? "Testing…" : "Test") { test() }.disabled(testing)

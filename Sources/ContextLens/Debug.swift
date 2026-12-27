@@ -5,7 +5,8 @@ import Carbon.HIToolbox
 import ApplicationServices
 
 /// Test hooks for driving lookups from a script, without moving the pointer or pressing the hotkey.
-/// Off unless `defaults write com.jeet.ContextLens debugHooks -bool YES`.
+/// Only in test builds (`HOOKS=1 ./build.sh`): any program on the Mac can post these, and Ahamingo may see the screen. The normal
+/// build doesn't have them, so nothing can switch them on. Install the normal build again when done.
 ///
 /// Post the distributed notification "com.jeet.ContextLens.debug" whose object is a command line:
 ///   locate <bundle-id> <text>      write the screen point of <text> in that app's front window
@@ -27,13 +28,22 @@ import ApplicationServices
 ///   rec <x> <y> <w> <h> <bundle>   record the same thing to debug/rec.mp4 until "recstop"
 ///   ask <question>                 ask a follow-up on the top card
 ///   topcard                        the top card's frame (top-left coordinates)
-///   presskey <ms>                  press the shortcut for <ms> milliseconds (synthetic key events)
+///   edit <bundle-id>               open the edit bar on that app's selection; then editrun <instruction>, editapply, editclose
+///   asklookup <x> <y> [bundle]     like lookup, with the ask shortcut (card waits for a question)
+///   presskey <ms> [edit|ask]       press the shortcut for <ms> milliseconds (synthetic key events)
+///   tour <step> [words]            open the tour at that step, under the pointer, with [words] of its practice text selected
 /// Every command writes ~/Library/Application Support/Context Lens/debug/result.json when it is done.
 /// `Scripts/lens-debug.swift` wraps this.
 @MainActor
 enum DebugHarness {
     static let name = Notification.Name("com.jeet.ContextLens.debug")
-    static var enabled: Bool { UserDefaults.standard.bool(forKey: "debugHooks") }
+    static var enabled: Bool {
+        #if ACCHA_HOOKS
+        true
+        #else
+        false
+        #endif
+    }
 
     static var dir: URL {
         FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
@@ -42,11 +52,14 @@ enum DebugHarness {
 
     private static weak var lens: LensController?
     private static weak var highlighter: TermHighlighter?
+    private static weak var editor: EditController?
+    static weak var smart: SmartEntry?
 
-    static func install(lens: LensController, highlighter: TermHighlighter) {
+    static func install(lens: LensController, highlighter: TermHighlighter, editor: EditController) {
         guard enabled else { return }
         self.lens = lens
         self.highlighter = highlighter
+        self.editor = editor
         highlighter.onReport = { r, marks in reportHighlight(r, marks) }
         try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         DistributedNotificationCenter.default().addObserver(forName: name, object: nil, queue: .main) { note in
@@ -70,7 +83,7 @@ enum DebugHarness {
                 let r = DebugAX.locate(bundle: bundle, text: text, select: doSelect)
                 await MainActor.run { write(r) }
             }
-        case "lookup", "capture":
+        case "lookup", "capture", "asklookup":
             let rest = parts.count == 3 ? parts[2].split(separator: " ").map(String.init) : []
             guard parts.count == 3, let x = Double(parts[1]), let y = Double(rest[0]) else {
                 return write(["error": "usage: \(cmd) <x> <y> [bundle-id]"])
@@ -82,7 +95,7 @@ enum DebugHarness {
                     return write(["error": "covered", "at": owner ?? "nothing"])
                 }
             }
-            lens?.trigger(at: point, captureOnly: cmd == "capture", openSettings: {})
+            lens?.trigger(at: point, captureOnly: cmd == "capture", ask: cmd == "asklookup", openSettings: {})
         case "probe":
             guard parts.count == 3, let x = Double(parts[1]), let y = Double(parts[2]) else { return }
             Task.detached {
@@ -131,7 +144,7 @@ enum DebugHarness {
             lens?.closeTop()
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { write(["stack": lens?.stackSummary() ?? []]) }
         case "source", "presstab":
-            // source <bundle-id>: the window / tab Context Lens sees in front in that app, and its tabs.
+            // source <bundle-id>: the window / tab Ahamingo sees in front in that app, and its tabs.
             // presstab <bundle-id> <index>: switch to that tab (AXPress), then report the source.
             let rest = parts.dropFirst().joined(separator: " ").split(separator: " ").map(String.init)
             guard let bundle = rest.first,
@@ -215,6 +228,66 @@ enum DebugHarness {
                 let result = lines
                 await MainActor.run { write(["tree": result]) }
             }
+        case "edit":
+            // edit <bundle-id>: the edit shortcut, with that app in front.
+            // Or a process id, for a second copy of an app.
+            guard parts.count >= 2, let app = pid_t(parts[1]).flatMap({ NSRunningApplication(processIdentifier: $0) })
+                    ?? NSRunningApplication.runningApplications(withBundleIdentifier: parts[1]).first
+            else { return write(["error": "usage: edit <running bundle-id | pid>"]) }
+            Task {
+                await editor?.open(pid: app.processIdentifier)
+                write(editor?.debugState ?? [:])
+            }
+        case "editwhere":
+            // editwhere <pid>: where Ahamingo thinks that app's selection is, without opening the bar.
+            guard parts.count >= 2, let pid = pid_t(parts[1]) else { return write(["error": "usage: editwhere <pid>"]) }
+            Task.detached {
+                let t0 = Date(), read = EditCapture.read(pid: pid)
+                let t1 = Date()
+                guard case .success(let t) = read else { return await MainActor.run { write(["error": "\(read)"]) } }
+                let r = await EditCapture.locate(t, near: .zero)
+                let out: [String: Any] = ["text": t.text, "rich": t.rich?.tagged ?? "-", "how": "\(t.how)", "reported": t.rect.map { "\($0)" } ?? "-", "used": r.map { "\($0)" } ?? "-", "exact": t.rectIsExact,
+                                          "field": t.field.map { "\($0)" } ?? "-", "window": t.window.map { "\($0)" } ?? "-",
+                                          "readMs": Int(t1.timeIntervalSince(t0) * 1000), "locateMs": Int(Date().timeIntervalSince(t1) * 1000)]
+                await MainActor.run { write(out) }
+            }
+        case "editrun":
+            // editrun <instruction>: what typing it and pressing Return does; waits for the result.
+            let words = parts.dropFirst().joined(separator: " ")
+            Task {
+                editor?.vm?.run(instruction: words, label: EditPreset.ownName, id: "custom")
+                while editor?.vm?.phase == .working { try? await Task.sleep(for: .milliseconds(100)) }
+                write(editor?.debugState ?? [:])
+            }
+        case "editapply":
+            Task {
+                await editor?.apply()
+                write(editor?.debugState ?? [:])
+            }
+        case "editkey":
+            // editkey <key code> [cmd]: that key, sent to the edit bar only.
+            guard parts.count >= 2, let code = CGKeyCode(parts[1]), editor?.debugState["key"] as? Bool == true
+            else { return write(["error": "no edit bar with the keyboard"]) }
+            for down in [true, false] {
+                let e = CGEvent(keyboardEventSource: nil, virtualKey: code, keyDown: down)
+                e?.flags = parts.count == 3 ? .maskCommand : []
+                e?.postToPid(ProcessInfo.processInfo.processIdentifier)
+            }
+            Task {
+                try? await Task.sleep(for: .milliseconds(400))
+                while editor?.vm?.phase == .working { try? await Task.sleep(for: .milliseconds(100)) }
+                try? await Task.sleep(for: .milliseconds(1200))
+                write(editor?.debugState ?? [:])
+            }
+        case "undo":
+            // undo <bundle-id>: ⌘Z in that app, if it's in front.
+            guard parts.count >= 2, let app = NSWorkspace.shared.frontmostApplication, app.bundleIdentifier == parts[1]
+            else { return write(["error": "not in front"]) }
+            SelectionCopier.press(6, pid: app.processIdentifier)
+            write(["ok": true])
+        case "editclose":
+            editor?.close()
+            write(editor?.debugState ?? [:])
         case "closeall":
             lens?.closeAll()
             write(["ok": true])
@@ -361,10 +434,60 @@ enum DebugHarness {
         case "ask":
             lens?.debugTopCard()?.vm.ask(parts.dropFirst().joined(separator: " "))
             write(["ok": true])
+        case "smartkey":   // smartkey <char|down|esc|return>: a key into the one-shortcut menu, then its rows
+            guard let p = smart?.debugPanel, parts.count >= 2 else { return write(["error": "no menu"]) }
+            let ch = parts[1]
+            let code: UInt16 = ["down": 125, "up": 126, "esc": 53, "return": 36, "1": 18, "2": 19, "3": 20, "4": 21][ch] ?? 0
+            let chars = ["down": "", "up": "", "esc": "\u{1b}", "return": "\r"][ch] ?? ch
+            for type in [NSEvent.EventType.keyDown, .keyUp] {
+                if let e = NSEvent.keyEvent(with: type, location: .zero, modifierFlags: [], timestamp: ProcessInfo.processInfo.systemUptime,
+                                            windowNumber: p.windowNumber, context: nil, characters: chars, charactersIgnoringModifiers: chars,
+                                            isARepeat: false, keyCode: code) { NSApp.postEvent(e, atStart: false) }
+            }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { write(smart?.debugState ?? [:]) }
+        case "tour":
+            // tour <step> [words]: the tour at that step, centred on the pointer (so the shortcut reads its practice text
+            // without moving the pointer), the practice text focused, [words] selected.
+            guard parts.count >= 2, let step = TourStep.allCases.first(where: { "\($0)" == parts[1] }) else { return write(["error": "usage: tour <step> [words]"]) }
+            TourWindow.shared.window?.close()
+            TourWindow.shared.show(at: step)
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
+                guard let w = TourWindow.shared.window else { return write(["error": "no tour window"]) }
+                let m = NSEvent.mouseLocation
+                w.setFrameOrigin(NSPoint(x: m.x - w.frame.width / 2, y: m.y - w.frame.height / 2))
+                func all(_ v: NSView) -> [PracticeTextView] { ((v as? PracticeTextView).map { [$0] } ?? []) + v.subviews.flatMap(all) }
+                let words = parts.dropFirst(2).joined(separator: " ")
+                // The practice page has two boxes: the one holding the words.
+                let views = w.contentView.map(all) ?? []
+                guard let tv = views.first(where: { words.isEmpty || $0.string.contains(words) }) ?? views.first else { return write(["error": "no practice text"]) }
+                w.makeFirstResponder(tv)
+                if !words.isEmpty {
+                    let r = (tv.string as NSString).range(of: words)
+                    if r.location != NSNotFound { tv.setSelectedRange(r) }
+                }
+                write(["frame": NSStringFromRect(w.frame), "mouse": NSStringFromPoint(m), "onPractice": Tour.onPractice(m),
+                       "practiceIsKey": Tour.practiceIsKey, "selected": (tv.string as NSString).substring(with: tv.selectedRange())])
+            }
+        case "smartstate":
+            write(smart?.debugState ?? ["open": false])
+        case "cardkey":   // cardkey <char> [cmd]: a key press into the top card, through the event queue
+            guard let card = lens?.debugTopCard(), parts.count >= 2 else { return write(["error": "no card"]) }
+            let ch = parts[1].split(separator: " ").first.map(String.init) ?? ""
+            let cmd = parts.count > 2 || parts[1].contains("cmd")
+            let code: UInt16 = ["1": 18, "2": 19, "3": 20, "a": 0][ch] ?? 18
+            for type in [NSEvent.EventType.keyDown, .keyUp] {
+                if let e = NSEvent.keyEvent(with: type, location: .zero, modifierFlags: cmd ? .command : [], timestamp: ProcessInfo.processInfo.systemUptime,
+                                            windowNumber: card.panel.windowNumber, context: nil, characters: ch, charactersIgnoringModifiers: ch,
+                                            isARepeat: false, keyCode: code) { NSApp.postEvent(e, atStart: false) }
+            }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+                write(["draft": card.vm.draft, "question": card.vm.turns.first?.question ?? NSNull(), "choosing": card.vm.choosing,
+                       "mode": "\(card.vm.mode)", "key": card.panel.isKeyWindow])
+            }
         case "topcard":
             guard let card = lens?.debugTopCard() else { return write(["error": "no card"]) }
             let f = card.panel.frame, h = NSScreen.screens[0].frame.maxY
-            write(["frame": [f.minX, h - f.maxY, f.width, f.height], "working": card.vm.isWorking, "markdown": card.vm.copyText, "error": card.vm.error ?? NSNull()])
+            write(["frame": [f.minX, h - f.maxY, f.width, f.height], "working": card.vm.isWorking, "mode": "\(card.vm.mode)", "choosing": card.vm.choosing, "markdown": card.vm.copyText, "error": card.vm.error ?? NSNull()])
         case "appshot", "rec":
             let a = parts.dropFirst().joined(separator: " ").split(separator: " ").map(String.init)
             let n = a.prefix(4).compactMap(Double.init)
@@ -448,7 +571,9 @@ enum DebugHarness {
             write(["ok": true])
         case "presskey":
             let ms = parts.count >= 2 ? (Int(parts[1]) ?? 100) : 100
-            let sc = AppSettings.shared.shortcut
+            // presskey <ms> [edit|ask]
+            let sc = parts.count < 3 ? AppSettings.shared.shortcut
+                : parts[2] == "ask" ? AppSettings.shared.askShortcut : AppSettings.shared.editShortcut
             let src = CGEventSource(stateID: .hidSystemState)
             var flags = CGEventFlags()
             if sc.modifiers & UInt32(cmdKey) != 0 { flags.insert(.maskCommand) }

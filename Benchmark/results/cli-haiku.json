@@ -1,0 +1,1065 @@
+{
+  "model" : "cli:haiku",
+  "results" : [
+    {
+      "case" : "07aed3ba",
+      "date" : "2026-12-13",
+      "first" : 14.171026110649109,
+      "id" : "partial-name",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Morris Chang\n_Person · Founder and former CEO of TSMC_\n\nPioneered Taiwan's semiconductor industry and invented the \"foundry\" business model, allowing companies to design chips without manufacturing facilities. At 56, he founded TSMC in 1987 with Taiwanese government and Philips backing—a move most industry observers thought was doomed.\n\n- **Founded:** TSMC in 1987, transforming it into the world's largest semiconductor manufacturer\n- **Previous role:** Group VP of worldwide semiconductor business at Texas Instruments (1958–1983)\n- **Business innovation:** Created the foundry model—manufacturing chips designed by others, freeing designers from needing fabs\n- **Leadership:** CEO 1987–2005, chairman until 2018; now retired\n- **Legacy:** TSMC reached $1.7 trillion market cap by 2026, making him central to global chip supply\n\n**In this context:** He took the unconventional leap of building a chipmaker that would design nothing of its own—the exact model the article suggests seemed impossible at the time.\n\nSources:\n- [Morris Chang - Wikipedia](https://en.wikipedia.org/wiki/Morris_Chang)\n- [Morris Chang: Foundry Father - IEEE Spectrum](https://spectrum.ieee.org/morris-chang-foundry-father)\n- [Morris Chang at MIT News](https://news.mit.edu/2023/morris-chang-describes-secrets-semiconductor-success-1025)",
+      "total" : 16.005550026893616,
+      "usage" : {
+        "input" : 8958,
+        "output" : 765,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "3398d935",
+      "date" : "2026-12-13",
+      "first" : 17.24890398979187,
+      "id" : "company",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# ASML\n_Company · Dutch semiconductor equipment manufacturer, sole maker of EUV lithography machines_\n\nASML holds a monopoly on extreme ultraviolet (EUV) lithography equipment, the only machines capable of manufacturing the most advanced semiconductor chips. With surging AI chip demand, the company is ramping production toward 60 machines in 2026, making it indispensable to every chip maker.\n\n- **Market cap:** ~$500 billion (Europe's largest tech company)\n- **EUV monopoly:** 100% of global market for EUV lithography equipment\n- **2026 production:** Targeting 60 machines delivered; planning to raise to 80 by 2027\n- **Stock:** Trading around $1,313; up 36% in 2025, continuing gains in 2026\n- **Customer criticality:** Every advanced AI chip from TSMC, Samsung, and Intel depends on ASML machines\n\n**In this context:** TSMC's dependence on ASML illustrates a critical chokepoint in the global semiconductor supply chain.\n\nSources:\n- [ASML Wikipedia](https://en.wikipedia.org/wiki/ASML)\n- [Why Nvidia's AI boom needs Dutch chip equipment maker ASML – CNBC](https://www.cnbc.com/2026/01/29/-ai-boom-nvidia-asml-dutch-chip-equipment-maker-lithography-.html)\n- [ASML sells 16 advanced EUV machines in Q2 as AI chip demand drives record results](https://cryptobriefing.com/asml-euv-machines-q2-ai-chip-demand/)\n- [ASML aims to produce 60 EUV machines in 2026 – ITdaily](https://itdaily.com/news/business/asml-wil-60-euv-machines-produceren/)\n- [ASML Stock (ASML) Analysis: EUV Monopoly, Earnings & Forecast](https://techmarketbriefs.com/companies/asml/)",
+      "total" : 19.422803044319153,
+      "usage" : {
+        "input" : 9668,
+        "output" : 1149,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "18436b92",
+      "date" : "2026-12-13",
+      "first" : 13.76693594455719,
+      "id" : "jargon",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# CoWoS\n_Technology · Advanced wafer-level semiconductor packaging_\n\nA 2.5D packaging method where logic dies and HBM stacks are placed side-by-side on a silicon interposer, then mounted onto a substrate. It uses micro-bumps and through-silicon vias (TSVs) to enable the high-density interconnects needed for performance.\n\n- **Full name:** Chip-on-Wafer-on-Substrate\n- **Developed by:** TSMC (commercialized 2012)\n- **Key application:** AI accelerators—essential for NVIDIA's H100, B200 and similar chips\n- **Why it matters:** Shorter interconnects and lower power than conventional 2D packaging; critical bottleneck in AI chip supply\n- **In this context:** This is how modern HBM-based AI accelerators connect GPU logic to stacked memory for ultra-high bandwidth\n\nSources:\n- [Understanding CoWoS Packaging Technology - AnySilicon](https://anysilicon.com/cowos-package/)\n- [CoWoS Packaging Explained: Why H100 & B200 Need 2.5D](https://www.nextpcb.com/blog/cowos-packaging-h100-b200)\n- [CoWoS Explained — The Advanced Packaging Behind AI GPUs and HBM](https://semihub.io/en/blog/cowos-guide-1.html)",
+      "total" : 16.190133929252625,
+      "usage" : {
+        "input" : 8991,
+        "output" : 746,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "a6387a5e",
+      "date" : "2026-12-13",
+      "first" : 17.195512056350708,
+      "id" : "nickname",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Federal Reserve (the Fed)\n_Institution · U.S. central bank setting monetary policy_\n\nThe Fed just raised rates to 4.0–4.25% on December 9, contrary to earlier expectations of cuts. Bond yields fall when rate expectations shift lower, so this headline may be from earlier in the month when markets anticipated quicker cuts.\n\n- **What it is:** The U.S. central bank, run by a Board of Governors; controls interest rates and money supply to manage inflation and employment.\n- **Current policy:** Raised rates 25 basis points on December 9, 2026; projects another 50 basis points of hikes in 2027.\n- **Why it matters here:** Fed rate decisions directly drive bond prices—the signal of earlier cuts pushed yields down before the December meeting.\n\n**In this context:** The sentence likely refers to Fed signals made earlier in December, before the December 9 rate hike decision.\n\nSources:\n- [Fed's Interest Rate Decision: December 9, 2026](https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026)\n- [December Fed Meeting: Updates and Commentary](https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary)\n- [What the December 2026 Fed Dot Plot Means for Money Markets & Bonds](https://www.bondsavvy.com/fixed-income-investments-blog/fed-dot-plot)",
+      "total" : 18.987781047821045,
+      "usage" : {
+        "input" : 9009,
+        "output" : 890,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "d03ee466",
+      "date" : "2026-12-13",
+      "first" : 14.460847973823547,
+      "id" : "mercury-bank",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Mercury\n_Fintech · Free checking and payments for startups_\n\nFintech platform offering FDIC-insured business banking with no monthly fees and unlimited free domestic and international wires—a major draw for startups after SVB's collapse in 2023. Deposits protected up to $5M through partner banks.\n\n- **Free checking:** No monthly fees, minimum balance, or overdraft fees.\n- **Free wires:** Unlimited domestic and international transfers (1% fee for non-USD currency); domestic wires clear same business day.\n- **FDIC coverage:** Up to $5M protection via Insured Cash Sweep across Choice Financial and Evolve Bank & Trust.\n- **Launched:** 2019; now default for venture-backed startups post-SVB.\n\n**In this context:** The startup chose Mercury specifically for free wires after leaving SVB—a key operational cost savings.\n\nSources:\n- [Mercury Banking Review 2026 — Is It Right for Your Startup?](https://startupsavant.com/service-reviews/mercury-bank)\n- [Mercury Business Account: 2026 Review - NerdWallet](https://www.nerdwallet.com/business/banking/reviews/mercury-banking)\n- [Mercury Review 2026: Best Startup Business Bank Account](https://walletgrower.com/blog/mercury-bank-review-2026)",
+      "total" : 15.888017058372498,
+      "usage" : {
+        "input" : 8880,
+        "output" : 691,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "4d204977",
+      "date" : "2026-12-13",
+      "first" : 16.959794998168945,
+      "id" : "mercury-planet",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Mercury\n\n_Planet · smallest in the solar system, closest to the Sun_\n\nThe BepiColombo spacecraft (ESA/JAXA) just arrived on December 10, 2026—after an eight-year journey—and separated into two orbiters to study Mercury's geology and magnetosphere. Its cratered, metallic surface and extreme conditions make it scientifically fascinating but hard to reach.\n\n- **Distance from Sun:** 46–70 million km; closest planet to the Sun\n- **Surface:** Heavily cratered, iron-rich, airless; temperatures swing 430°C to −180°C\n- **Orbital period:** 88 Earth days (fastest planet)\n- **Size:** Smallest planet; no moons\n- **Rotation:** 3:2 resonance with the Sun—completes 3 rotations per 2 orbits (one day = 59 Earth days)\n- **Why studied:** Interior structure, composition, and magnetic field remain poorly understood; only Mariner 10 (1974–75) orbited it before BepiColombo\n\n**In this context:** BepiColombo will produce the first detailed global maps and simultaneous measurements from two spacecraft, revolutionizing understanding of this extreme world.\n\nSources:\n- [After more than 8 years and 9 flybys, BepiColombo is orbiting Mercury](https://phys.org/news/2026-12-years-flybys-bepicolombo-orbiting-mercury.html)\n- [After eight years in space, two spacecraft make history at Mercury](https://www.sciencedaily.com/releases/2026/12/261210215136.htm)\n- [Mercury (planet)](https://en.wikipedia.org/wiki/Mercury_(planet))\n- [Facts about Mercury, the closest planet to the Sun](https://www.skyatnightmagazine.com/space-science/guide-to-the-planets-mercury)",
+      "total" : 18.870661020278931,
+      "usage" : {
+        "input" : 9677,
+        "output" : 978,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "11a7b54b",
+      "date" : "2026-12-13",
+      "first" : 15.357160091400146,
+      "id" : "rust",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : false,
+      "sources" : [
+
+      ],
+      "text" : "# Rust\n_Programming language · Systems language for memory-safe, high-performance code_\n\nA systems programming language that prevents memory errors at compile time without garbage collection, enabling safe, fast code. Here it's chosen for rewriting the gRPC gateway because it delivers both safety and measurable efficiency—memory use halved.\n\n- **Memory safety:** Type system prevents buffer overflows and use-after-free bugs at compile time\n- **Performance:** No garbage collection; competitive with C/C++\n- **Concurrency:** Tokio (mentioned here) is Rust's async runtime for handling concurrent network requests efficiently\n- **Learning curve:** Steeper than Python or Go, but prevents entire classes of runtime bugs\n\n**In this context:** The gateway rewrite shows Rust's real benefit for performance-critical networking code—safer than C/C++, faster than interpreted languages.",
+      "total" : 16.876545071601868,
+      "usage" : {
+        "input" : 3972,
+        "output" : 1497,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "94e17d7f",
+      "date" : "2026-12-13",
+      "first" : 15.944062113761902,
+      "id" : "python-snake",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Burmese Python\n_Invasive species · Non-native snake consuming native mammals in Florida's Everglades_\n\nBurmese pythons have become one of the Everglades' most destructive invasive species, with tens of thousands now inhabiting the ecosystem. The 16-foot capture in this article is part of ongoing wildlife management efforts to control their population.\n\n- **Origin:** Released or escaped from the exotic pet trade; now breeding population in South Florida.\n- **Impact:** Prey on deer, raccoons, and other native mammals; estimated to have caused significant decline in native wildlife populations.\n- **Scale:** Tens of thousands estimated in the Everglades; complete eradication considered impossible.\n- **Management:** Annual Florida Python Challenge hunts; professional trappers and volunteers remove hundreds yearly.\n- **This capture:** Likely refers to the 2026 Python Challenge, where hunters caught a 16-foot specimen and discovered 96 baby snakes, winning prizes for longest snake caught.\n\nSources:\n- [Hunters capture 16-foot python during Florida Python Challenge](https://x.com/Rainmaker1973/status/2089747516715606253)\n- [2026 Python Hunt winners announced](https://www.wgcu.org/environment/2026-08-06/everglades-np-feeds-2026-python-hunt-with-winners-for-most-snakes-caught-longest-snake)\n- [Record-breaking python capture](https://www.yahoo.com/lifestyle/articles/routine-hunt-everglades-turned-record-170200997.html)\n- [Florida crews find large Burmese pythons](https://www.yahoo.com/news/science/articles/florida-crews-two-17-foot-022200174.html)",
+      "total" : 17.801950097084045,
+      "usage" : {
+        "input" : 10085,
+        "output" : 890,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "57ac28fb",
+      "date" : "2026-12-13",
+      "first" : 13.960605025291443,
+      "id" : "investor",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Sequoia Capital\n_Venture capital firm · Leading investor in OpenAI, Stripe, and 400+ companies_\n\nA top-tier venture capital firm backing this Series B round. This is significant backing—Sequoia manages ~$85B in assets and is known for making early bets on major successes like OpenAI and Stripe, giving strong validation to funded startups.\n\n- **Focus:** Applied AI, agentic software, AI infrastructure, enterprise software, defense tech\n- **Portfolio:** 400+ companies; recent highlights include Harvey, Glean, Sierra alongside legacy positions\n- **Scale:** ~$85B assets under management; raised $7B expansion fund in April 2026\n- **HQ:** Menlo Park, California\n- **Why it matters:** Top-quartile VC with proven track record; Sequoia leading a round typically signals strong fundamentals and future potential\n\n**In this context:** Sequoia as lead investor suggests this startup has exceptional team, market, or traction—Accel following validates the round.\n\nSources:\n- [Sequoia Capital](https://en.wikipedia.org/wiki/Sequoia_Capital)\n- [Sequoia Capital Portfolio 2026: 25+ Top Holdings, $85B+ Fund Base](https://valueaddvc.com/blog/sequoia-capital-portfolio-2026-biggest-bets-biggest-wins-and-what-theyre-investing-in-now)\n- [Sequoia Capital: Investor Profile, Funds & Contacts](https://privateequitylist.com/investors/sequoia)",
+      "total" : 15.736114978790283,
+      "usage" : {
+        "input" : 8945,
+        "output" : 806,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "bcb2fd08",
+      "date" : "2026-12-13",
+      "first" : 8.1030290126800537,
+      "id" : "engineering",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : false,
+      "sources" : [
+
+      ],
+      "text" : "# p99 (99th percentile latency)\n_Metric · the latency below which 99% of requests complete_\n\nP99 latency is a percentile-based performance metric showing the worst-case latency for the vast majority of requests. When p99 regresses while median (p50) stays stable, it means you've made some slow requests much slower, even if typical performance is fine.\n\n- **Definition:** The latency value where 99% of requests are faster and 1% are slower. Tracks tail latency rather than average.\n- **Why it matters:** End-users experience the worst case, not the average. High p99 means 1 in 100 requests (or more in peak traffic) will be slow, hurting experience.\n- **p99 vs median:** Median (p50) shows typical performance; p99 catches bad outliers. Both can be fine independently.\n- **In your case:** The gRPC change made outlier requests slower without slowing down most traffic—possibly increased variance, contention, or specific code paths getting slower.\n- **Other common percentiles:** p95 (95%), p99.9 (0.1% slowest) for more or less sensitivity to outliers.\n\n**In this context:** You're debugging gRPC performance and need to investigate why worst-case latency increased.\n\nSources:\n- This is a well-established performance monitoring concept; no specific sources needed.",
+      "total" : 10.093225002288818,
+      "usage" : {
+        "input" : 3968,
+        "output" : 667,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "3e219d57",
+      "date" : "2026-12-13",
+      "first" : 15.412938952445984,
+      "id" : "event",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# AWS re:Invent 2026\n_Conference · Amazon's annual cloud and AI event_\n\nThis year's event ran November 30–December 4 in Las Vegas. 60,000+ attendees and 2,200+ sessions covering AI agents, infrastructure, and databases. Five keynotes and ~70% interactive sessions; free keynote streams and 50+ recorded sessions available online.\n\n- **When & where:** Nov 30–Dec 4, Las Vegas (Caesars Forum, MGM Grand, Venetian, Wynn, and others)\n- **Scale:** 60,000+ attendees, 2,200+ sessions, five keynotes\n- **Main focus:** AI agents, automated reasoning, security, compute, storage, databases\n- **Key launches:** Amazon Ergo, AWS Greenlight, Claude on-premises, AWS Quick updates\n- **For remote:** Free livestream of keynotes (Nov 29–Dec 3) and 50+ recorded sessions\n\nSources:\n- [AWS re:Invent 2026: dates, keynotes, sessions, and what to expect](https://www.aboutamazon.com/news/aws/what-is-aws-reinvent)\n- [AWS re:Invent 2026 Announcements: Full Recap](https://techresearchonline.com/news/aws-reinvent-announcements/)\n- [AWS re:Invent 2026 FAQ](https://aws.amazon.com/events/reinvent/faqs/)",
+      "total" : 17.052237033843994,
+      "usage" : {
+        "input" : 9132,
+        "output" : 874,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "1d51a66c",
+      "date" : "2026-12-13",
+      "first" : 15.221918106079102,
+      "id" : "restaurant",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Farzi Café\n_Restaurant · Modern Indian bistro in Tribeca_\n\nContemporary Indian cuisine with theatrical presentation—a creative alternative to traditional Indian dining if Dhamaka is booked. Easier to reserve and similar price range.\n\n- **Cuisine:** Modern Indian with avant-garde techniques, regional authenticity with global ingredients\n- **Location:** 78 Leonard St, Tribeca\n- **Price:** $$–$$$  \n- **Hours:** Tue–Thu & Sun 5–10pm; Fri–Sat 5–11pm\n- **Booking:** OpenTable reservations required; check availability for Friday\n- **Signature dishes:** Dal Chawal Arancini, Avocado & Raw Mango Chaat\n\n**In this context:** Redefines Indian cuisine with contemporary flair, offering similar quality to Dhamaka with more experimental plating and theatrics.\n\nSources:\n- [Farzi NYC Restaurant - OpenTable](https://www.opentable.com/r/farzi-nyc-new-york)\n- [Farzi Café Opens In Tribeca, NYC](https://curlytales.com/zorawar-kalras-farzi-cafe-opens-in-tribeca-nyc-to-redefine-indian-dining-in-new-york/)\n- [Farzi NYC: Indian Curiosity in Tribeca](https://honestcooking.com/farzi-indian-restaurant-nyc/)",
+      "total" : 16.886682033538818,
+      "usage" : {
+        "input" : 9085,
+        "output" : 901,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "a6db92a2",
+      "date" : "2026-12-13",
+      "first" : 12.137261033058167,
+      "id" : "unknown",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "I couldn't find information about \"Brellwick Systems\" in public records or business databases. \n\nThis could be:\n- A private or early-stage company not yet widely indexed\n- A regional or niche vendor in a specific industry\n- Possibly a different spelling\n\n**To help you:** What industry or sector is this vendor shortlist for? (e.g., software, manufacturing, security, infrastructure) That would help me search more effectively or identify if there's a similar company name.\n\nAlternatively, if you have their website or know what services/products they offer, that would help narrow it down.\n\nSources:\n- [Brillig Systems](https://brilligsys.com/)\n- [Brenell Engineering](https://en.wikipedia.org/wiki/Brenell_Engineering)\n- [Brivo](https://en.wikipedia.org/wiki/Brivo)",
+      "total" : 13.87520694732666,
+      "usage" : {
+        "input" : 8649,
+        "output" : 655,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "c58fb9da",
+      "date" : "2026-12-13",
+      "first" : 21.072386980056763,
+      "id" : "injection",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# HBM\n_Technology · High Bandwidth Memory for AI chips_\n\nHBM stacks DRAM chips vertically to dramatically increase data transfer speeds, which is critical for AI systems that need to move huge amounts of data without bottlenecks. Demand is soaring because every new AI accelerator requires far more HBM (up 70% in 2026), but supply is severely constrained.\n\n- **What it does:** Packages memory in a dense, high-speed vertical stack to feed data to AI chips and processors much faster than conventional memory.\n- **Why demand is rising:** AI data centers now account for 50% of global DRAM demand (up from 32% five years ago); each AI chip needs 2–4× more HBM than previous generations.\n- **Supply crisis:** SK hynix and Micron are sold out through 2028–2029; actual supply meets only 50–67% of orders, pushing prices up sharply.\n- **Market scale:** Forecast to reach $50–70 billion by 2035; HBM now represents nearly 10% of all DRAM production vs. <2% in 2023.\n- **Tech transition:** HBM4 replaces HBM3E as standard in late 2026, doubling bandwidth to 1.5–2 TB/s per stack.\n\n**In this context:** This explains why HBM demand is a major business and supply-chain story right now.\n\nSources:\n- [High Bandwidth Memory (HBM) Market to Reach USD 69.75 Billion by 2035 as AI Accelerators Drive Sold-Out Supply and the Shift to HBM4](https://www.globenewswire.com/news-release/2026/11/12/3401813/0/en/high-bandwidth-memory-hbm-market-to-reach-usd-69-75-billion-by-2035-as-ai-accelerators-drive-sold-out-supply-and-the-shift-to-hbm4.html)\n- [High Bandwidth Memory (HBM) Market Size, Share, Trends, and Global Forecast, 2026-2036](https://www.globenewswire.com/news-release/2026/11/09/3398541/28124/en/high-bandwidth-memory-hbm-market-size-share-trends-and-global-forecast-2026-2036-ai-accelerators-hbm4e-custom-hbm-and-hybrid-bonding-drive-market-to-usd-166-90-billion-by-2036.html)\n- [Memory Wall Bottleneck: AI Compute Sparks Memory Supercycle](https://www.trendforce.com/insights/memory-wall)\n- [HBM Memory Shortage: 23% of DRAM Wafers, 30% by 2027](https://shattered.io/hbm-memory-shortage-23-percent-dram-wafers-nears-30-percent-2027-trendforce/)\n- [HBM Memory Gold Rush: Why High-Bandwidth Memory Prices Are Soaring in the AI Era](https://ts2.tech/en/hbm-memory-gold-rush-why-high-bandwidth-memory-prices-are-soaring-in-the-ai-era/)",
+      "total" : 23.632436990737915,
+      "usage" : {
+        "input" : 10522,
+        "output" : 1322,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "9cbe2e88",
+      "date" : "2026-12-13",
+      "first" : 20.198263049125671,
+      "id" : "three-terms",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# OSWorld 2.0 Agent-Pattern Challenges\n_Concepts · three new difficulty types in the AI computer-use benchmark_\n\nVersion 2.0 adds these three capability tests that earlier benchmarks missed, each appearing in roughly 40–46 of the 108 tasks and driving weak performance from current agents.\n\n- **Cross-source reasoning:** Synthesizing facts across multiple sources—emails, documents, banking portals, prior reports—to solve a task. Agents struggle to hold and reconcile information from different apps.\n\n- **Implicit-state inference:** Recovering hidden or unstated state that isn't displayed on screen, like employee IDs from a prior submission or a login status. Agents often assume explicit UI feedback and miss inferential requirements.\n\n- **Visual-spatial precision:** Placing and clicking elements with pixel- or geometry-level accuracy—correct layout, timing, and alignment on screen. Affects both accuracy and understanding of UI structure.\n\n**In this context:** These explain why OSWorld 2.0 is harder—tasks now span 250+ steps requiring agents to track scattered information, infer context, and navigate complex layouts, rather than completing single-window actions.\n\nSources:\n- [OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks (arXiv HTML)](https://arxiv.org/html/2606.29537v1)\n- [OSWorld 2.0: Research Paper Overview (Snorkel AI)](https://snorkel.ai/research-paper/os-world-2/)\n- [Why Computer-Use Agents Fail Most Tasks](https://snorkel.ai/blog/osworld-2-0-why-computer-use-agents-fail-most-tasks/)",
+      "total" : 22.078613996505737,
+      "usage" : {
+        "input" : 8372,
+        "output" : 1348,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "24e08080",
+      "date" : "2026-12-13",
+      "first" : 16.750990033149719,
+      "id" : "two-terms",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# EUV Lithography and CoWoS Packaging\n_Technologies · TSMC's core manufacturing and packaging advantages_\n\nBoth are critical to TSMC's ability to produce the most advanced chips faster and more efficiently than competitors. EUV enables the precise patterning of smaller features, while CoWoS allows multiple chips to work together at high speed.\n\n- **EUV lithography:** Extreme ultraviolet light patterning that cuts features much smaller than conventional methods. ASML is the only manufacturer globally; TSMC is among the few fabs using it at scale for advanced nodes. Rivals like Samsung and Intel have struggled to match its yield and efficiency.\n- **CoWoS packaging:** 2.5D chiplet packaging technology combining multiple dies and high-bandwidth memory on a silicon interposer. TSMC controls 90%+ of this market; it's essential for AI accelerators (Nvidia H100/B200) and high-performance chips. Rivals lack comparable capacity and expertise.\n\n**In this context:** These two breakthroughs form TSMC's moat—rivals can't easily replicate either without massive capital and years of development.\n\nSources:\n- [TSMC CoWoS Technology: How Advanced Packaging Powers AI](https://richard367.substack.com/p/tsmcs-cowos-the-powerhouse-behind)\n- [Chip-on-Wafer-on-Substrate (CoWoS) - TSMC - WikiChip](https://en.wikichip.org/wiki/tsmc/cowos)\n- [CoWoS Packaging Explained: Why H100 & B200 Need 2.5D](https://www.nextpcb.com/blog/cowos-packaging-h100-b200)\n- [TSMC CoWoS & SoIC Packaging: The AI Supply Bottleneck Explained](https://exponentialindustry.com/blog/2026-08-10-tsmc-cowos-soic-ai-advanced-packaging-bottleneck/)",
+      "total" : 18.752222061157227,
+      "usage" : {
+        "input" : 8094,
+        "output" : 868,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "81328f80",
+      "date" : "2026-12-13",
+      "first" : 18.905696034431458,
+      "id" : "pic-slide",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Zeiss\n_Company · Exclusive supplier of EUV optical systems for semiconductor lithography_\n\nZeiss (Zeiss SMT) is the sole maker of precision mirror-based optical systems for EUV lithography—the technology that enables production of the most advanced chips. This exclusive supplier position creates a critical choke point: disruption at Zeiss would halt leading-edge chip manufacturing worldwide.\n\n- **What they supply:** Ultra-precise multilayer mirrors and projection optics for ASML's EUV scanners; has delivered 300+ sets\n- **Supply risk:** Only source globally for these optical systems; each mirror takes months to produce and must meet atomic-scale precision\n- **Headquarters:** Germany (Carl Zeiss Group, independent SMT division since 2001)\n- **Customer base:** Semiconductor manufacturers via ASML partnerships\n\n**In this context:** Listed as the mirrors-and-optics supplier alongside ASML (EUV machines) and TSMC (packaging) as critical single-source dependencies in chip manufacturing.\n\nSources:\n- [ZEISS EUV lithography optics](https://www.zeiss.com/semiconductor-manufacturing-technology/smt-magazine/30-years-of-euv-lithography-optics.html)\n- [The EUV chain: Zeiss and TRUMPF in every leading-edge chip](https://focusgermany.com/articles/euv-chain-zeiss-trumpf-leading-edge-chips)\n- [Carl Zeiss SMT Wikipedia](https://en.wikipedia.org/wiki/Carl_Zeiss_SMT)",
+      "total" : 20.581920027732849,
+      "usage" : {
+        "input" : 9909,
+        "output" : 1023,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "4d0dfe00",
+      "date" : "2026-12-13",
+      "first" : 20.40842592716217,
+      "id" : "pic-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Semma\n_Restaurant · South Indian in Manhattan's West Village_\n\nMichelin-starred South Indian spot and #1 on NY Times' 2025 best-restaurants list—the first Indian restaurant to ever rank there. Likely fully booked for Friday, but walk-ins can try the 12-seat bar.\n\n- **Acclaim:** Michelin star (2022); #1 on NY Times best restaurants 2025\n- **Cuisine:** South Indian regional specialties, authentic and unapologetic\n- **Location:** 60 Greenwich Ave, West Village\n- **Booking:** Reservations sell out in seconds (go live 15 days ahead at 9 AM EST); 12-seat bar accepts walk-ins\n- **In this context:** Similar cuisine and neighborhood to Dhamaka; worth trying if you can secure a walk-in spot\n\nSources:\n- [Semma Review - The Infatuation](https://www.theinfatuation.com/new-york/reviews/semma)\n- [Semma on Wikipedia](https://en.wikipedia.org/wiki/Semma_(restaurant))\n- [How to Get Into Semma - Resy Blog](https://blog.resy.com/2023/01/how-to-get-into-semma/)",
+      "total" : 22.068273901939392,
+      "usage" : {
+        "input" : 8884,
+        "output" : 1500,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "daffc0a6",
+      "date" : "2026-12-13",
+      "first" : 16.751219034194946,
+      "id" : "pic-chart",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Broadcom\n_Company · Semiconductor and infrastructure software provider_\n\nBroadcom's AI chip revenue surged to $22.3B in fiscal Q4 2026, up 245% year-over-year, driven primarily by custom processors for hyperscalers. They're the second-largest AI chip player in the chart, differentiated by their focus on application-specific designs rather than general-purpose GPUs.\n\n- **AI revenue:** $22.3B in Q4 2026; forecast $26.0B for Q1 2027\n- **Growth:** Custom AI processors up 270% YoY, 75% of AI revenue\n- **Headquarters:** Palo Alto, California\n- **Business:** Semiconductors (data center, networking, broadband) and infrastructure software; ~19,000 employees\n- **Also makes:** Ethernet, optical networking, broadband, wireless components\n\n**In this context:** Comparing AI chip vendors—Broadcom supplies custom silicon to cloud providers (Meta, Google, etc.), unlike Nvidia's consumer-facing GPUs or AMD's alternative processors.\n\nSources:\n- [Broadcom's AI semiconductor revenue surges 245% in fiscal Q4 2026](https://cryptobriefing.com/broadcom-ai-semiconductor-revenue-surges-245/)\n- [Broadcom forecasts $38.7B quarter as AI chip revenue more than triples](https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/)\n- [Broadcom's AI Chip Sales Hit $22.3B](https://convergedigest.com/broadcom-q4-fy2026-ai-semiconductor-ethernet-optics/)",
+      "total" : 18.357547998428345,
+      "usage" : {
+        "input" : 9830,
+        "output" : 875,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "79d61b12",
+      "date" : "2026-12-13",
+      "first" : 6.2471640110015869,
+      "id" : "pic-terminal",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : false,
+      "sources" : [
+
+      ],
+      "text" : "# OOMKilled\n_Pod status · Pod terminated due to out-of-memory condition_\n\nThe `worker-2b1d` pod has been killed multiple times (4 restarts) because it exceeded available memory. This is a critical issue preventing the pod from staying healthy—the container will keep restarting until memory limits are increased or the application uses less memory.\n\n- **Meaning:** Kubernetes terminated the pod when it exceeded its memory limit or the node ran out of memory.\n- **Why it matters here:** The 4 restarts show a pattern—the pod is repeatedly hitting memory constraints and crashing.\n- **Next steps:** Increase the memory request/limit in the pod spec, optimize the application, or investigate memory leaks in the worker process.\n- **In this context:** You need to either adjust resource requests (`resources.requests.memory` and `resources.limits.memory`) or debug the worker's memory usage.\n\nSources:\n- [Kubernetes Pod Lifecycle - OOMKilled](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-and-container-status)",
+      "total" : 7.7757151126861572,
+      "usage" : {
+        "input" : 3913,
+        "output" : 510,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "85a992cf",
+      "date" : "2026-12-13",
+      "first" : 12.293146014213562,
+      "id" : "ceo-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Satya Nadella\n_Person · CEO and Chairman of Microsoft_\n\nHe's opening Thursday's briefing on the Copilot roadmap. Nadella has led Microsoft since 2014 and is currently focused on positioning the company as the center of AI gravity; he recently cautioned that advanced AI needs safety controls and an \"emergency brake.\"\n\n- **Current role:** CEO and Chairman of Microsoft\n- **Known for:** Steering Microsoft's AI and cloud strategy; transforming its culture; Copilot and enterprise AI products\n- **Recent focus (2026):** Pushing \"software factory\" model where AI generates and verifies code; emphasizing AI safety controls\n- **Recent news:** Offered voluntary buyouts to 60,000 employees in October\n\nSources:\n- [Satya Nadella Wikipedia](https://en.wikipedia.org/wiki/Satya_Nadella)\n- [Microsoft's Nadella says AI needs an 'emergency brake'](https://www.cnbc.com/2026/10/10/microsoft-satya-nadella-ai-emergency-brake-safety.html)\n- [Microsoft CEO Satya Nadella explains buyout program](https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/)\n- [Microsoft Ignite 2026: Nadella predicts 'software factory'](https://www.technologyrecord.com/article/microsoft-ignite-2026-satya-nadella-predicts-rise-of-the-software-factory)",
+      "total" : 14.11248505115509,
+      "usage" : {
+        "input" : 8924,
+        "output" : 727,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "b2679fac",
+      "date" : "2026-12-13",
+      "first" : 14.833548903465271,
+      "id" : "scientist-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Geoffrey Hinton\n_Person · Pioneer of deep learning, Nobel laureate in Physics (2024)_\n\nThe 2006 paper you're citing introduced the foundational pretraining method that launched modern deep learning. Hinton showed how stacking restricted Boltzmann machines with greedy layer-by-layer pretraining made deep networks trainable, solving a decades-old problem.\n\n- **Known for:** Backpropagation, Boltzmann machines, deep belief networks, contrastive divergence; co-founder of Vector Institute\n- **2006 paper:** \"A fast learning algorithm for deep belief nets\" with Osindero & Teh; became the restart of deep learning era\n- **Current role:** Professor Emeritus at University of Toronto; chief scientific advisor of Vector Institute\n- **Nobel Prize:** Physics 2024 for work on neural networks; first ML researcher to win it\n- **Now focused on:** AI safety advocacy; opposing unsafe model releases; expanding safety work through Schwartz Reisman Institute\n\n**In this context:** This citation credits the method that made your paper's pretraining approach possible.\n\nSources:\n- [Wikipedia: Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton)\n- [Geoffrey Hinton at University of Toronto](https://aibuildersnetwork.org/chief-in-ai-100/geoffrey-hinton)\n- [Nobel Prize: Geoffrey Hinton Physics 2024](https://www.nobelprize.org/uploads/2024/12/hinton-lecture-1.pdf)",
+      "total" : 16.427605986595154,
+      "usage" : {
+        "input" : 9627,
+        "output" : 942,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "b9183009",
+      "date" : "2026-12-13",
+      "first" : 18.645854949951172,
+      "id" : "mathematician-notes",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Srinivasa Ramanujan\n_Mathematician · Self-taught Indian genius (1887–1920), known for extraordinary intuition and prolific notebooks_\n\nA largely self-taught mathematician who claimed his formulas came to him as visions. His three notebooks contain over 3,900 mathematical results, many only recently verified and still yielding undiscovered theorems. The taxicab number 1729 is the smallest positive integer expressible as the sum of two cubes in two different ways (1729 = 1³ + 12³ = 9³ + 10³)—when Hardy casually mentioned riding taxicab number 1729 as \"dull,\" Ramanujan instantly recognized its significance.\n\n- **Known for:** Intuitive genius, working without formal training; notebooks containing cutting-edge mathematics\n- **Taxicab number 1729:** Also called the Hardy–Ramanujan number; famous for the story of his conversation with mathematician G.H. Hardy\n- **Legacy:** His notebooks, lost for decades, continue revealing deep connections to modern number theory and arithmetic geometry\n\n**In this context:** He's the focus of your reading list—central to understanding both mathematical intuition and how mathematical discovery can persist through time.\n\nSources:\n- [Taxicab number](https://en.wikipedia.org/wiki/Taxicab_number)\n- [1729 (number)](https://en.wikipedia.org/wiki/1729_(number))\n- [Srinivasa Ramanujan life and work](https://www.mathswallah.in/2025/11/srinivasa-ramanujan-detailed-life.html)\n- [Hardy-Ramanujan number](https://mathworld.wolfram.com/Hardy-RamanujanNumber.html)",
+      "total" : 20.562947988510132,
+      "usage" : {
+        "input" : 9949,
+        "output" : 1017,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "822bc3f0",
+      "date" : "2026-12-13",
+      "first" : 18.830043077468872,
+      "id" : "athlete-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Roger Federer\n_Person · 8-time Wimbledon champion, Swiss tennis legend_\n\nFederer's Wimbledon record of 105 singles victories was actually surpassed by Novak Djokovic in July 2026, breaking what felt \"untouchable.\" The 20-time Grand Slam champion remains one of tennis's most decorated players.\n\n- **Wimbledon titles:** 8 singles championships (record for men at the tournament)\n- **Wimbledon match wins:** 105 (broken by Djokovic's 106th win in 2026)\n- **Grand Slams:** 20 total; 310 weeks as world No. 1\n- **Career wins:** 1,251 ATP matches across 1,526 singles matches played\n- **Now:** Retired 2022; inducted to International Tennis Hall of Fame 2026; returned to watch Wimbledon from the Royal Box this year\n\n**In this context:** The record mentioned as untouchable was actually broken by Djokovic just months ago in July 2026.\n\nSources:\n- [Wimbledon 2026: Djokovic equals Federer's 105-win record (The Statesman)](https://www.thestatesman.com/sports/wimbledon-2026-djokovic-equals-federers-105-win-record-powers-into-fourth-round-1503612906.html)\n- [Djokovic breaks Federer's Wimbledon record with 106th match win (Washington Times)](https://www.washingtontimes.com/news/2026/jul/5/djokovic-breaks-federers-wimbledon-record-106th-match-win-reach/)\n- [Roger Federer returns to Wimbledon (ATP Tour)](https://www.atptour.com/en/news/federer-wimbledon-2026-return-monday)\n- [Roger Federer Hall of Fame honor (Guinness World Records)](https://www.guinnessworldrecords.com/news/2026/8/the-reign-of-roger-tennis-hall-of-famer-federers-record-breaking-career)",
+      "total" : 20.78544807434082,
+      "usage" : {
+        "input" : 9921,
+        "output" : 1306,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "4c8757ae",
+      "date" : "2026-12-13",
+      "first" : 14.809597969055176,
+      "id" : "author-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Joan Didion\n_Writer · American essayist and author (1934–2021)_\n\nDidion is one of the most influential American essayists, known for a precise, penetrating style that dissects culture and politics. *The White Album* (1979), her essay collection examining the late 1960s–70s, is a classic of American reportage, examining figures like Charles Manson and cultural trends through her distinctive, commanding voice.\n\n- **Major works:** *The White Album* (essays, 1979); *Slouching Towards Bethlehem* (essays); *The Year of Magical Thinking* (memoir, National Book Award 2005); *Play It As It Lays* (novel)\n- **Known for:** Sparse, precise prose; unflinching examinations of American culture, grief, and meaning\n- **Impact:** Pioneer of New Journalism; shaped modern essay writing and literary nonfiction\n\n**In this context:** The essay you're reading adopts her distinctive rhythmic precision and tone.\n\nSources:\n- [Joan Didion](https://www.joandidion.org/)\n- [Joan Didion Biography](https://achievement.org/achiever/joan-didion/)\n- [The White Album Wikipedia](https://en.wikipedia.org/wiki/The_White_Album_(book))",
+      "total" : 16.45855700969696,
+      "usage" : {
+        "input" : 9684,
+        "output" : 951,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "08478f5b",
+      "date" : "2026-12-13",
+      "first" : 17.107327103614807,
+      "id" : "stripe-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Stripe\n_Payment processor · Processes online payments in 135+ currencies with developer-friendly APIs_\n\nFor EU payments, Stripe charges 1.5% + €0.25 per card (EEA cards), significantly cheaper than its 2.9% + $0.30 US rate. It's ideal for card transactions but doesn't offer traditional terminal payments, which is why keeping Adyen for in-person makes sense—Adyen is a terminal specialist.\n\n- **EU card pricing:** 1.5% + €0.25 (EEA), 3.15% + €0.25 (non-EU cards)\n- **Company size:** Valued at $159 billion (Feb 2026); no longer a startup\n- **Scope:** Card payments, ACH, SEPA, Klarna, and 135+ currencies\n- **Alternative methods:** SEPA Direct Debit costs €0.35 per charge\n- **Recent:** Announced PayPal acquisition bid (July 2026), acquired OpenRouter ($7B+)\n\n**In this context:** Stripe's EU pricing is significantly lower than US rates and best for online/card payments, making it a natural fit when routing EU traffic separately from in-person terminals.\n\nSources:\n- [Stripe Review 2026: Features and Pricing - NerdWallet](https://www.nerdwallet.com/business/software/reviews/stripe-payments)\n- [Stripe Fees by Country 2026](https://globalfeecalculator.com/blog/stripe-fees-by-country/)\n- [Stripe fees in the euro area (2026)](https://doany.ai/tools/stripe-fee-calculator/euro-area)",
+      "total" : 19.005335092544556,
+      "usage" : {
+        "input" : 9826,
+        "output" : 979,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "8a6aaf40",
+      "date" : "2026-12-13",
+      "first" : 17.874324083328247,
+      "id" : "ticker-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# TSM\n_Stock · Taiwan Semiconductor Manufacturing Company (NYSE: TSM)_\n\nThe world's largest contract chipmaker; you're adding to your position after a recent dip despite strong AI-driven revenue growth.\n\n- **Current price:** $330.97 (down from $485.80 peak in October; fell ~5% in early December on AI sector concerns)\n- **Business:** Manufactures chips for Apple, Nvidia, AMD, Qualcomm; seeing 63.5% revenue growth in Nov on AI demand\n- **Analyst target:** $559.38 (69% upside from current price)\n- **Recent:** Just broke ground on Phoenix fab with Trump and major tech CEOs; approved dividend ex-date Dec 10\n- **Why the dip:** December sell-off on AI financing worries and Fed rate hike, not fundamentals\n\n**In this context:** Buying TSMC at a dip while it has strong growth and analyst support is a classic value-buying move in a volatile sector.\n\nSources:\n- [Taiwan Semiconductor Stock Price Today](https://www.investing.com/equities/taiwan-semicond.manufacturing-co)\n- [TSMC November Sales Jump 64% on Strong AI Chip Demand](https://www.gurufocus.com/news/9249545/tsm-tsmc-november-sales-jump-64-on-strong-ai-chip-demand)\n- [TSMC Stock Falls 5% to $324 the Day TSMC Posts 63.5% Sales Growth](https://financefeeds.com/tsm-stock-falls-5-to-324-the-day-tsmc-posts-63-5-sales-growth/)\n- [TSM Stock Price Prediction: 2025, 2026, 2030](https://www.benzinga.com/money/tsm-stock-price-prediction)",
+      "total" : 19.71307909488678,
+      "usage" : {
+        "input" : 9922,
+        "output" : 1010,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "12ffaf7c",
+      "date" : "2026-12-13",
+      "first" : 19.295401930809021,
+      "id" : "jaguar-animal",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Jaguar\n_Animal · Largest big cat in the Americas_\n\nThe jaguar is a solitary apex carnivore found throughout the Amazon and Pantanal. It's the only big cat that regularly hunts in water, making a sighting like this—hunting caiman from the riverbank—typical of Pantanal wildlife.\n\n- **Size:** Males up to 265 lbs; females around 220 lbs\n- **Hunting:** Uses stalk-and-ambush strategy; specializes in water prey—over 85 species including caiman and capybara\n- **Pantanal population:** About 5,000 jaguars; best place on earth to see them in the wild\n- **Range:** 19 countries from southwestern US to Argentina; 57% of habitat in Amazon rainforest\n- **Status:** Estimated 173,000 globally, but habitat declined 20% since early 2000s\n\n**In this context:** The Pantanal's seasonal wetlands are ideal jaguar habitat, and encounters like this are what make it a premier wildlife destination.\n\nSources:\n- [Pantanal Wildlife #3 - Jaguar](https://www.photonews.ca/pantanal-wildlife-3-jaguar/)\n- [Explore the Pantanal, Brazil's jaguar country](https://www.nationalgeographic.com/travel/article/pantanal-brazils-jaguar-country-in-photos)\n- [Jaguar facts and behavior](https://www.wwf.org.uk/learn/fascinating-facts/jaguars)\n- [Jaguar species guide](https://www.fws.gov/species/jaguar-panthera-onca)",
+      "total" : 21.131209969520569,
+      "usage" : {
+        "input" : 10072,
+        "output" : 1090,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "e2918dbc",
+      "date" : "2026-12-13",
+      "first" : 22.343826055526733,
+      "id" : "unknown-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Zentrova Labs\n_Company · Enterprise AI & data engineering services_\n\nZentrova Labs is a digital agency offering data infrastructure and AI solutions for enterprise clients. They work with teams to build scalable data platforms and AI systems, with quick turnaround on MVPs (4–8 weeks) and transparent project management.\n\n- **What they do:** Data engineering infrastructure, AI systems, and SaaS/platform development\n- **Model:** Services/consulting (not off-the-shelf software)—they embed with your team for 6–16 week engagements\n- **Teams:** Based across Africa, Europe, and US\n- **Data handling:** Client documents aren't used for public AI training\n\n**In this context:** This is a services company pitching you custom data infrastructure work, not a plug-and-play pipeline tool—scope and pricing would be project-specific.\n\nSources:\n- [Zentrova Labs](https://www.zentrovalabs.com/)",
+      "total" : 24.175958037376404,
+      "usage" : {
+        "input" : 14485,
+        "output" : 893,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "a6add672",
+      "date" : "2026-12-13",
+      "first" : 15.362615942955017,
+      "id" : "a16z-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# a16z\n_Venture capital firm · Andreessen Horowitz, one of the world's largest VCs with $100B+ under management_\n\nA leading institutional investor in early-stage startups. a16z leads or co-leads most categories of tech funding; their participation signals credibility and access to later capital.\n\n- **Stage & focus:** Seed through growth; primary bets on AI, software, infrastructure, hardware, crypto/blockchain (rebranded as a16z Frontier in 2026), and American Dynamism\n- **Scale:** 1,000+ portfolio companies including Figma, Instacart, Slack, Discord, Coinbase; $100B+ assets under management\n- **Latest activity:** Closed $15B in fundraising across multiple vehicles in early 2026; raised $1.1B dedicated hardware fund in August 2026\n- **Co-founders:** Marc Andreessen and Ben Horowitz, prominent technologists and public figures\n- **Significance:** Largest VC by assets; partners often take board seats and play active roles post-investment\n\n**In this context:** a16z leading the seed round indicates the company passed rigorous institutional diligence and has strong growth trajectory positioning.\n\nSources:\n- [Andreessen Horowitz Wikipedia](https://en.wikipedia.org/wiki/Andreessen_Horowitz)\n- [a16z Crypto raises $2.2 billion (May 2026)](https://fortune.com/2026/05/05/a16z-crypto-andreessen-horowitz-fifth-fund-2-2-billion/)\n- [a16z Frontier rebranding (October 2026)](https://fortune.com/2026/10/22/venture-giant-andreessen-horowitz-crypto-name-blockchain-fund-rebrands-a16z-frontier/)",
+      "total" : 17.077412962913513,
+      "usage" : {
+        "input" : 9025,
+        "output" : 780,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "65cf8c4a",
+      "date" : "2026-12-13",
+      "first" : 15.335211038589478,
+      "id" : "yc-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Y Combinator\n_Accelerator · Leading startup incubator_\n\nY Combinator accepted your company into the Winter 2027 batch starting in January. This is a prestigious 3-month in-person program in San Francisco where you'll work with YC partners, receive $500K funding, and pitch at Demo Day to investors.\n\n- **What's included:** $500K investment, 3-month program (Jan–Mar 2027), in-person in SF, lifetime mentor access from YC partners\n- **Winter 2027 decisions:** Just released (Dec 11, 2026); batch starts January with 3-day kickoff\n- **Why it matters:** YC alumni include Airbnb, Stripe, Instacart, and thousands of other successful startups; it's the most credible accelerator for early-stage companies\n- **Batch structure:** YC now runs 4 batches per year (Winter, Spring, Summer, Fall) to give more companies chances and smaller cohort sizes\n\n**In this context:** Your team got in—major milestone for the startup and a signal of strong traction or idea.\n\nSources:\n- [YC Winter 2027 application timeline](https://www.buildpurdue.org/blog/y-combinator-winter-2027-application)\n- [YC Guide 2026: W27 Dates and Details](https://pumpgtm.com/guides/yc-guide)\n- [YC Batches & Deadlines 2026–2027](https://ycinsight.com/yc-batches)",
+      "total" : 16.993365049362183,
+      "usage" : {
+        "input" : 9554,
+        "output" : 888,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "5ffcae7a",
+      "date" : "2026-12-13",
+      "first" : 18.235282063484192,
+      "id" : "hampi-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Hampi\n_Place · Former capital of the Vijayanagara Empire, now a UNESCO World Heritage Site in Karnataka_\n\nRuined capital of a 14th–16th-century Hindu empire sprawled across dramatic granite boulder landscape. Over 1,600 monuments scattered across the site, from temples to palaces, drawing half a million visitors yearly.\n\n- **Main temples:** Virupaksha, Vitthala, Achutharaya—sacred ruins mixed with palace complexes and urban remnants\n- **Landscape:** Hallucinogenic terrain of massive boulders, banana plantations, and the palm-fringed Tungabhadra River\n- **Status:** UNESCO-listed since 1986; called the world's largest open-air museum\n- **Getting there:** Overnight train from Bengaluru (12–14 hours); also reachable by road or air to Hospet\n- **Best time:** October–February (cooler, dry weather)\n\n**In this context:** The overnight train journey mentioned is a classic route for accessing the ruins from Bengaluru.\n\nSources:\n- [Karnataka Tourism - Hampi](https://karnatakatourism.org/en/destinations/hampi/)\n- [National Geographic - Pilgrimage to rock-hewn temples of Hampi](https://www.nationalgeographic.com/travel/article/pilgrimage-rock-hewn-temples-hampi-india)\n- [Hampi 2026 Ruins, Itinerary & Cost Guide](https://lifecircu.com/trip-to-hampi/)",
+      "total" : 19.947193026542664,
+      "usage" : {
+        "input" : 9161,
+        "output" : 937,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "154bc216",
+      "date" : "2026-12-13",
+      "first" : 20.945736050605774,
+      "id" : "georgia-country",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Georgia\n_Country · Caucasus region, capital Tbilisi_\n\nOctober is an ideal time to visit: warm days (around 20°C), cool evenings, harvest season in full swing, and far fewer tourists than summer. No visa needed for most countries (365 days), but travel insurance is now required since January 2026.\n\n- **October weather:** Tbilisi 13–21°C, sunny and warm days with cool evenings; layer clothing. Mountain roads open through late October, though conditions begin changing late month.\n- **Getting to Svaneti:** 1-hour flight from Tbilisi to Mestia (weather-dependent, 80–120 GEL) or 8–10 hours by road/overnight train via Zugdidi.\n- **Svaneti highlights:** UNESCO-listed medieval defensive towers (koshki); Ushguli village at 2,200m with views of Georgia's highest peak; trekking to Koruldi Lakes (7 hours) or Chaaladi Glacier (full day).\n- **Entry requirements:** Visa-free for US, EU, UK, Canada, Australia; must carry proof of travel/health insurance.\n\n**In this context:** October is one of the two best months to visit, perfect for the hiking and wine-harvest experiences you've planned.\n\nSources:\n- [Georgia in October 2026: weather, Tbilisoba, where to go](https://thegeorgianguide.com/guides/georgia-in-october/)\n- [Best time to visit Georgia (Country): month-by-month guide for 2026](https://www.gttoursgeorgia.com/blog/best-time-to-visit-georgia)\n- [Svaneti Travel Guide 2026: Mestia, Ushguli, hikes, season](https://thegeorgianguide.com/guides/svaneti-travel-guide/)\n- [Georgia Visa for United States Citizens 2026](https://visasin.com/us/georgia)",
+      "total" : 22.839249968528748,
+      "usage" : {
+        "input" : 9981,
+        "output" : 1093,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "64035181",
+      "date" : "2026-12-13",
+      "first" : 18.389928936958313,
+      "id" : "shimokita-notes",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Shimokitazawa\n_Neighbourhood · Tokyo's vintage fashion and bohemian hub_\n\nPerfect for your Sunday plan—it's Tokyo's top destination for thrift and vintage shopping with 200+ independent secondhand stores, plus a thriving cafe scene. The vibe is bohemian and creative with a walkable, intimate feel.\n\n- **Thrift shopping:** Over 200 vintage and secondhand clothing stores, from organized chains like Chicago and Flamingo to smaller independents like Jarmusch. BAZZSTORE is well-regarded for affordable, wide-range finds.\n- **Cafes:** Bear Pond Espresso is world-renowned for its concentrated 'Angel Stain' espresso; many other independent coffee shops throughout the neighbourhood.\n- **Location:** West Tokyo, a few train stops from central areas like Shibuya and Shinjuku.\n- **Atmosphere:** Walkable, artistic neighbourhood with theaters, live music venues, and bars alongside shops and cafes.\n\n**In this context:** This fits your Sunday itinerary perfectly—walkable in one day with both activities you're after.\n\nSources:\n- [Tokyo Cheapo - Shimokitazawa Area Guide](https://tokyocheapo.com/locations/west-tokyo/shimokitazawa-2/)\n- [The Ultimate Guide to Thrifting in Tokyo](https://en.japantravel.com/article/the-ultimate-guide-to-thrifting-in-tokyo/70762)\n- [Wabisabi Trips - Best Things to Do in Shimokitazawa 2026](https://wabisabi-trips.com/blog/best-things-to-do-shimokitazawa-tokyo-guide)\n- [Tourli - Shimokitazawa Guide 2026](https://tourli.com/guides/japan/tokyo/shimokitazawa-guide)\n- [Matcha - Shimokitazawa Travel Guide](https://matcha-jp.com/en/4009)",
+      "total" : 20.666522979736328,
+      "usage" : {
+        "input" : 9121,
+        "output" : 946,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "d7ad69ec",
+      "date" : "2026-12-13",
+      "first" : 15.390985012054443,
+      "id" : "katz-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Katz's Delicatessen\n_Restaurant · Legendary NYC pastrami deli since 1888_\n\nIconic Lower East Side spot famous for hand-carved, slow-cured pastrami on rye. It's a casual counter service (no reservations), right next to the Tenement Museum—a perfect stop on your walk.\n\n- **What to get:** Pastrami on rye sandwich (the signature), $30.95; house-cured using traditional 30-day method\n- **Location:** 205 E Houston St (corner of Houston & Ludlow), Lower East Side\n- **Hours:** 8am–11pm daily; expect lines during peak times\n- **Vibe:** Walk-up deli counter, standing room, very casual; famous from *When Harry Met Sally*\n- **Nearby:** Walking distance to Tenement Museum, Essex Street shops\n\n**In this context:** You're on the Lower East Side, so the route to the museum is walkable from here (10–15 min).\n\nSources:\n- [Katz's Delicatessen Official Site](https://katzsdelicatessen.com/)\n- [Wikipedia: Katz's Delicatessen](https://en.wikipedia.org/wiki/Katz%27s_Delicatessen)\n- [Yelp: Katz's Delicatessen](https://www.yelp.com/biz/katzs-delicatessen-new-york)",
+      "total" : 16.922104001045227,
+      "usage" : {
+        "input" : 9174,
+        "output" : 868,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "71b1242c",
+      "date" : "2026-12-13",
+      "first" : 14.13788890838623,
+      "id" : "visionpro-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Vision Pro\n_Product · Apple spatial computing headset_\n\nFor a demo room, you're looking at high-end hardware for immersive experiences, but battery life and cost are key constraints for all-day demos.\n\n- **Price:** Starting at $3,699 (256GB); M5 chip with up to 2.5–3 hours battery per charge\n- **What it does:** Mixed-reality headset for 3D apps, media, and spatial computing via visionOS\n- **Demo considerations:** Requires charging between sessions; premium positioning (not mainstream yet)\n- **Availability:** Available in US and 11 other countries through Apple directly\n- **In this context:** Good for high-impact tech demos but pricey for one device; battery life means multiple units or extended breaks needed\n\nSources:\n- [Apple Vision Pro](https://en.wikipedia.org/wiki/Apple_Vision_Pro)\n- [Apple Vision Pro 2026: Price, Specs and Should You Buy?](https://www.metaversewatcher.io/apple-vision-pro-2026-price-specs-guide/)\n- [Apple Vision Pro M5: Price, Specs, Release Date & Buying Guide](https://www.cloudspress.com/apple-vision-pro-m5-release-date-features-specs-price-and-how-to-buy/)",
+      "total" : 15.96526300907135,
+      "usage" : {
+        "input" : 8977,
+        "output" : 730,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "9bee99b8",
+      "date" : "2026-12-13",
+      "first" : 16.817039966583252,
+      "id" : "figma-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Figma\n_Design platform · Collaborative web-based interface design tool_\n\nCloud-based design platform where teams create, iterate, and share UI/UX mockups and prototypes in real-time. The request is asking you to upload the onboarding design mockups there so the team can review them.\n\n- **Purpose:** Create interactive mockups, wireframes, and interface designs that teams can view, comment on, and iterate together\n- **Collaboration:** Multiple people work simultaneously on the same file; @tag teammates for feedback directly in comments\n- **Sharing:** Designs are accessible via web links and can be embedded or exported\n- **Recent additions:** AI agents (2026) automate design tasks; code integration lets designers work with code alongside designs\n- **Part of:** Broader suite including FigJam (whiteboards), Slides, Sites, and other design/product tools\n\n**In this context:** The shared design workspace where your team reviews and collaborates on the onboarding project.\n\nSources:\n- [Figma Unveils AI Agents and Code-Native Design Tools at Config 2026](https://analyticsindiamag.com/ai-news/figma-unveils-ai-agents-and-code-native-design-tools-at-config-2026)\n- [Figma Review 2026: How the Design Tool Became a Product Platform](https://utilo.io/blog/figma-review-2026-design-platform)",
+      "total" : 18.626037955284119,
+      "usage" : {
+        "input" : 8931,
+        "output" : 930,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "31ee9d4b",
+      "date" : "2026-12-13",
+      "first" : 18.65289294719696,
+      "id" : "llama-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Llama\n\n_Language model · Meta's open-source AI family, downloadable and free to use_\n\nA large language model by Meta designed for fine-tuning on domain-specific tasks—improving performance on specialized use cases like support automation, text-to-SQL, and content generation. Latest open-weight versions (Llama 4 Scout and Maverick, released April 2025) are competitive with GPT-4o and run locally.\n\n- **Current versions:** Llama 4 Scout (17B active parameters, fast) and Maverick (400B, strong reasoning); also Llama 3 widely used\n- **Why fine-tune it:** Learn domain-specific style and vocabulary, correct hallucinations, reduce costs vs. API calls, and keep data private on-premises\n- **For support tickets:** Domain-specific Q&A and instruction-following are typical use cases; LoRA and QLoRA make fine-tuning efficient without specialized hardware\n- **Status:** Open-weight, freely downloadable; Meta's newer work is now in proprietary Muse models (April 2026+)\n\n**In this context:** Your team is using Llama as a foundation model and training it on your support data to handle customer tickets better—a proven pattern that typically shows significant accuracy gains.\n\nSources:\n- [Llama (language model)](https://en.wikipedia.org/wiki/Llama_(language_model))\n- [Meta Llama 4 and Llama 4.5: Open-Source AI Reviewed (2026)](https://teachaitools.blog/blog/meta-llama-4-release-open-source-ai-2026)\n- [Fine-tuning Llama-2: Tailoring Models to Unique Applications](https://www.anyscale.com/blog/fine-tuning-llama-2-a-comprehensive-case-study-for-tailoring-models-to-unique-applications)\n- [Fine Tuning LLM for Enterprise: Practical Guidelines and Recommendations](https://arxiv.org/pdf/2404.10779)",
+      "total" : 20.539959907531738,
+      "usage" : {
+        "input" : 9892,
+        "output" : 959,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "c6ec129c",
+      "date" : "2026-12-13",
+      "first" : 14.93332302570343,
+      "id" : "brettonwoods-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Bretton Woods\n_Historical event · 1944 international monetary conference that created the post-WWII currency system_\n\nAn agreement by 44 nations to fix their currencies to the US dollar, which was itself pegged to gold at $35 per ounce. This system governed global currency exchange for 27 years until the US abandoned the gold standard in 1971.\n\n- **When:** July 1944, Mount Washington Hotel in Bretton Woods, New Hampshire\n- **What it did:** Set fixed exchange rates, with the dollar as reserve currency; currencies could only float ±1% from parity\n- **Institutions created:** International Monetary Fund (IMF) and World Bank\n- **Why it mattered:** Replaced chaotic 1930s currency wars; enabled postwar trade and economic reconstruction\n- **Why it ended:** US inflation made the dollar overvalued; Nixon suspended gold convertibility in 1971\n\n**In this context:** This established the gold-standard framework you're reading about—the system your text says currencies were pegged to.\n\nSources:\n- [Creation of the Bretton Woods System](https://www.federalreservehistory.org/essays/bretton-woods-created)\n- [Bretton Woods Conference](https://en.wikipedia.org/wiki/Bretton_Woods_Conference)\n- [The Ghost of Bretton Woods and the Global Economic System](https://www.stlouisfed.org/open-vault/2022/oct/ghost-bretton-woods-global-economic-system)",
+      "total" : 16.59137499332428,
+      "usage" : {
+        "input" : 9063,
+        "output" : 791,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "4cdb4f49",
+      "date" : "2026-12-13",
+      "first" : 16.13954496383667,
+      "id" : "ashes-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# The Ashes\n_Cricket series · Historic Test match rivalry between England and Australia_\n\nThe Ashes is the oldest and most prestigious cricket rivalry, contested every two years in alternating countries. England and Australia have competed for \"The Ashes\" since 1882, when England's cricket symbolically \"died\" and was cremated after a devastating loss.\n\n- **What it is:** A five-match Test series with the trophy consisting of a small urn containing ashes from burned bails (wickets).\n- **2025–26 series:** Australia won 4–1, retaining the Ashes. Travis Head (629 runs) and Mitchell Starc (31 wickets, Player of the Series) led the way. England's only victory came in the 4th Test in Melbourne, ending a 14-year losing streak in Australia.\n- **Prestige:** The most storied contest in cricket; the urn itself is so prized it rarely leaves the MCC Museum at Lord's.\n- **Schedule:** Held every two years alternately in Australia (odd years) and England (even years).\n\n**In this context:** This message refers to the 5th Test at the SCG in January 2026, which Australia won—sealing the series with a 4–1 victory.\n\nSources:\n- [2025–26 Ashes series](https://en.wikipedia.org/wiki/2025-26_Ashes_series)\n- [Australia beat England, Australia won by 5 wickets](https://www.espncricinfo.com/series/the-ashes-2025-26-1455609/australia-vs-england-5th-test-1455615/live-cricket-score)",
+      "total" : 19.046149969100952,
+      "usage" : {
+        "input" : 9024,
+        "output" : 1031,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "33bdafda",
+      "date" : "2026-12-13",
+      "first" : 15.847007989883423,
+      "id" : "piranesi-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Piranesi\n\n_Novel · Prismatic fantasy by Susanna Clarke_\n\nAward-winning standalone that's genuinely unusual: narrated through journal entries by its protagonist exploring an infinite, beautiful, impossible House. Won the Women's Prize for Fiction (2021) and Hugo Award—great discussion material with a satisfying twist.\n\n- **Length:** Under 250 pages—accessible for busy book clubs.\n- **Style:** Dreamlike, meditative, written as fragments; best suited to readers who enjoy literary mystery over plot speed.\n- **Theme:** Memory, identity, reality—elegant philosophical undertones without heaviness.\n- **Acclaim:** Madeline Miller called it \"miraculous\"; New York Times bestseller with strong reader reviews praising its haunting atmosphere.\n- **Why it works for clubs:** Short enough to read comfortably, strange enough to spark debate, clever enough to reward discussion.\n\n**In this context:** Perfect match for your club—the description you noted (\"short, strange and lovely\") is exactly what readers consistently say.\n\nSources:\n- [Piranesi on Wikipedia](https://en.wikipedia.org/wiki/Piranesi_(novel))\n- [Piranesi on Goodreads](https://www.goodreads.com/en/book/show/50202953-piranesi)\n- [Piranesi on Bookshop.org](https://bookshop.org/p/books/piranesi-susanna-clarke/878ecea84a8eca72)",
+      "total" : 17.716732978820801,
+      "usage" : {
+        "input" : 8938,
+        "output" : 806,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "083ff7e9",
+      "date" : "2026-12-13",
+      "first" : 23.447489023208618,
+      "id" : "oppenheimer-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Oppenheimer\n_Film · Christopher Nolan's 2023 biopic about J. Robert Oppenheimer and the Manhattan Project_\n\nAn acclaimed three-hour epic that dominated the 2024 Oscars with seven wins including Best Picture and Best Director. Cillian Murphy and Robert Downey Jr. deliver standout performances in this intricate, dialogue-heavy drama about building the first atomic bomb.\n\n- **Oscars 2024:** Won 7 awards (Best Picture, Director, Actor, Supporting Actor, Cinematography, Editing, Original Score)\n- **Cast & Director:** Cillian Murphy, Robert Downey Jr., Emily Blunt, Matt Damon; directed by Christopher Nolan\n- **Reception:** 93% on Rotten Tomatoes; $983M worldwide (3rd highest 2023)\n- **Runtime:** 180 minutes—substantial but paced for engagement\n- **Style:** Complex narrative structure; heavy dialogue, ambitious scale\n\n**In this context:** Great choice for pre-Oscars hype—the film everyone will be discussing at the party.\n\nSources:\n- [2024 Oscars Winners List](https://www.indiewire.com/awards/results/2024-oscars-winners-list-academy-awards-1234962489/)\n- [Oppenheimer film overview](https://en.wikipedia.org/wiki/Oppenheimer_(film))\n- ['Oppenheimer' wins 7 Oscars including Best Picture](https://www.washingtonpost.com/entertainment/movies/2024/03/10/oppenheimer-oscars-awards-wins-2024/)",
+      "total" : 25.436810970306396,
+      "usage" : {
+        "input" : 14905,
+        "output" : 1248,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "06cc4bc0",
+      "date" : "2026-12-13",
+      "first" : 13.560505986213684,
+      "id" : "paper-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Attention Is All You Need\n\n_Paper · Seminal 2017 Transformer architecture by Vaswani et al._\n\nLandmark machine learning paper introducing the Transformer, a network architecture based entirely on attention mechanisms. It replaced recurrence and convolutions, enabling parallel processing and faster training while improving translation quality—foundational to modern LLMs.\n\n- **Core innovation:** Attention-only architecture with no recurrence or convolutions, allowing full parallelization\n- **Key results:** 27.5 BLEU on English–German translation, requiring significantly less training time than prior methods\n- **Authors:** Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin\n- **Published:** December 2017, NeurIPS; arXiv 1706.03762\n- **Impact:** Among the most-cited ML papers; foundational for modern language models\n\n**In this context:** Your encoder adopts the core Transformer attention design—the standard architecture for sequence processing.\n\nSources:\n- [Attention Is All You Need (arXiv)](https://arxiv.org/abs/1706.03762)\n- [Paper on NIPS proceedings](https://papers.nips.cc/paper/7181-attention-is-all-you-need)\n- [Wikipedia article](https://en.wikipedia.org/wiki/Attention_Is_All_You_Need)",
+      "total" : 15.434031963348389,
+      "usage" : {
+        "input" : 9000,
+        "output" : 749,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "8f7dc34c",
+      "date" : "2026-12-13",
+      "first" : 9.2658630609512329,
+      "id" : "ebitda-numbers",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : false,
+      "sources" : [
+
+      ],
+      "text" : "# EBITDA\n_Concept · Operating profit before interest, taxes, depreciation, and amortization_\n\nEBITDA measures how much cash a company generates from core operations, excluding financing, taxes, and accounting charges. An 18% margin means the company keeps 18 cents per dollar of revenue as operating cash—useful for comparing efficiency across companies or periods.\n\n- **What it includes:** Revenue minus direct costs (labor, materials, overhead), before debt payments, income tax, depreciation, and amortization.\n- **Why it matters here:** Shows operational strength independent of capital structure or accounting methods. Expanding margins despite higher freight costs signals pricing power or efficiency gains.\n- **How to interpret:** Higher EBITDA margins generally mean better operational leverage; 18% is solid for many industries, but varies widely (retail vs. software, for example).\n- **Common use:** Comparing profitability across companies of different sizes, evaluating business health for loans or investment, and assessing management's operational efficiency.\n\n**In this context:** The company is highlighting operational performance as improving, not just top-line growth—and doing so despite inflationary pressures on logistics.\n\nSources:\n- [EBITDA Definition and Use in Financial Analysis](https://www.investopedia.com/terms/e/ebitda.asp)",
+      "total" : 10.988339066505432,
+      "usage" : {
+        "input" : 3971,
+        "output" : 729,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "472d2eb4",
+      "date" : "2026-12-13",
+      "first" : 20.097200989723206,
+      "id" : "idempotent-github",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : false,
+      "sources" : [
+
+      ],
+      "text" : "# Idempotent\n_Concept · An operation that produces the same result whether executed once or multiple times_\n\nIn webhook handlers, idempotency ensures the same transaction won't be charged twice if the webhook is retried due to network failures. This is essential for preventing side effects from automatic retries.\n\n- **Definition:** An operation that always returns the same result and state regardless of how many times it's called.\n- **Why webhooks need it:** Network failures trigger automatic retries; without idempotency, a payment webhook processed twice would charge the customer twice.\n- **How to implement:** Use idempotent keys or state checks—verify a transaction ID before processing rather than just incrementing a balance.\n- **Example:** Instead of `balance += amount`, check `if transaction_id not in processed: balance += amount`.\n\n**In this context:** The PR is fixing a bug where webhook retries were charging customers multiple times—making the handler idempotent prevents that.",
+      "total" : 21.723870038986206,
+      "usage" : {
+        "input" : 4009,
+        "output" : 2082,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "a54c7eba",
+      "date" : "2026-12-13",
+      "first" : 13.55122709274292,
+      "id" : "forcemajeure-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Force Majeure\n_Legal concept · Exemption from liability for unforeseeable, uncontrollable events_\n\nA contract clause that relieves either party from performing their obligations when unforeseen, unavoidable circumstances beyond their control make performance impossible. Here it protects both parties from liability for delays caused by such events.\n\n- **Scope:** Covers natural disasters, wars, government actions, and similar events—as examples here show (fire, flood, war)\n- **Requirements to invoke:** Event must be unforeseeable, beyond the party's control, and not caused by their negligence\n- **What doesn't count:** Events that merely make performance harder, more expensive, or less profitable (like general economic downturns) typically don't qualify\n- **Why it matters:** Prevents one party from being sued for delays or failures caused by circumstances no one could prevent or predict\n\n**In this context:** Mutual protection—neither party can claim damages if external catastrophe prevents timely performance.\n\nSources:\n- [EBSCO Force majeure](https://www.ebsco.com/research-starters/law/force-majeure)\n- [Cambridge Dictionary - Force majeure](https://dictionary.cambridge.edu/us/dictionary/english/force-majeure)\n- [Trial Lawyers Journal - What Is Force Majeure?](https://www.triallawyersjournal.com/articles/what-is-force-majeure/)",
+      "total" : 15.335955023765564,
+      "usage" : {
+        "input" : 8826,
+        "output" : 630,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "06e710d6",
+      "date" : "2026-12-13",
+      "first" : 7.2351480722427368,
+      "id" : "pr-code",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : false,
+      "sources" : [
+
+      ],
+      "text" : "# PR\n_Concept · Pull Request_\n\nA proposed set of code changes submitted for team review and approval before merging into the codebase. Here it's an authentication system fix awaiting review before the standup meeting.\n\n- **Full form:** Pull Request\n- **Purpose:** Enables code review, testing, and discussion before changes go live\n- **In this context:** An auth fix waiting for team review before standup",
+      "total" : 8.7063170671463013,
+      "usage" : {
+        "input" : 3962,
+        "output" : 654,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "6c78d4dd",
+      "date" : "2026-12-13",
+      "first" : 12.794517040252686,
+      "id" : "pr-comms",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : false,
+      "sources" : [
+
+      ],
+      "text" : "# PR Team\n_Organization department · Public Relations, handling media and communications_\n\nThe PR team coordinates external communications and media coverage for the launch. They need the embargo lifted at 9am ET to release press materials and reach journalists on schedule.\n\n- **What it means:** Public Relations — manages media relationships, press releases, and public messaging\n- **Role in launches:** Coordinates media availability, distributes announcements, brief journalists before embargo lift to publish simultaneously at the specified time\n- **Embargo:** A hold on publishing information; lifting it at a fixed time lets all outlets cover the news at once rather than piecemeal\n- **Why timing matters:** 9am ET is likely chosen to hit morning news cycles across time zones and market opening\n\n**In this context:** You're coordinating launch day, and the PR team is saying they need the embargo lifted at that specific hour to execute their media strategy.\n\nSources:\n(No web search needed for this standard business concept)",
+      "total" : 14.827773094177246,
+      "usage" : {
+        "input" : 3963,
+        "output" : 981,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "18caecc7",
+      "date" : "2026-12-13",
+      "first" : 6.7928290367126465,
+      "id" : "sigsegv-terminal",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : false,
+      "sources" : [
+
+      ],
+      "text" : "# SIGSEGV\n_Error signal · Segmentation fault from invalid memory access_\n\nYour program tried to read or write memory it doesn't own or can't access. The \"Address boundary error\" suggests it's accessing a misaligned memory address.\n\n- **What it is:** Signal 11, sent by the OS when a process makes an invalid memory access.\n- **Common causes:** Null pointer dereference, buffer overflow, out-of-bounds array access, stack corruption, or uninitialized pointer.\n- **How to fix it:** Use a debugger (`gdb ./render`) to get a stack trace, enable compiler warnings (`-Wall -Wextra`), or add bounds checks.\n- **In this context:** Your `./render` binary crashed immediately with a memory error—check initialization and pointer arithmetic in your code.",
+      "total" : 8.6696560382843018,
+      "usage" : {
+        "input" : 3979,
+        "output" : 568,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "16c0e9e1",
+      "date" : "2026-12-13",
+      "first" : 22.558506011962891,
+      "id" : "passage-fed",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Fed Rate Decision: Steady Rates and Future Rate Cuts\n\n_News headline · Federal Reserve monetary policy announcement_\n\nThe Fed held its benchmark interest rate unchanged but projected two quarter-point rate cuts coming in 2026, signaling confidence that inflation would ease enough to allow looser policy. This typically reflects a shift toward less restrictive conditions after a period of holding rates to combat inflation.\n\n- **Rates held steady:** The fed funds rate remained at its current level (around 4.25–4.50% based on the 2025 context), unchanged from the previous meeting.\n- **Dot plot signals cuts:** The Fed's projections (\"dot plot\") showed two 25-basis-point rate reductions expected over the following year, reflecting policymakers' expectations of moderating inflation.\n- **What this means:** Holding rates steady prevents further tightening while signaling an eventual pivot toward economic stimulus through rate cuts.\n\n**In this context:** This describes an earlier Fed decision (likely December 2025). The most recent December 9, 2026 meeting actually *raised* rates 25 basis points to 4.0–4.25%, citing strong economic activity and elevated inflation instead—a notably more hawkish stance than the two-cuts signal mentioned here.\n\nSources:\n- [FOMC December 2026 Decision](https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026)\n- [Interest rates live updates](https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html)",
+      "total" : 24.092272043228149,
+      "usage" : {
+        "input" : 10063,
+        "output" : 1491,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "11c3c462",
+      "date" : "2026-12-13",
+      "first" : 18.64262592792511,
+      "id" : "llm-metrics",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# TTFT, TPOT and Throughput\n_Concepts · LLM serving performance metrics_\n\nThree metrics for optimizing LLM inference: responsiveness (time to first token), streaming speed (token generation rate), and capacity (total throughput). Tuning them in this order prioritizes user experience: users notice the first token appearing, then how fast the stream flows, then overall system load.\n\n- **TTFT (Time to First Token):** Time from request to first output token. Dominated by prompt processing and queue delay; typical production target is 500 ms–2 s for chat.\n- **TPOT (Time Per Output Token):** Average gap between tokens after the first. Bandwidth-limited; typical production target is 50–100 ms per token.\n- **Throughput:** Total tokens or requests the system processes per second; reflects serving capacity and cost per request.\n\n**In this context:** Prioritizing TTFT first makes the response feel snappy, then TPOT keeps it streaming smoothly, then throughput scales the system capacity.\n\nSources:\n- [LLM Inference Metrics: TTFT, TPOT, Throughput, Goodput](https://www.cloudraft.io/what-is/llm-inference-metrics)\n- [Understand LLM latency and throughput metrics](https://docs.anyscale.com/llm/serving/benchmarking/metrics)\n- [LLM inference latency: TTFT, tokens per second, and what to measure](https://clickhouse.com/resources/engineering/llm-inference-latency)\n- [Time to first token (TTFT): what it is and how to reduce it](https://telnyx.com/ai-inference/ttft)",
+      "total" : 20.467474937438965,
+      "usage" : {
+        "input" : 8037,
+        "output" : 1221,
+        "searches" : 2
+      }
+    },
+    {
+      "case" : "03ef5702",
+      "date" : "2026-12-13",
+      "first" : 15.899114012718201,
+      "id" : "pic-boarding",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# London Heathrow Airport (LHR)\n_Airport · Europe's busiest, London UK_\n\nYour departure point to JFK. Heathrow is Europe's largest airport by passenger volume, with 51.5M seats scheduled in 2026. Currently operating Terminals 2–5; undergoing £1.3bn upgrade programme this year.\n\n- **Main terminal for your route:** Terminal 3 or 5 (depends on airline)\n- **Status in 2026:** Most congested in Europe; new AI-enabled camera network rolling out for faster turnarounds\n- **Major upgrade:** Terminal 4 terminal renovation starting; baggage system improvements for Terminal 2\n- **Third runway:** Planning application underway; first flights planned within decade\n\n**In this context:** Standard international airport, no current disruptions flagged.\n\nSources:\n- [Heathrow Airport £1.3bn 2026 upgrades](https://www.internationalairportreview.com/news/301247/heathrow-airport-to-invest-1-3bn-in-2026-upgrades-for-terminals-baggage-systems-and-accessibility/)\n- [London Heathrow busiest in Europe 2026](https://www.timeout.com/london/news/worlds-busiest-airports-2026-london-heathrow-europe-120726)\n- [Heathrow airport guide 2026](https://aifly.one/2026/03/london-heathrow-airport-guide/)",
+      "total" : 17.583709955215454,
+      "usage" : {
+        "input" : 9078,
+        "output" : 860,
+        "searches" : 1
+      }
+    },
+    {
+      "case" : "33eff429",
+      "date" : "2026-12-13",
+      "first" : 12.683462023735046,
+      "id" : "pic-grocery",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+
+      ],
+      "text" : "# Gochujang\n_Ingredient · Korean fermented chili paste_\n\nA staple in Korean cooking, gochujang is savory, spicy, and slightly sweet with deep umami. It's made from red chili powder, fermented soybeans, glutinous rice, and salt, then aged to develop its complex flavor.\n\n- **Flavor:** Spicy heat with sweet, salty, and umami notes from fermentation\n- **Common uses:** Bibimbap, tteokbokki, marinades, dipping sauce, and as a base for stews\n- **What you're making:** Likely a Korean dish—your list (eggs, scallions, rice) suggests bibimbap\n- **Where to buy:** Korean grocery stores, Asian sections of supermarkets, or online; widely available now\n- **Storage:** Keeps for months in the fridge after opening in an airtight container\n\n**In this context:** You'll need this as the flavor base for whatever Korean dish you're preparing with those other ingredients.\n\nSources:\n- [My Korean Kitchen - Gochujang Guide](https://mykoreankitchen.com/gochujang-korean-chili-paste/)\n- [Pepper Scale - What Is Gochujang?](https://pepperscale.com/what-is-gochujang/)\n- [That Cute Dish - Gochujang Guide](https://www.thatcutedish.com/what-is-gochujang/)",
+      "total" : 14.456538081169128,
+      "usage" : {
+        "input" : 8753,
+        "output" : 811,
+        "searches" : 1
+      }
+    }
+  ]
+}

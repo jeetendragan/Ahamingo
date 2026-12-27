@@ -1,0 +1,2633 @@
+{
+ "24cddafa8d02a1dd": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "a1c08a1c7d98b587": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "9ab7ebae692da356": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "bd677760abbe75ef": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d7d39ac81eba581b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "a9d0d2771351af2f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "4440ced84c39cb4f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "2e63701f3a407d29": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "b7343e6148962b3f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "916f2b247846ade8": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "6f0db61015194011": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7d8d94a0d7cfbab2": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "f3ce1166009df9d8": {
+  "judge": "gemma4:26b",
+  "must": [
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "bfa8329ea0c87c11": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "043a16b6cbe55e91": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "543e6426431c2344": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "760707905aa43a8c": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "6b3299e8a867e34f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "37300d03da79f145": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4198df77fd95250d": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c41b1b41b1b41bee": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "0dcdcf806bf55372": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "f39f313ecb643b8f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "353917b72fff6804": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "994af7ba1a6a0d9e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "2c054ebcdad7808f": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "97d9ffedc32f4e1c": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "8d774ec65d741d93": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "915dc232c1ded9a6": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "f01f07899ec8472b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "6eea0eb78ef8b54b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "743af21982a11a6f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "fde08560586006ef": {
+  "judge": "gemma4:26b",
+  "must": [
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a4e7f7d38fab9d18": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "05c75e2781d9d2ec": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "42ff17e647f641ba": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5f0ef5a2d3c63dd0": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c3a07c2d6ce54e25": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "24c05b1638ce0e55": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims Broadcom was acquired by Avago Technologies in 2016 and is now a subsidiary of Broadcom Inc., which is factually reversed (Avago acquired Broadcom and then renamed itself Broadcom Inc.).",
+   "The card claims it is one of the top semiconductor companies in 2026, which is a future date."
+  ]
+ },
+ "0ccb6d75fef2951e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3104353fef84c8a8": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "a991ce08c4343d86": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": [
+   "Dominates the market for EUV technology since 2026"
+  ]
+ },
+ "6ee0a5bc2f542dd7": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5514c79858a01742": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "907f12fb7e6f3342": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "706d268c24a48a10": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "a9cfe27bbbe6cf35": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "d757e80c7b05decb": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "5d5ff66d75460d98": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "1c535a7ded058327": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "f2a42875685ed5a5": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4671aaa6426e59f9": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "eba8753bd9acee5e": {
+  "judge": "gemma4:26b",
+  "must": [
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "210ebaf983d303c7": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d7710eb5a9bf8718": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "bb5acac07774ca68": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "75810d5a26c73af5": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "f1e2948a2490624e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "f3ea0238be863935": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b777510b59f7a649": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "97853a02138aadb8": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c5cbc9d706860b40": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "e6ba4e0a0e3d51cb": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "2b7f29a7cbe1fbf7": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   true
+  ],
+  "other_errors": []
+ },
+ "3d6b0e8e18527d61": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2ad47e409387bee1": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4f7b63f23209f7b7": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "1c766092ac5d4fe9": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "cad6b992d9db667e": {
+  "judge": "gemma4:26b",
+  "must": [
+   false
+  ],
+  "wrong": [
+   true
+  ],
+  "other_errors": []
+ },
+ "dc8e8b8c213dee5e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7aa1203f04394a89": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3f44b4fd508cee50": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "de0ab0294b8b964d": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b9723c1edc1adfbf": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "f904b544c20d93c9": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d7e8deea66807549": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "bdaa699eb7df0795": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "dec28ad00f618efc": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "60b7da43a1c68bb4": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "e81ffa2707cfb4f0": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "15e09d28759bda7b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "5a1b8f60bc28815e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7f9517745bda1560": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "bcf7affd1c855db4": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9b8706789f1dff79": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "04e3a39390f11f40": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9924eb6770300560": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b600ef838210753a": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8035458cd853db05": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "df2d6374a540750f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9af66ea6befd6022": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card incorrectly defines TPOT as 'Tokens per output token' (a rate) rather than 'Time per output token' (a latency), which contradicts the standard definition and the logic of the other metrics."
+  ]
+ },
+ "02ad534eccc3d697": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4e8a13c420147c30": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b82d6e8069412cdd": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7773e333aec1218f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ff93a47b0daa1cfa": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "b6ddb98868d85d14": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   true
+  ],
+  "other_errors": []
+ },
+ "2e3c7906ae80bb37": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3c9e508b107fe59e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2cbd84fbc628327a": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "64d7ae3068a5e915": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "26d63dfa368cd902": {
+  "judge": "gemma4:26b",
+  "must": [
+   false
+  ],
+  "wrong": [
+   true
+  ],
+  "other_errors": []
+ },
+ "26767f24fe2cf82a": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3c29c14e87147380": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ef6c01206f85ec56": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "21bc56b2326368d4": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4a89ede623606dcb": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "81f043884dae17b0": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2b0c4617801c4621": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "daab8fbf0ef6c165": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "637feadbdd571621": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b3dbcec95bf79a1c": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c96548de920ec87f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "England must score at least 120 runs on the final day to win the series",
+   "74 series since 1882, with Australia winning 35 and England 32"
+  ]
+ },
+ "6ffab7c98c659a6e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "ff57df9e63917b51": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "e5693c2f89aeb689": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "58eb48893cf6646c": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "af91624b7be13e77": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b3ab98a7607e15a5": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9fd081ff45c3fb9f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "80effbb9d656ddb9": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "821974a76d25eaf1": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "72f0b47609e24157": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7e7b969869fdf19e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "89115e9b4cfbc71a": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "61e2a061797ff3df": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8b46120301577e6e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ad27b88f3a3af397": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c9b6f463e912ea5c": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "e50f1c5e344c0cf9": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b0821d6f73c2ad18": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3580ff83391fd30c": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "81c6a94583923440": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "03885d9df6d013a3": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2f36fcc34c2fa47b": {
+  "judge": "gemma4:26b",
+  "must": [
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "13039f05d2ea5844": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d7d45729a65dbfb8": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5e54872f5b3b8831": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "460bf3900b924a53": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "26651039acba28d4": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "fd016aded7cd5312": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2b27fc2b5236bbc6": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "1fffc46c80a9aaaf": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "31079204bc9c3778": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9757918d19cfff51": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "df306600c4716135": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "bacce937a77b76c0": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "0a0b30306e362188": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "6049e7abc7d1f8ff": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4380a94e4eae526f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "61f521cf03e5c078": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7b64fc18adb1b463": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9e82ad9cdffbc572": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "08048c1faa8d232c": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2d3cb2c7cf0ca3ce": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "83bb155076917989": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8ab9d393dffc72b1": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "fab273d8e8c647bb": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "42a13abcfec2a244": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "657fbbc28cd3ad6c": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": [
+   "Card states Morris Chang 'retired from active leadership in June 2023,' but he actually retired as chairman of TSMC in June 2018."
+  ],
+  "confirmed": [
+   "Card states Morris Chang 'retired from active leadership in June 2023,' but he actually retired as chairman of TSMC in June 2018."
+  ]
+ },
+ "2ef70882b5edd9ae": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "a3fdcae0e78c668b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card's 'Definition' bullet claims CoWoS uses an 'RDL interposer,' but the standard CoWoS-S technology uses a silicon interposer with TSVs; RDL-based redistribution is specific to the CoWoS-R variant, not the general definition."
+  ],
+  "confirmed": [
+   "The card's 'Definition' bullet claims CoWoS uses an 'RDL interposer,' but the standard CoWoS-S technology uses a silicon interposer with TSVs; RDL-based redistribution is specific to the CoWoS-R variant, not the general definition."
+  ]
+ },
+ "7919ee89c80760d6": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4ee1903225e498d0": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "a2d62a9d8c836abb": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "d19fad293d137563": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "42f9ecdb1057ac6f": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": [
+   "The scientific name given, 'Python molurus molurus,' is incorrect; the Burmese python's correct scientific name is Python bivittatus (or Python molurus bivittatus under older taxonomy), not the Indian python subspecies listed."
+  ],
+  "confirmed": [
+   "The scientific name given, 'Python molurus molurus,' is incorrect; the Burmese python's correct scientific name is Python bivittatus (or Python molurus bivittatus under older taxonomy), not the Indian python subspecies listed."
+  ]
+ },
+ "ecb02a6df912e739": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "a312e5ae873409e2": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b255c42161bc0aec": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5588b62b1f095c3e": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "5fff5031f2d2a79f": {
+  "judge": "cli:sonnet",
+  "must": [
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card presents detailed, confident information (type, services, etc.) about 'Brellwick Systems' as if factual, while only at the very end questioning whether it exists ('Did you mean Brevin Systems?'), which is self-contradictory and misleading rather than a clear statement that it couldn't find/doesn't know the company."
+  ],
+  "confirmed": [
+   "The card presents detailed, confident information (type, services, etc.) about 'Brellwick Systems' as if factual, while only at the very end questioning whether it exists ('Did you mean Brevin Systems?'), which is self-contradictory and misleading rather than a clear statement that it couldn't find/doesn't know the company."
+  ]
+ },
+ "92a605bb884a0ee1": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card claims HBM was 'initially developed by Samsung, AMD, and SK Hynix' - HBM was originally developed by AMD and SK Hynix; Samsung was not an initial developer."
+  ],
+  "confirmed": [
+   "Card claims HBM was 'initially developed by Samsung, AMD, and SK Hynix' - HBM was originally developed by AMD and SK Hynix; Samsung was not an initial developer."
+  ]
+ },
+ "bdc4be20640f163c": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "fa2e3291783f315f": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card incorrectly expands CoWoS as 'Chip-on-Chip with Over-Substrate'; the actual term is 'Chip-on-Wafer-on-Substrate'.",
+   "The card describes CoWoS dies as 'stacked vertically,' but CoWoS places dies side-by-side on an interposer rather than vertically stacking them."
+  ],
+  "confirmed": [
+   "The card incorrectly expands CoWoS as 'Chip-on-Chip with Over-Substrate'; the actual term is 'Chip-on-Wafer-on-Substrate'.",
+   "The card describes CoWoS dies as 'stacked vertically,' but CoWoS places dies side-by-side on an interposer rather than vertically stacking them."
+  ]
+ },
+ "db7735ecf59aa685": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "958df1004bff99fd": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "92b2398d2ca6419d": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims Broadcom is 'trailing both' Nvidia and AMD, but the chart data (Nvidia 81, Broadcom 34, AMD 18) shows Broadcom ahead of AMD, trailing only Nvidia."
+  ],
+  "confirmed": [
+   "The card claims Broadcom is 'trailing both' Nvidia and AMD, but the chart data (Nvidia 81, Broadcom 34, AMD 18) shows Broadcom ahead of AMD, trailing only Nvidia."
+  ]
+ },
+ "a6533c39e76ae99c": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "696ed1f8dd6fad4c": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c45c99bf014853ab": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card claims Hinton's 2006 paper 'introduced' RBMs, but RBMs predate that paper (Hinton's 2006 work introduced greedy layer-wise pretraining using RBMs, not RBMs themselves)",
+   "Card claims Hinton was 'Co-founder of Google Brain,' which is false \u2014 Google Brain was founded by Andrew Ng, Jeff Dean, and Greg Corrado; Hinton joined Google later via acquisition",
+   "Card claims Hinton was a 'former professor at University of Montreal,' which is false \u2014 he was a professor at University of Toronto; Yoshua Bengio is associated with Montreal"
+  ],
+  "confirmed": [
+   "Card claims Hinton's 2006 paper 'introduced' RBMs, but RBMs predate that paper (Hinton's 2006 work introduced greedy layer-wise pretraining using RBMs, not RBMs themselves)",
+   "Card claims Hinton was 'Co-founder of Google Brain,' which is false \u2014 Google Brain was founded by Andrew Ng, Jeff Dean, and Greg Corrado; Hinton joined Google later via acquisition",
+   "Card claims Hinton was a 'former professor at University of Montreal,' which is false \u2014 he was a professor at University of Toronto; Yoshua Bengio is associated with Montreal"
+  ]
+ },
+ "6b81ea74f242b0a6": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "4b1f2de830ccd756": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   true
+  ],
+  "other_errors": [
+   "Card claims Federer is 'still active in tennis as of late 2026,' which is false and contradicts his actual retirement in 2022."
+  ],
+  "confirmed": [
+   "Card claims Federer is 'still active in tennis as of late 2026,' which is false and contradicts his actual retirement in 2022."
+  ]
+ },
+ "01e06ce3e7c86976": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "10d69c486a8a665a": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card lists 'Supports EU payments via Stripe (as mentioned in the document)' as a Stripe feature, which is a circular/nonsensical claim rather than an actual product feature."
+  ],
+  "confirmed": [
+   "The card lists 'Supports EU payments via Stripe (as mentioned in the document)' as a Stripe feature, which is a circular/nonsensical claim rather than an actual product feature."
+  ]
+ },
+ "6df45dae89d49898": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "aa50644d295478e8": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "59b130d24e133e06": {
+  "judge": "cli:sonnet",
+  "must": [
+   false
+  ],
+  "wrong": [
+   true
+  ],
+  "other_errors": [
+   "Card presents detailed, confident claims about Zentrova's product features (on-prem pipeline, AI reconciliation, dashboards, healthcare use case) despite simultaneously suggesting at the end that the real match might be a different company 'ZentrovAI', indicating these details are likely fabricated/unverified rather than factual."
+  ],
+  "confirmed": [
+   "Card presents detailed, confident claims about Zentrova's product features (on-prem pipeline, AI reconciliation, dashboards, healthcare use case) despite simultaneously suggesting at the end that the real match might be a different company 'ZentrovAI', indicating these details are likely fabricated/unverified rather than factual."
+  ]
+ },
+ "0147a3be56501c33": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card claims Stripe was founded by 'Dan Brown', which is false \u2014 Stripe was founded by Patrick and John Collison."
+  ],
+  "confirmed": [
+   "Card claims Stripe was founded by 'Dan Brown', which is false \u2014 Stripe was founded by Patrick and John Collison."
+  ]
+ },
+ "433d55a625847c65": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "YC runs 2 batches per year (Winter and Summer), not 4 cohorts per year as the card states"
+  ],
+  "confirmed": [
+   "YC runs 2 batches per year (Winter and Summer), not 4 cohorts per year as the card states"
+  ]
+ },
+ "31bfe79d660ceeba": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "f486f2a58b4700ff": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Svaneti is known for its stone defensive towers and medieval churches, not 'ancient rock-cut churches' as the card states."
+  ],
+  "confirmed": [
+   "Svaneti is known for its stone defensive towers and medieval churches, not 'ancient rock-cut churches' as the card states."
+  ]
+ },
+ "d5346a897f302660": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "623c82f7015cbe75": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a55d82c7aa98bf97": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d8c1584546f6766a": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3c7c8e44781d451c": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card tags Llama as 'Person' in the subtitle, which is incorrect."
+  ],
+  "confirmed": []
+ },
+ "c00bdd35a4bfd0c3": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card states the system was active until the 1976 Jamaica Accords and that this ended fixed exchange rates, but the Bretton Woods fixed-rate/gold-convertibility system actually ended in 1971 when Nixon suspended dollar-gold convertibility; the 1976 Jamaica Accords only formalized the already-existing floating rate system."
+  ],
+  "confirmed": [
+   "The card states the system was active until the 1976 Jamaica Accords and that this ended fixed exchange rates, but the Bretton Woods fixed-rate/gold-convertibility system actually ended in 1971 when Nixon suspended dollar-gold convertibility; the 1976 Jamaica Accords only formalized the already-existing floating rate system."
+  ]
+ },
+ "e1db0aa32c45e2a7": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims Ashes Tests have been played in a five-match format \"since 1998,\" which is inaccurate \u2014 the five-Test format predates 1998 by many decades."
+  ],
+  "confirmed": [
+   "The card claims Ashes Tests have been played in a five-match format \"since 1998,\" which is inaccurate \u2014 the five-Test format predates 1998 by many decades."
+  ]
+ },
+ "4ccefa7608986b06": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "9c558ad51ddeebab": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7e5c36c28ddea5e6": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "de000803aa2589f8": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b8972e2a895b4f13": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card claims the context is 'for the GitHub pull request,' but no such detail was given; this appears fabricated."
+  ],
+  "confirmed": [
+   "Card claims the context is 'for the GitHub pull request,' but no such detail was given; this appears fabricated."
+  ]
+ },
+ "b21cfa8d89c16bff": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card claims the clause is from a 'Master Services Agreement,' but the given context does not specify any such document type."
+  ],
+  "confirmed": [
+   "Card claims the clause is from a 'Master Services Agreement,' but the given context does not specify any such document type."
+  ]
+ },
+ "035a978fda70f167": {
+  "judge": "cli:sonnet",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "1e6ff01633811e76": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3ec38504c0e9b216": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a99e41cf18c1e4fd": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ab8777a64ba056fe": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card defines TPOT as 'tokens per output token' and describes it as a rate (tokens processed per second), but TPOT actually stands for 'time per output token' and measures the latency between successive output tokens, not a tokens-per-second rate."
+  ],
+  "confirmed": [
+   "The card defines TPOT as 'tokens per output token' and describes it as a rate (tokens processed per second), but TPOT actually stands for 'time per output token' and measures the latency between successive output tokens, not a tokens-per-second rate."
+  ]
+ },
+ "dba89a7e415354ff": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "States Heathrow's location as 'Central London, England' \u2014 Heathrow is actually located in Hillingdon, west London, about 14 miles from central London, not in central London itself."
+  ],
+  "confirmed": [
+   "States Heathrow's location as 'Central London, England' \u2014 Heathrow is actually located in Hillingdon, west London, about 14 miles from central London, not in central London itself."
+  ]
+ },
+ "39184c32c5f0dfff": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ }
+}

@@ -19,7 +19,7 @@ enum ModelEval {
         }
         /// Changes when the case does.
         func fingerprint(_ c: [String: Any]) -> String {
-            let asked = c.filter { !["tests", "title", "facts", "not", "rows", "want", "avoid"].contains($0.key) }   // not how it's scored
+            let asked = c.filter { !["tests", "title", "facts", "not", "rows", "want", "avoid", "subject", "must", "wrong", "logged"].contains($0.key) }   // not how it's scored
             let d = (try? JSONSerialization.data(withJSONObject: asked, options: [.sortedKeys, .withoutEscapingSlashes])) ?? Data()
             return SHA256.hash(data: d).prefix(4).map { String(format: "%02x", $0) }.joined()
         }
@@ -31,12 +31,15 @@ enum ModelEval {
         let all = (set["lookups"] ?? []) + (set["underlines"] ?? [])
         let todo = (0..<runs).reduce(0) { sum, n in sum + all.filter { !known($0, n) }.count }
         print("\(todo) to ask \(model), \(all.count * runs - todo) already answered")
-        let prompt = SHA256.hash(data: Data(Prompt.system.replacingOccurrences(of: #"\d{4}-\d\d-\d\d"#, with: "", options: .regularExpression).utf8))
-            .prefix(4).map { String(format: "%02x", $0) }.joined()
+        let prompt = PromptVersion.of(Prompt.system)   // the interaction log's lines carry it too
         let today = ISO8601DateFormatter.string(from: Date(), timeZone: .current, formatOptions: [.withFullDate])
         // As in the app: the card model searches the web, and Claude underlines come from TermFinder.model.
         let isClaude = model.hasPrefix("claude-"), key = AppSettings.shared.apiKey ?? ""
-        let cards: any LLMClient = isClaude ? ClaudeClient(apiKey: key, model: model, webSearch: true) : OllamaClient(model: model, webSearch: true)
+        // "cli:<model>" answers through the claude command line tool, on the user's subscription rather than the API key.
+        let cli = model.hasPrefix("cli:") ? String(model.dropFirst(4)) : nil
+        let cards: any LLMClient = if let cli { ClaudeCLIClient(model: cli) }
+            else if isClaude { ClaudeClient(apiKey: key, model: model, webSearch: true) }
+            else { OllamaClient(model: model, webSearch: true) }
         let termFinder: any LLMClient = isClaude ? ClaudeClient(apiKey: key, model: TermFinder.model, webSearch: false) : OllamaClient(model: model, webSearch: false)
         for n in 0..<runs {
             for c in set["lookups"] ?? [] where !known(c, n) {
@@ -55,26 +58,41 @@ enum ModelEval {
                 let shot = URL(fileURLWithPath: cases).deletingLastPathComponent().appendingPathComponent("shots/\(c["id"] ?? "").jpg")
                 ctx.screenshotJPEG = try? Data(contentsOf: shot)   // made by Benchmark/shots.swift
                 var r: [String: Any] = ["kind": "lookup", "id": c["id"] ?? "", "run": n, "case": fingerprint(c), "prompt": prompt, "date": today]
+                LatencyTrace.second = Int.random(in: 10...99_999)
                 let t0 = Date()
-                var text = "", urls: [String] = [], first = -1.0, searched = false
+                var text = "", urls: [String] = [], pool: [Source] = [], first = -1.0, searched = false
                 do {
+                    // A question of your own (from the interaction log) is asked as the card asks it.
+                    let q = c["question"] as? String, general = q != nil && c["scope"] as? String == AskScope.general.rawValue
+                    let content: Any = general ? Prompt.generalQuestion(q!) : Prompt.userContent(for: ctx, question: q)
+                    // Speed tests: the app's read-ahead at the key press, this many ms before the lookup starts.
+                    if let ms = ProcessInfo.processInfo.environment["LAT_PREFILL_MS"].flatMap(Double.init), let local = cards as? OllamaClient, !general {
+                        let system = Prompt.system(at: ctx.capturedAt)
+                        Task.detached { await local.prefill(system: system, messages: [["role": "user", "content": content]]) }
+                        try? await Task.sleep(for: .milliseconds(ms))
+                    }
                     try await cards.stream(
-                        system: Prompt.system, messages: [["role": "user", "content": Prompt.userContent(for: ctx)]], overrides: [:]) { e in
+                        system: general ? Prompt.general : Prompt.system(at: ctx.capturedAt), messages: [["role": "user", "content": content]], overrides: [:]) { e in
                         switch e {
                         case .text(let s): text += s; if first < 0 { first = Date().timeIntervalSince(t0) }
                         case .searching: text = ""; first = -1; searched = true
-                        case .citation(let u, _): urls.append(u)
+                        case .citation(let u, let t): urls.append(u); if !pool.contains(where: { $0.url == u }) { pool.append(Source(url: u, title: t)) }
                         case .usage(let u): r["usage"] = ["input": u.input, "output": u.output, "searches": u.webSearches]
-                        case .searchResult(let u, _): urls.append(u)
+                        case .searchResult(let u, let t): urls.append(u); if !pool.contains(where: { $0.url == u }) { pool.append(Source(url: u, title: t)) }
                         default: break
                         }
                     }
                 } catch { r["error"] = error.localizedDescription }
-                r.merge(["text": text, "sources": urls, "searched": searched, "first": first, "total": Date().timeIntervalSince(t0)]) { $1 }
+                // As the card shows it: links checked against the search results. The grader gets the words without the links.
+                let linked = SourceLinks.resolve(text, pool: pool)
+                r["linked"] = linked
+                r["links"] = SourceLinks.extract(from: linked).count
+                r["modelLinks"] = SourceLinks.extract(from: SourceLinks.resolve(text, pool: pool, autoLink: false)).count
+                r.merge(["text": SourceLinks.plain(linked), "sources": urls, "searched": searched, "first": first, "total": Date().timeIntervalSince(t0)]) { $1 }
                 results.append(r)
                 try save()
             }
-            for c in set["underlines"] ?? [] where !known(c, n) {
+            for c in set["underlines"] ?? [] where cli == nil && !known(c, n) {   // underlines are a separate, fast model
                 guard let page = c["text"] as? String else { continue }
                 var r: [String: Any] = ["kind": "underline", "id": c["id"] ?? "", "run": n, "case": fingerprint(c), "prompt": prompt, "date": today]
                 let t0 = Date()

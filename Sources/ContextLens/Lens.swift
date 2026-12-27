@@ -26,10 +26,132 @@ final class LensViewModel: ObservableObject {
     @Published var error: String?
     @Published var sources: [Source] = []
     @Published var contextSummary = ""
+    @Published var size = CardSize.small
+    /// The list of previous chats over the card (small and medium)…
+    @Published var chatsOpen = false
+    /// …and beside it when almost full, which stays as you left it.
+    @Published var chatsBeside = UserDefaults.standard.bool(forKey: "chatsBeside")
+    let chats = HistoryModel()
+    /// Set in the app's main window (MainScreen.swift): a chat there is never about the screen, and it asks for the AI
+    /// when the question is sent, since Settings may have changed while the window was open.
+    var windowClient: (() -> (any LLMClient)?)?
+
+    /// The window's page for a new chat: the question box, with nothing read from the screen.
+    func waitInWindow() {
+        cancel()
+        reading = false
+        var c = CapturedContext()
+        c.appName = "Ahamingo"
+        context = c
+        log = LogContext(session: savedID, c)
+        subject = ""
+        turns = [Turn()]
+        contextSummary = "Ahamingo"
+        opening = .ask
+        mode = .ask
+        metricsSource = "window"
+        focusTick += 1
+    }
+
+    func focusBox() { focusTick += 1 }
+
+    func toggleChats() {
+        if size == .full {
+            chatsBeside.toggle()
+            UserDefaults.standard.set(chatsBeside, forKey: "chatsBeside")
+        } else {
+            chatsOpen.toggle()
+        }
+        if size == .full ? chatsBeside : chatsOpen {
+            CardHistory.shared.load()
+            chats.query = ""
+            chats.highlighted = size == .full ? -1 : 0
+            Metrics.shared.record("history_open", ["cards": CardHistory.shared.cards.count, "from": size == .full ? "beside" : "card"])
+        } else {
+            focusTick += 1
+        }
+    }
+
+    // Ask mode (AskMode.swift): until the first words appear, a card can still become an answer to the user's own question.
+    @Published private(set) var mode: CardMode = .explain
+    /// What's in the question box. Typing while the explanation is on its way turns the card into a question.
+    @Published var draft = "" {
+        didSet {
+            guard draft != oldValue else { return }
+            if draft.trimmed.isEmpty {
+                // Typed, then deleted it all: the menu and its countdown come back.
+                if let set = typedAway, menu.isEmpty, choosing, !isWorking { typedAway = nil; reopenMenu(set) }
+                return
+            }
+            if !menu.isEmpty { typedAway = (menu, highlighted); closeMenu() }   // typing picks "ask a question"
+            if choosing { setMode(.ask) }
+        }
+    }
+
+    // The snip card (SnipMenu.swift): Explain this · Summarize my view · Start typing, the highlighted one runs after a countdown.
+    @Published private(set) var menu: [SnipChoice] = []
+    @Published private(set) var highlighted = 0
+    /// How far the countdown has run, 0 to 1.
+    @Published private(set) var countdown = 0.0
+    @Published private(set) var counting = false
+    private var countdownTimer: Timer?
+    private var countdownStart = Date()
+    /// The number showing: 3, 2 or 1, whatever the speed.
+    var secondsLeft: Int { min(3, max(1, Int((3 * (1 - countdown)).rounded(.up)))) }
+    var isReading: Bool { reading }
+    /// The window title, for "Summarize my view".
+    var pageName: String { context?.windowTitle ?? "" }
+    /// The text the card is about.
+    @Published private(set) var subject = ""
+    /// This conversation in the saved list (CardHistory.swift); a reopened card keeps its old one.
+    private(set) var savedID = UUID()
+    private var savedCreated = Date()
+    /// This card in the interaction log (InteractionLog.swift), if that's on.
+    private(set) lazy var log = LogContext(session: savedID)
+    /// What was done with the answers, for the log.
+    var signals = AnswerSignals()
+    /// The last answer's line in the log, for a rating to point at.
+    private var answerID: UUID?
+    /// Thumbs up or down on the last answer.
+    @Published private(set) var rating: Rating?
+    /// What was off, for a thumbs down.
+    @Published private(set) var reason: String?
+    /// Feedback being typed under the answer, after either thumb.
+    @Published var note = ""
+    /// Notices from this run's searches, added to the answer when it finishes.
+    private var notices: [String] = []
+    @Published private(set) var feedbackOpen = false
+    /// "Saved" shows for a moment.
+    @Published private(set) var noteSaved = false
+    /// A question asked before the card could take it: it's asked as soon as it can be.
+    @Published private(set) var queued: String?
+    /// How the card opens. The ask shortcut makes it wait for a question whatever Settings says.
+    private(set) var opening = CardOpening.current
+    /// Opened with the ask shortcut: just the summarize choice and the question box, no wut?/ask chips.
+    private(set) var askShortcut = false
+    /// Still reading the screen: nothing to send yet.
+    private var reading = false
+    private var context: CapturedContext?
+    /// The run whose events count. A cancelled one can still deliver a few.
+    private var runID = UUID()
 
     private var task: Task<Void, Never>?
     private var client: (any LLMClient)?
     private var history: [[String: Any]] = []
+    /// The system prompt of this card's conversation: the card's, or the answer box's for a general question.
+    private var system = Prompt.system + PersonaStore.active.promptLine
+    /// Questions the person may ask next, shown under the last answer (FollowUps.swift).
+    @Published private(set) var suggestions: [String] = []
+    private var suggestTask: Task<Void, Never>?
+    /// The person's photo, on a card about one (PersonPhoto.swift).
+    @Published private(set) var photo: PersonPhoto?
+    /// Finds it. Only cards on screen have one, so tests, renders and demos never ask Wikipedia.
+    var photoFinder: PhotoFinder?
+    /// A map, directions and pictures on a card about a place (Places.swift). Like the photo, only cards on screen look for them.
+    @Published private(set) var place: PlaceInfo?
+    var placeFinder: PlaceFinder?
+    /// What the card's first question turned out to be about (nil: no question yet).
+    private(set) var scope: AskScope?
     private var stopReason: String?
     private var searchResults: [Source] = []
     private var started = Date()
@@ -51,8 +173,18 @@ final class LensViewModel: ObservableObject {
         voice.hints = { [weak self] in VoiceHints.from(markdown: self?.turns.first?.markdown ?? "") }
     }
 
-    func showReading() {
+    /// `askFirst`: a card opened with the shortcut, which waits for a question if Settings says so.
+    /// `ask`: opened with the ask shortcut, so it waits for a question (Tab still explains).
+    func showReading(askFirst: Bool = false, ask: Bool = false) {
         cancel()
+        if ask { opening = .ask; askShortcut = true }
+        closeMenu()
+        reading = true
+        context = nil
+        subject = ""
+        photo = nil
+        place = nil
+        mode = (askFirst || ask) && opening == .ask ? .ask : .explain
         turns = [Turn()]
         sources = []
         error = nil
@@ -67,26 +199,386 @@ final class LensViewModel: ObservableObject {
 
     private func showError(_ message: String, kind: String?, status httpStatus: Int? = nil) {
         if runOpen { recordRun(outcome: "error", errorKind: kind ?? "other", status: httpStatus) }
+        // A request that failed is in the log already; this is for what never got that far.
+        if answerID == nil { InteractionLog.shared.write("card_error", ["message": message, "source": metricsSource], in: log) }
+        reading = false
         isWorking = false
         status = ""
+        if let q = queued { queued = nil; draft = q }   // give the question back
         error = message
         onDone?(self)
     }
 
     func start(context: CapturedContext, client: any LLMClient) {
+        let waiting = queued
         cancel()
+        photo = nil
+        place = nil
+        reading = false
         self.client = client
+        self.context = context
+        log = LogContext(session: savedID, context)
+        let what = context.selection ?? context.hoveredSentence ?? context.hoveredWord ?? context.elementText
+            ?? context.windowTitle.map { "This page: \($0)" } ?? ""
+        subject = String(what.trimmed.prefix(300))
         turns = [Turn()]
         sources = []
         error = nil
         contextSummary = context.summaryLine
+        if let waiting {
+            askFirst(waiting, context)
+        } else if askShortcut, mode == .ask {
+            openMenu(SnipChoice.menu(for: context))
+        } else if mode == .explain {
+            explain(context, after: opening == .explain ? CardOpening.explainDelay : 0)
+        }
+    }
+
+    /// What a card from the one-shortcut menu (SmartMenu.swift) starts with: the person already picked.
+    enum Start {
+        case explain
+        /// A question, routed screen or web like a typed one.
+        case ask(String)
+        /// A question about the screen, always answered from it.
+        case screen(String)
+        /// The question box, focused.
+        case waitForQuestion
+    }
+
+    /// Like `start`, but runs what was picked in the menu without a menu or countdown of its own.
+    func begin(_ what: Start, context: CapturedContext, client: any LLMClient) {
+        cancel()
+        reading = false
+        self.client = client
+        self.context = context
+        log = LogContext(session: savedID, context)
+        let target = context.selection ?? context.hoveredSentence ?? context.hoveredWord ?? context.elementText
+            ?? context.windowTitle.map { "This page: \($0)" } ?? ""
+        subject = String(target.trimmed.prefix(300))
+        turns = [Turn()]
+        sources = []
+        error = nil
+        contextSummary = context.summaryLine
+        switch what {
+        case .explain:
+            mode = .explain
+            explain(context)
+        case .ask(let q):
+            askFirst(q, context)
+        case .screen(let q):
+            stopRun()
+            mode = .ask
+            turns = [Turn(question: q)]
+            answerFirst(q, context, .screen)
+        case .waitForQuestion:
+            opening = .ask
+            askShortcut = true
+            mode = .ask
+            isWorking = false
+            status = ""
+            focusTick += 1
+        }
+    }
+
+    /// The card can still be either an explanation or an answer: no answer has begun to show.
+    var choosing: Bool {
+        guard opening != .explainOnly, turns.count == 1, turns[0].question == nil,
+              turns[0].markdown.trimmed.isEmpty else { return false }
+        return reading || context != nil
+    }
+
+    func setMode(_ m: CardMode) {
+        guard choosing, m != mode else { return }
+        mode = m
+        error = nil
+        guard !reading, let context else { return }   // start() goes by the mode
+        stopRun()
+        turns = [Turn()]
+        sources = []
+        if m == .explain { explain(context) }
+    }
+
+    // MARK: Snip menu
+
+    /// The row that just ran, for its flash (cleared once the card moves on).
+    @Published private(set) var fired: Int?
+    private var lastTick = 0
+
+    // Typing experience (TypingFeel.swift).
+    /// Bumped on send, for the box's flash.
+    @Published private(set) var sentTick = 0
+
+    /// Where the question being typed would be answered from, while it's the card's first question.
+    func routeGuess(_ draft: String) -> AskScope? {
+        guard windowClient == nil, choosing, let context, draft.trimmed.count >= 3 else { return nil }
+        let q = AskStarters.expand(draft.trimmed)
+        return AskScope.quick(q, context: context) ?? .general
+    }
+
+    /// The ghost completion for the draft.
+    func ghost(_ draft: String) -> String? {
+        let menuQs = (menu + (typedAway?.0 ?? [])).compactMap { c -> String? in if case .question(let q) = c { return q } else { return nil } }
+        return TypingFeel.ghost(for: draft, in: suggestions + menuQs, past: TypingFeel.history)
+    }
+
+    func acceptGhost() -> Bool {
+        guard TypingFeel.current.ghost, let rest = ghost(draft) else { return false }
+        draft += rest
+        return true
+    }
+
+    /// The menu as it was when typing closed it, to bring back if the box is emptied again.
+    private var typedAway: ([SnipChoice], Int)?
+
+    private func reopenMenu(_ set: ([SnipChoice], Int)) {
+        menu = set.0
+        highlighted = min(set.1, menu.count - 1)
+        fired = nil
+        restartCountdown()
+    }
+
+    func openMenu(_ choices: [SnipChoice]) {
+        typedAway = nil
+        menu = choices
+        highlighted = 0
+        fired = nil
+        CardSounds.shared.play(.open)
+        restartCountdown()
+        offerScreenQuestions()
+    }
+
+    /// Questions about the screen itself, added under "Summarize my view" when the fast model finds some.
+    private func offerScreenQuestions() {
+        guard FollowUps.enabled, let judge = AppSettings.shared.makeTermClient()?.logged("suggest-questions", log),
+              let page = context?.pageText, page.count >= 200 else { return }
+        let id = runID, title = context?.windowTitle
+        suggestTask = Task { [weak self] in
+            let found = await FollowUps.forScreen(title: title, page: page, client: judge)
+            guard let self, !Task.isCancelled, self.runID == id, !self.menu.isEmpty, !found.isEmpty else { return }
+            self.addQuestions(found)
+        }
+    }
+
+    func addQuestions(_ qs: [String]) {
+        guard let at = menu.firstIndex(of: .type) else { return }
+        withAnimation(.easeOut(duration: 0.25)) {
+            menu.insert(contentsOf: qs.map { SnipChoice.question($0) }, at: at)
+            if highlighted >= at { highlighted += qs.count }
+        }
+    }
+
+    func closeMenu() {
+        fired = nil
+        countdownTimer?.invalidate()
+        countdownTimer = nil
+        counting = false
+        countdown = 0
+        menu = []
+    }
+
+    func highlight(_ i: Int) {
+        guard menu.indices.contains(i), i != highlighted else { return }
+        highlighted = i
+        CardSounds.shared.play(.move)
+        restartCountdown()
+    }
+
+    /// The pointer moved over the card: the person is choosing, so the countdown waits. Hover picks a row without running it.
+    @Published private(set) var paused = false
+    func pointerInMenu(_ inside: Bool, row: Int? = nil) {
+        guard !menu.isEmpty else { return }
+        if let row, menu.indices.contains(row), row != highlighted {
+            highlighted = row
+            CardSounds.shared.play(.move)
+        }
+        if inside {
+            countdownTimer?.invalidate()
+            paused = SnipCountdown.seconds > 0 && menu[highlighted].counts
+            counting = paused
+            if row != nil { countdown = 0 }
+        } else if paused {
+            paused = false
+            // Back out of the card: carry on with a little time left.
+            let seconds = SnipCountdown.seconds
+            countdown = max(countdown, 1 - min(1.5, seconds) / seconds)
+            resumeCountdown(seconds)
+        }
+    }
+
+    func stopCountdown() {
+        countdownTimer?.invalidate()
+        counting = false
+        paused = false
+        countdown = 0
+    }
+
+    func moveHighlight(_ by: Int) {
+        guard !menu.isEmpty else { return }
+        highlight((highlighted + by + menu.count) % menu.count)
+    }
+
+    func choose(_ i: Int, auto: Bool = false) {
+        guard menu.indices.contains(i), let context else { return }
+        let choice = menu[i]
+        // A beat of flash and pop before the card turns into the answer.
+        if let f = fired, f != i { return }
+        if fired == nil, choice != .type {
+            fired = i
+            countdownTimer?.invalidate()
+            counting = false
+            CardSounds.shared.play(.fire)
+            Task { @MainActor [weak self] in
+                try? await Task.sleep(for: .milliseconds(160))
+                guard let self, self.fired == i else { return }
+                self.choose(i, auto: auto)
+            }
+            return
+        }
+        Metrics.shared.record("snip", ["choice": choice.key, "auto": auto, "options": menu.map(\.key).joined(separator: ",")])
+        closeMenu()
+        switch choice {
+        case .snip: setMode(.explain)
+        case .summarize: askFirst(AskStarters.summarize, context)
+        case .question(let q): askFirst(q, context)
+        case .type: focusTick += 1
+        }
+    }
+
+    /// Bumped to put the cursor in the question box.
+    @Published private(set) var focusTick = 0
+
+    private func restartCountdown() {
+        countdownTimer?.invalidate()
+        countdown = 0
+        paused = false
+        let seconds = SnipCountdown.seconds
+        // With VoiceOver on, nothing runs before the row has been read out.
+        counting = seconds > 0 && menu.indices.contains(highlighted) && menu[highlighted].counts
+            && !NSWorkspace.shared.isVoiceOverEnabled
+        guard counting else { return }
+        resumeCountdown(seconds)
+    }
+
+    private func resumeCountdown(_ seconds: Double) {
+        countdownTimer?.invalidate()
+        counting = true
+        countdownStart = Date().addingTimeInterval(-countdown * seconds)
+        lastTick = 0
+        let timer = Timer(timeInterval: 1.0 / 30, repeats: true) { [weak self] _ in
+            MainActor.assumeIsolated { self?.tick(seconds) }
+        }
+        RunLoop.main.add(timer, forMode: .common)
+        countdownTimer = timer
+    }
+
+    private func tick(_ seconds: Double) {
+        guard counting, !paused else { return }
+        countdown = min(1, Date().timeIntervalSince(countdownStart) / seconds)
+        if secondsLeft != lastTick, countdown < 1 {
+            lastTick = secondsLeft
+            CardSounds.shared.play(.count(secondsLeft))
+        }
+        if countdown >= 1 { choose(highlighted, auto: true) }
+    }
+
+    func toggleMode() { setMode(mode == .ask ? .explain : .ask) }
+
+    private func explain(_ context: CapturedContext, after delay: Double = 0) {
+        system = Prompt.system(at: context.capturedAt) + PersonaStore.active.promptLine
+        scope = nil
         history = [["role": "user", "content": Prompt.userContent(for: context)]]
+        guard delay > 0 else { return run() }
+        isWorking = true
+        status = PersonaStore.active.working
+        task = Task { [weak self] in
+            try? await Task.sleep(for: .seconds(delay))
+            if !Task.isCancelled { self?.run() }
+        }
+    }
+
+    /// The card's first answer is to the user's own question, in place of the explanation. A question about
+    /// what's on screen is answered with it; any other question like a web search, without it (AskScope).
+    private func askFirst(_ q: String, _ context: CapturedContext) {
+        if !menu.isEmpty { closeMenu() }   // a question asked any way ends the menu
+        typedAway = nil
+        stopRun()
+        mode = .ask
+        error = nil
+        sources = []
+        turns = [Turn(question: q)]
+        if windowClient != nil { return answerFirst(q, context, .general) }
+        if let scope = AskScope.quick(q, context: context) { return answerFirst(q, context, scope) }
+        guard let judge = AppSettings.shared.makeTermClient()?.logged("scope", log, ["question": q]) else { return answerFirst(q, context, .screen) }
+        isWorking = true
+        status = PersonaStore.active.working
+        let id = UUID()
+        runID = id
+        task = Task { [weak self] in
+            let scope = await AskScope.classify(q, context: context, client: judge)
+            guard let self, self.runID == id, !Task.isCancelled else { return }
+            self.answerFirst(q, context, scope)
+        }
+    }
+
+    /// For --render-card: an answered question with its scope.
+    func debugShowScoped(question: String, scope: AskScope, markdown: String) {
+        self.scope = scope
+        mode = .ask
+        turns = [Turn(question: question, markdown: markdown)]
+        sources = []
+        isWorking = false
+    }
+
+    /// The guess was wrong: answer the first question again the other way (from the screen, or from the web).
+    func switchScope() {
+        guard let scope, let context, let q = turns.first?.question, turns.count == 1 else { return }
+        signals.switchedScope += 1   // the guess was wrong
+        stopRun()
+        error = nil
+        sources = []
+        turns = [Turn(question: q)]
+        answerFirst(q, context, scope == .screen ? .general : .screen)
+    }
+
+    private func answerFirst(_ q: String, _ context: CapturedContext, _ scope: AskScope) {
+        lensLog.notice("ask scope: \(scope.rawValue, privacy: .public)")
+        self.scope = scope
+        system = (scope == .general ? Prompt.general : Prompt.system(at: context.capturedAt)) + PersonaStore.active.promptLine
+        history = [["role": "user", "content": scope == .general
+            ? Prompt.generalQuestion(q) : Prompt.userContent(for: context, question: q)]]
         run()
     }
 
     func ask(_ question: String) {
-        let q = question.trimmed
-        guard !q.isEmpty, !isWorking, let last = turns.last, !last.markdown.isEmpty else { return }
+        var q = question.trimmed
+        if let windowClient, choosing, !q.isEmpty {
+            guard let now = windowClient() else {
+                draft = q   // no AI set up: keep the question and show where to do that
+                return openSettings(.ai)
+            }
+            client = now
+        }
+        if !q.isEmpty {
+            sentTick += 1
+            TypingFeel.remember(q)
+            if TypingFeel.current.sendSound { CardSounds.shared.play(.send) }
+        }
+        if windowClient == nil, choosing, mode == .ask || reading { q = AskStarters.expand(q) }
+        guard !q.isEmpty else { return }
+        Tour.note(.ask)
+        if reading {
+            mode = .ask
+            queued = q
+            return
+        }
+        if let context, turns.count == 1, turns[0].markdown.trimmed.isEmpty, choosing || !isWorking {
+            return askFirst(q, context)
+        }
+        if isWorking, opening != .explainOnly {
+            queued = q
+            return
+        }
+        guard !isWorking, let last = turns.last, !last.markdown.isEmpty else { return }
         history.append(["role": "assistant", "content": last.markdown])
         history.append(["role": "user", "content": q])
         turns.append(Turn(question: q))
@@ -97,34 +589,112 @@ final class LensViewModel: ObservableObject {
         turns.map { t in (t.question.map { "Q: \($0)\n\n" } ?? "") + t.markdown }.joined(separator: "\n\n")
     }
 
+    /// What the model read on each page, by address: where a preview of that page scrolls to.
+    var quotes: [String: [String]] = [:]
+    /// The link last hovered or clicked in this card, with its words and sentence.
+    var pickedLink: (url: URL, label: String, sentence: String, at: Date)?
+
+    /// Where a preview of `url` should open: the linked words just picked (or the first link to that page), and what the model read there.
+    func focus(for url: URL) -> PageFocus? {
+        var f = PageFocus(quotes: quotes[url.absoluteString] ?? [])
+        if let p = pickedLink, p.url == url, Date().timeIntervalSince(p.at) < 5 {
+            f.label = p.label; f.sentence = p.sentence
+        } else if let t = turns.last(where: { t in SourceLinks.extract(from: t.markdown).contains { $0.url == url } }) {
+            let plain = SourceLinks.plain(t.markdown)
+            if let label = SourceLinks.extract(from: t.markdown).first(where: { $0.url == url })?.label {
+                f.label = label
+                f.sentence = PageFocus.sentence(in: plain, around: (plain as NSString).range(of: label))
+            }
+        }
+        return f.isEmpty ? nil : f
+    }
+
+    /// The pages the answer's links can point at: what the search returned, in its numbered order, then pages Claude cited.
+    var linkPool: [Source] {
+        searchResults + sources.filter { s in !searchResults.contains { $0.url == s.url } }
+    }
+
+    /// A turn as the card shows it: while it streams, its links are checked as they arrive (finished turns were checked once, in `finish`).
+    func shown(_ turn: Turn) -> String {
+        guard isWorking, turn.id == turns.last?.id else { return MathText.tidy(turn.markdown) }
+        return MathText.tidy(SourceLinks.resolve(turn.markdown, pool: linkPool, streaming: true))
+    }
+
+    /// Settles the last answer's links: checked against the search results, with site names linked when the model linked nothing.
+    /// Pages it links to join the source chips.
+    private func settleLinks() {
+        guard let i = turns.indices.last, !turns[i].markdown.trimmed.isEmpty else { return }
+        let pool = linkPool
+        turns[i].markdown = SourceLinks.resolve(turns[i].markdown, pool: pool)
+        for (_, url) in SourceLinks.extract(from: turns[i].markdown) where sources.count < 6 {
+            let u = url.absoluteString
+            guard !sources.contains(where: { $0.url == u }) else { continue }
+            sources.append(pool.first { $0.url == u } ?? Source(url: u, title: url.host ?? u))
+        }
+    }
+
     func cancel() {
-        if runOpen { recordRun(outcome: "cancelled") }
+        closeMenu()
+        clearSuggestions()
+        stopRun(outcome: "cancelled")
+        queued = nil
+        voice.cancel()
+        PersonaVoice.shared.stop()
+        photoFinder?.stop()
+        placeFinder?.stop()
+    }
+
+    private func stopRun(outcome: String = "switched") {
+        if runOpen { recordRun(outcome: outcome) }
+        if isWorking { settleLinks() }
+        runID = UUID()
         task?.cancel()
         task = nil
         isWorking = false
-        voice.cancel()
+        status = ""
     }
 
     private func run() {
-        guard let client else { return }
+        keepNote()
+        rating = nil
+        reason = nil
+        feedbackOpen = false
+        noteSaved = false
+        answerID = nil
+        signals.answeredAt = nil
+        var about: [String: Any] = ["source": metricsSource, "turn": turns.count - 1]
+        if let q = turns.last?.question { about["question"] = q }
+        if let scope { about["scope"] = scope.rawValue }
+        let kind = turns.count > 1 ? "follow-up" : turns.first?.question == nil ? "explain" : "ask"
+        guard let client = client?.logged(kind, log, about, onStart: { [weak self] in self?.answerID = $0 }) else { return }
         isWorking = true
-        status = "Thinking…"
+        status = PersonaStore.active.working
         started = Date()
         firstSearchMs = -1; firstTextMs = -1; searches = 0
         usage = Usage()
         runOpen = true
         stopReason = nil
         searchResults = []
+        clearSuggestions()
         let messages = history
+        let system = self.system
+        let id = UUID()
+        runID = id
+        // A question may need more than one search (a page opened, other words): up to three more steps. An explanation keeps one.
+        let q = turns.last?.question
+        let steps = q != nil && q != AskStarters.summarize ? 3 : 0
         task = Task { [weak self] in
             do {
-                try await client.stream(system: Prompt.system, messages: messages) { ev in
-                    self?.handle(ev)
+                try await SearchSteps.$allowed.withValue(steps) {
+                    try await client.stream(system: system, messages: messages) { ev in
+                        if self?.runID == id { self?.handle(ev) }
+                    }
                 }
-                self?.finish()
+                if self?.runID == id { self?.finish() }
             } catch is CancellationError {
             } catch let e as URLError where e.code == .cancelled {
             } catch {
+                guard self?.runID == id else { return }
                 self?.showError(error.localizedDescription, kind: ClaudeError.kind(of: error),
                                 status: (error as? ClaudeError)?.status)
             }
@@ -134,8 +704,16 @@ final class LensViewModel: ObservableObject {
     private func finish() {
         isWorking = false
         status = ""
-        // No inline citations: show the top pages the search found, so facts stay traceable.
+        // Kept under the answer as a note line ("_…_").
+        if !notices.isEmpty, let i = turns.indices.last, !turns[i].markdown.trimmed.isEmpty {
+            turns[i].markdown += notices.map { "\n\n_\($0)_" }.joined()
+        }
+        notices = []
+        // No citations from the model: show the top pages the search found, so facts stay traceable.
         if sources.isEmpty { sources = Array(searchResults.prefix(4)) }
+        settleLinks()
+        findPhoto(done: true)
+        findPlace()
         let empty = turns.last?.markdown.trimmed.isEmpty ?? true
         switch stopReason {
         case "refusal":
@@ -154,9 +732,197 @@ final class LensViewModel: ObservableObject {
         case "pause_turn" where empty: outcome = "pause_turn"
         default: outcome = empty ? "empty" : "ok"
         }
-        if !empty { answered = true }
+        if !empty { answered = true; signals.answeredAt = Date() }
         recordRun(outcome: outcome)
+        if !empty, error == nil, let snap = snapshot() { CardHistory.shared.save(snap) }
         onDone?(self)
+        if !empty, error == nil, queued == nil, let md = turns.last?.markdown { PersonaVoice.shared.answered(md) }
+        if let q = queued { queued = nil; ask(q) } else if !empty, error == nil { suggestNext() }
+    }
+
+    /// The photo for a card about a person: searched for as soon as the name is there, shown once the whole card has been checked against it.
+    private func findPhoto(done: Bool) {
+        guard let photoFinder, photo == nil, turns.count == 1, let t = turns.first, t.question == nil,
+              PersonPhotos.enabled, AppSettings.shared.webSearch else { return }
+        photoFinder.update(t.markdown, known: linkPool.map(\.url), done: done) { [weak self] p in
+            withAnimation(.easeOut(duration: 0.3)) { self?.photo = p }
+        }
+    }
+
+    /// A map and pictures for a card about a place, once the card is done (the address is near its end).
+    private func findPlace() {
+        guard let placeFinder, place == nil, let t = turns.first, t.question == nil, Places.enabled, AppSettings.shared.webSearch else { return }
+        placeFinder.update(t.markdown, pool: linkPool) { [weak self] p in
+            withAnimation(.easeOut(duration: 0.3)) { self?.place = p }
+        }
+    }
+
+    /// For --render-card.
+    func debugPlace(_ p: PlaceInfo?) { place = p }
+
+    /// For --render-card.
+    func debugPhoto(_ p: PersonPhoto?) { photo = p }
+
+    /// The conversation as it's kept on this Mac: what it was about, where, and every question and answer.
+    func snapshot() -> SavedCard? {
+        let kept = turns.filter { !$0.markdown.trimmed.isEmpty }
+        guard !kept.isEmpty else { return nil }
+        return SavedCard(id: savedID, created: savedCreated, updated: Date(),
+                         app: context?.appName ?? restoredFrom?.app ?? "", window: context?.windowTitle ?? restoredFrom?.window,
+                         url: context?.url ?? restoredFrom?.url, subject: subject,
+                         turns: kept.map { .init(question: $0.question, markdown: $0.markdown) },
+                         sources: sources.map { .init(url: $0.url, title: $0.title) }, scope: scope?.rawValue)
+    }
+
+    /// Where a reopened card came from (it has no screen context of its own).
+    private var restoredFrom: SavedCard?
+
+    /// Shows a saved conversation again; a follow-up carries it on, with the earlier turns as the history.
+    func restore(_ c: SavedCard, client: any LLMClient) {
+        // Leaving an answer half-way: keep what there is of it.
+        let half = isWorking ? snapshot() : nil
+        cancel()
+        if let half { CardHistory.shared.save(half) }
+        keepNote()
+        rating = nil
+        reason = nil
+        feedbackOpen = false
+        noteSaved = false
+        answerID = nil
+        askShortcut = false
+        opening = .explain
+        reading = false
+        restoredFrom = c
+        savedID = c.id
+        savedCreated = c.created
+        self.client = client
+        context = nil
+        log = LogContext(session: c.id)
+        log.fields = ["app": c.app, "window": c.window ?? "", "url": c.url ?? "", "selection": c.subject]
+        subject = c.subject
+        mode = .explain
+        turns = c.turns.map { Turn(question: $0.question, markdown: $0.markdown) }
+        sources = c.sources.map { Source(url: $0.url, title: $0.title) }
+        error = nil
+        isWorking = false
+        status = ""
+        answered = true
+        metricsSource = "history"
+        scope = c.scope.flatMap(AskScope.init(rawValue:))
+        contextSummary = [c.host ?? c.app, c.created.formatted(date: .abbreviated, time: .shortened)].joined(separator: " · ")
+        system = (scope == .general ? Prompt.general : Prompt.system) + PersonaStore.active.promptLine
+        // The model sees what the card was about, then the conversation as it went.
+        let place = [c.app, c.window.map { "“\($0)”" }, c.url].compactMap { $0 }.joined(separator: ", ")
+        var h: [[String: Any]] = []
+        for (i, t) in c.turns.enumerated() {
+            var q = t.question ?? "Explain this."
+            if i == 0, !(c.subject.isEmpty && c.window == nil && c.url == nil) { q = "Earlier, on my screen (\(place)), I looked at:\n\"\"\"\(c.subject)\"\"\"\n\n" + q }
+            h.append(["role": "user", "content": q])
+            h.append(["role": "assistant", "content": t.markdown])
+        }
+        history = h
+        photo = nil
+        self.place = nil
+        findPlace()
+        if let t = turns.first, t.question == nil, PersonPhotos.enabled, AppSettings.shared.webSearch {
+            photoFinder?.update(t.markdown, known: sources.map(\.url), done: true) { [weak self] p in
+                withAnimation(.easeOut(duration: 0.3)) { self?.photo = p }
+            }
+        }
+    }
+
+    /// Once an answer is done: what they'd likely ask next, from a small second call. Dropped if anything
+    /// happened in the card meanwhile.
+    private func suggestNext() {
+        guard FollowUps.enabled, let judge = AppSettings.shared.makeTermClient()?.logged("suggest-next", log) else { return }
+        let id = runID, now = turns, page = context?.windowTitle
+        suggestTask = Task { [weak self] in
+            let found = await FollowUps.suggest(turns: now, page: page, client: judge)
+            guard let self, !Task.isCancelled, self.runID == id, !self.isWorking, self.turns.count == now.count else { return }
+            withAnimation(.easeOut(duration: 0.25)) { self.suggestions = found }
+        }
+    }
+
+    func debugSuggest(_ s: [String]) { suggestions = s }
+    func debugRate(_ r: Rating) { answerID = UUID(); rating = r; feedbackOpen = true }
+    func debugCountdown(_ p: Double, highlight i: Int = 0) {
+        countdownTimer?.invalidate()
+        highlighted = i
+        counting = menu.indices.contains(i) && menu[i].counts
+        countdown = p
+    }
+
+    func askSuggestion(_ i: Int) {
+        guard suggestions.indices.contains(i), !isWorking else { return }
+        let q = suggestions[i]
+        signals.suggestionsPicked += 1
+        Metrics.shared.record("suggestion", ["picked": i, "shown": suggestions.count])
+        ask(q)
+    }
+
+    /// Thumbs can be given once there's an answer, while the interaction log is on to keep them.
+    var canRate: Bool { !isWorking && answerID != nil && !(turns.last?.markdown.trimmed.isEmpty ?? true) }
+
+    /// A thumb opens the feedback box; the same thumb again takes the rating back.
+    func rate(_ r: Rating) {
+        guard canRate else { return }
+        rating = rating == r ? nil : r
+        reason = nil
+        note = ""
+        feedbackOpen = rating != nil
+        noteSaved = false
+        signals.ratings.append(rating?.rawValue ?? "none")
+        logRating()
+        if rating == nil { focusTick += 1 }
+    }
+
+    /// What was off, after a thumbs down. Picking it again clears it.
+    func pickReason(_ r: String) {
+        guard rating == .down else { return }
+        reason = reason == r ? nil : r
+        logRating()
+    }
+
+    /// Return in the feedback box: keeps the note (if there is one) with the rating and closes the box.
+    func sendNote() {
+        guard feedbackOpen else { return }
+        keepNote()
+        feedbackOpen = false
+        focusTick += 1
+        noteSaved = true
+        Task { [weak self] in
+            try? await Task.sleep(for: .seconds(1.8))
+            self?.noteSaved = false
+        }
+    }
+
+    /// Esc: the thumb stays, what was typed is dropped.
+    func closeFeedback() {
+        note = ""
+        feedbackOpen = false
+        focusTick += 1
+    }
+
+    /// A typed note isn't lost when the card closes or a follow-up starts without Return.
+    private func keepNote() {
+        guard rating != nil, !note.trimmed.isEmpty else { return }
+        logRating()
+        note = ""
+    }
+
+    private func logRating() {
+        guard let answerID else { return }
+        var f: [String: Any] = ["answer": answerID.uuidString, "rating": rating?.rawValue ?? "none"]
+        if let reason { f["reason"] = reason }
+        if !note.trimmed.isEmpty { f["note"] = note.trimmed }
+        if let q = turns.last?.question { f["question"] = q }
+        InteractionLog.shared.write("rating", f, session: savedID)
+    }
+
+    private func clearSuggestions() {
+        suggestTask?.cancel()
+        suggestTask = nil
+        suggestions = []
     }
 
     /// One finished (or failed, or abandoned) answer, for the Health pane.
@@ -176,8 +942,23 @@ final class LensViewModel: ObservableObject {
         f.merge(usage.fields) { _, new in new }
         if let errorKind { f["errorKind"] = errorKind }
         if let status { f["status"] = status }
-        if let kind = Self.entityKind(in: turns.first?.markdown ?? "") { f["kind"] = kind }
+        if turns.first?.question != nil {
+            f["mode"] = "ask"
+            if let scope { f["scope"] = scope.rawValue }
+        } else if let kind = Self.entityKind(in: turns.first?.markdown ?? "") { f["kind"] = kind }
         Metrics.shared.record("card", f)
+    }
+
+    /// The card went away: how it went, in one line.
+    func logClosed(lifetimeMs: Int, pinned: Bool, previews: Int) {
+        keepNote()
+        signals.previews = previews
+        var f = signals.fields
+        f.merge(["lifetimeMs": lifetimeMs, "pinned": pinned, "followUps": max(0, turns.count - 1), "answered": answered,
+                 "stillWorking": isWorking, "source": metricsSource, "subject": subject]) { _, new in new }
+        if let answerID { f["answer"] = answerID.uuidString }
+        if let k = turns.first.flatMap({ Self.entityKind(in: $0.markdown) }) { f["entityKind"] = k }
+        InteractionLog.shared.write("card_closed", f, session: savedID)
     }
 
     /// The app the lookup started in (from the context summary "App · “term”").
@@ -186,7 +967,7 @@ final class LensViewModel: ObservableObject {
     }
 
     /// The entity type from the card's "_type · identity_" line ("person", "company", …).
-    static func entityKind(in markdown: String) -> String? {
+    nonisolated static func entityKind(in markdown: String) -> String? {
         for line in markdown.split(separator: "\n").prefix(4) {
             let l = line.trimmingCharacters(in: .whitespaces)
             guard l.hasPrefix("_") || l.hasPrefix("*") else { continue }
@@ -204,6 +985,7 @@ final class LensViewModel: ObservableObject {
             if firstTextMs < 0, !t.trimmed.isEmpty { firstTextMs = Int(Date().timeIntervalSince(started) * 1000) }
             turns[i].markdown += t
             status = "Writing…"
+            if t.contains("\n") { findPhoto(done: false) }
         case .searching:
             // Anything written before a search is preamble; the card comes after.
             turns[i].markdown = ""
@@ -216,12 +998,18 @@ final class LensViewModel: ObservableObject {
             let n = turns[i].markdown.count, src = sources.count
             let total = Int(Date().timeIntervalSince(started) * 1000)
             lensLog.notice("stop_reason=\(reason, privacy: .public) sources=\(src) chars=\(n) timing: search1=\(self.firstSearchMs)ms searches=\(self.searches) firstText=\(self.firstTextMs)ms total=\(total)ms")
+        case .step(let s):
+            status = s
+        case .notice(let s):
+            if !notices.contains(s) { notices.append(s) }
         case .searchResult(let url, let title):
             if !searchResults.contains(where: { $0.url == url }) {
                 searchResults.append(Source(url: url, title: title))
             }
         case .usage(let u):
             usage = u
+        case .quote(let url, let text):
+            if quotes[url, default: []].count < 8, !quotes[url, default: []].contains(text) { quotes[url, default: []].append(text) }
         case .citation(let url, let title):
             if sources.count < 6, !sources.contains(where: { $0.url == url }) {
                 sources.append(Source(url: url, title: title))
@@ -236,8 +1024,41 @@ final class LensPanel: NSPanel {
     override var canBecomeKey: Bool { true }
     override var canBecomeMain: Bool { false }
 
+    /// The edit bar handles its own keys, Esc included.
+    var ownsKeys = false
+    /// A full-screen page preview: AppKit would otherwise keep a titled panel below the menu bar and above the Dock.
+    var coversScreen = false
+    /// The level to go back to while the panel has stepped behind Settings (FloatingCards).
+    var floatLevel: NSWindow.Level?
+
+    /// The dimmed screen behind an almost-full card: shown, hidden and layered with it.
+    var dim: CardDim? {
+        didSet {
+            oldValue?.orderOut(nil)
+            if isVisible { orderDim() }
+        }
+    }
+    /// An almost-full card isn't dragged around.
+    var staysPut = false
+    private func orderDim() {
+        guard let dim else { return }
+        dim.level = level
+        dim.alphaValue = alphaValue
+        dim.order(.below, relativeTo: windowNumber)
+    }
+    override var level: NSWindow.Level { didSet { if isVisible { orderDim() } } }
+    override func orderOut(_ sender: Any?) { super.orderOut(sender); dim?.orderOut(nil) }
+    override func orderFront(_ sender: Any?) { super.orderFront(sender); orderDim() }
+    override func orderFrontRegardless() { super.orderFrontRegardless(); orderDim() }
+    override func makeKeyAndOrderFront(_ sender: Any?) { super.makeKeyAndOrderFront(sender); orderDim() }
+
+    override func constrainFrameRect(_ frameRect: NSRect, to screen: NSScreen?) -> NSRect {
+        coversScreen ? frameRect : super.constrainFrameRect(frameRect, to: screen)
+    }
     /// The header strip that moves the panel when dragged.
     weak var dragHandle: WindowDragArea.DragView?
+    /// The part of the header without buttons: a double-click there changes the card's size.
+    weak var doubleClick: DoubleClickArea.Area?
     private var grab: (mouse: NSPoint, origin: NSPoint)?
     private var dragging = false
 
@@ -248,8 +1069,12 @@ final class LensPanel: NSPanel {
         case .leftMouseDown:
             dragging = false
             grab = nil
+            if event.clickCount == 2, let d = doubleClick, d.window === self, d.convert(d.bounds, to: nil).contains(event.locationInWindow) {
+                d.action()
+                return
+            }
             // The header, and the strip above it: page previews have a hidden title bar there.
-            if let h = dragHandle, h.window === self, event.locationInWindow.y >= h.convert(h.bounds, to: nil).minY {
+            if !staysPut, let h = dragHandle, h.window === self, event.locationInWindow.y >= h.convert(h.bounds, to: nil).minY {
                 grab = (NSEvent.mouseLocation, frame.origin)
             }
         case .leftMouseDragged:
@@ -279,6 +1104,28 @@ final class LensPanel: NSPanel {
         }
         super.sendEvent(event)
     }
+}
+
+/// Cards float over every window, Settings included. While Settings is in use they step down to its level, right behind it,
+/// and float again when it closes or another app comes forward. (Raising Settings instead would leave it over other apps.)
+@MainActor
+enum FloatingCards {
+    static func lower(_ panels: [LensPanel]) {
+        for p in panels where p.floatLevel == nil && p.level > .normal {
+            p.floatLevel = p.level
+            p.level = .normal
+        }
+    }
+
+    static func restore(_ panels: [LensPanel]) {
+        for p in panels {
+            guard let level = p.floatLevel else { continue }
+            p.floatLevel = nil
+            p.level = level
+        }
+    }
+
+    static var all: [LensPanel] { NSApp.windows.compactMap { $0 as? LensPanel } }
 }
 
 /// Anything that lives in the card stack.
@@ -337,25 +1184,89 @@ final class LensCard: StackCard {
         panel = makeCardPanel(size: size, glass: true)
         panel.contentView = NSHostingView(rootView: LensView(vm: vm,
                                                              onClose: { [weak self] in if let self { onClose(self) } },
-                                                             onDrag: { [weak self] in self?.pinned = true },
+                                                             onDrag: { [weak self] in self?.dragged() },
+                                                             onSize: { [weak self] in self?.setSize($0) },
+                                                             onChats: { [weak self] in self?.vm.toggleChats() },
                                                              onPreview: { [weak self] url, title in
                                                                  if let self { onPreview(self, url, title) }
                                                              }))
+        vm.photoFinder = PhotoFinder()
+        vm.placeFinder = PlaceFinder()
         // The shadow follows the card's rounded shape once it has been drawn.
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.05) { [weak panel] in panel?.invalidateShadow() }
     }
 
     func stop() { vm.cancel() }
+
+    /// What the card was opened beside, for growing away from it.
+    var target: NSRect?
+    /// Where it was at each size, to go back to. Dragging starts over.
+    private var frames: [CardSize: NSRect] = [:]
+    private var beforeFull = CardSize.small
+
+    private func dragged() {
+        pinned = true
+        frames = [:]
+    }
+
+    func setSize(_ size: CardSize, animate: Bool = true) {
+        let old = vm.size
+        guard size != old, let screen = (panel.screen ?? NSScreen.main)?.visibleFrame else { return }
+        frames[old] = panel.frame
+        // From almost full, the others are worked out from where the card was before.
+        let from = old == .full ? frames[beforeFull] ?? panel.frame : panel.frame
+        let frame: NSRect
+        switch size {
+        case .full:
+            beforeFull = old
+            frame = CardSizes.full(on: screen)
+        case .small, .medium:
+            frame = frames[size] ?? CardSizes.resized(from, to: size == .small ? CardSizes.small : CardSizes.medium,
+                                                      target: target, screen: screen, moved: pinned)
+        }
+        vm.size = size
+        vm.chatsOpen = false
+        if size == .full, vm.chatsBeside { CardHistory.shared.load(); vm.chats.highlighted = -1 }
+        panel.staysPut = size == .full
+        panel.dim = size == .full ? CardDim(screen: (panel.screen ?? NSScreen.main)?.frame ?? screen) { [weak self] in self?.leaveFull() } : nil
+        guard animate, !Motion.reduced, Motion.level >= 0.05 else {
+            panel.setFrame(frame, display: true)
+            panel.invalidateShadow()
+            return
+        }
+        NSAnimationContext.runAnimationGroup { c in
+            c.duration = 0.26
+            c.timingFunction = CAMediaTimingFunction(controlPoints: 0.2, 0.9, 0.25, 1)
+            panel.animator().setFrame(frame, display: true)
+        } completionHandler: { [weak panel] in
+            MainActor.assumeIsolated { panel?.invalidateShadow() }
+        }
+    }
+
+    /// Esc, or a click beside an almost-full card: back to the size and place it had.
+    func leaveFull() {
+        guard vm.size == .full else { return }
+        setSize(beforeFull)
+    }
+
+    func zoom(to z: Double) { UserDefaults.standard.set(Zoom.clamp(z), forKey: "cardZoom") }
 }
 
 /// Manages a stack of cards. A lookup started from inside a card opens a new card cascaded on top of it;
 /// a lookup started anywhere else replaces the cards that haven't been dragged.
 @MainActor
 final class LensController {
-    private var cards: [StackCard] = []         // bottom → top
+    private var cards: [StackCard] = [] {       // bottom → top
+        didSet {
+            // The welcome tour ticks its practice steps off from these.
+            guard cards.count > oldValue.count, let top = cards.last else { return }
+            if top is LensCard { Tour.note(.card) } else if top is WebCard { Tour.note(.preview) }
+        }
+    }
     private let previewSize = NSSize(width: 560, height: 680)
     private var keyMonitor: Any?
-    private let panelSize = NSSize(width: 420, height: 510)
+    private var pinchMonitor: Any?
+    private let panelSize = CardSizes.small
     private let cascade: CGFloat = 32
     private var activationObserver: NSObjectProtocol?
     private var followTimer: Timer?
@@ -374,7 +1285,13 @@ final class LensController {
     }
 
     private func appActivated(_ pid: pid_t) {
-        guard pid != ProcessInfo.processInfo.processIdentifier else { return }
+        guard pid != ProcessInfo.processInfo.processIdentifier else {
+            // Back in our own window: its page previews return with it.
+            for card in cards where card.originPID == pid && !card.panel.isVisible { card.panel.orderFront(nil) }
+            return
+        }
+        // An almost-full card that belongs to no app (a reopened chat) gets out of the way.
+        for card in cards.compactMap({ $0 as? LensCard }) where card.originPID == nil && card.vm.size == .full && card.panel.isVisible { card.leaveFull() }
         // Other app: hide at once. Same app: show only the cards of the window/tab that is in front.
         apply(pid: pid, current: nil)
         followTick()
@@ -443,13 +1360,15 @@ final class LensController {
     func sourceDebug() -> [String: Any] {
         var r: [String: Any] = [:]
         for (i, c) in cards.enumerated() {
-            r["\(i)"] = "\(c.panel.isVisible ? "shown" : "hidden") \(c.source?.description ?? "-")"
+            let mode = (c as? LensCard).map { $0.vm.choosing ? " \($0.vm.mode)" : "" } ?? ""
+            r["\(i)"] = "\(c.panel.isVisible ? "shown" : "hidden")\(mode) \(c.source?.description ?? "-")"
         }
         return r
     }
 
     /// `override` (top-left screen coordinates) and `captureOnly` come from the debug harness.
-    func trigger(at override: CGPoint? = nil, captureOnly: Bool = false, openSettings: @escaping () -> Void) {
+    /// `ask`: the ask shortcut, so the card waits for a question instead of explaining.
+    func trigger(at override: CGPoint? = nil, captureOnly: Bool = false, ask: Bool = false, openSettings: @escaping () -> Void) {
         let debug = override != nil
         let settings = AppSettings.shared
         guard let client = settings.makeClient() else {
@@ -490,7 +1409,7 @@ final class LensController {
                     // Not scriptable (e.g. a PDF): accessibility, then copying the selection.
                     let me = ProcessInfo.processInfo.processIdentifier
                     ctx = await Task.detached {
-                        ContextCapture.captureText(at: point, frontPID: me, frontName: "Context Lens preview")
+                        ContextCapture.captureText(at: point, frontPID: me, frontName: "Ahamingo preview")
                     }.value
                 }
                 ctx.cursorPoint = point
@@ -512,7 +1431,7 @@ final class LensController {
                 return
             }
             let captureMs = Int(Date().timeIntervalSince(t0) * 1000)
-            let source = parent != nil ? "stacked" : webUnder != nil ? "page" : "tap"
+            let source = ask ? "ask" : parent != nil ? "stacked" : webUnder != nil ? "page" : "tap"
             func recordCapture(_ outcome: String) {
                 Metrics.shared.record("capture", [
                     "outcome": outcome, "ms": captureMs, "source": source, "app": ctx.appName,
@@ -521,15 +1440,24 @@ final class LensController {
                     "wordSource": ctx.wordSource,
                 ])
             }
+            // Where the selection is, so the card goes beside it (the pointer may have moved on).
+            if under == nil, let sel = ctx.selection, !sel.trimmed.isEmpty, let frontPID {
+                let rect = await withTimeout(0.4) {
+                    guard let probe = await Task.detached(operation: { EditCapture.probe(pid: frontPID, selection: sel) }).value else { return nil as CGRect? }
+                    return await EditCapture.locate(probe, near: point)
+                } ?? nil
+                if let rect { ctx.reading = ReadingSpot(selection: rect, column: ctx.reading?.column, window: ctx.reading?.window) }
+            }
             // A real hyperlink under the pointer, or text that is itself a URL (selected or hovered).
-            let link = (ctx.selection == nil ? ctx.linkURL : nil) ?? URLSniffer.url(for: ctx)
+            // Asking: a question about the link is still a question, so no preview.
+            let link = ask ? nil : (ctx.selection == nil ? ctx.linkURL : nil) ?? URLSniffer.url(for: ctx)
             if let link {
                 recordCapture("link")
                 if debug { DebugHarness.report(ctx, outcome: "preview", preview: link) }
                 // Pointing at a hyperlink: open the page itself rather than a card about it.
                 lensLog.notice("link: \(link.absoluteString, privacy: .public)")
-                // In another app, with nothing selected: follow the link in the browser.
-                if under == nil, ctx.selection == nil {
+                // In another app, with nothing selected: Settings can have links go to the browser; otherwise they open in a preview below.
+                if under == nil, ctx.selection == nil, settings.linkOpening.usesBrowser(from: front, for: link) {
                     Self.openInBrowser(link, from: front)
                     return
                 }
@@ -539,12 +1467,13 @@ final class LensController {
                     return
                 }
                 self.openPreview(link, title: title, owner: nil, origin: origin, source: sourceKey,
-                                 beside: NSRect(x: mouse.x - 1, y: mouse.y - 1, width: 2, height: 2))
+                                 beside: NSRect(x: mouse.x - 1, y: mouse.y - 1, width: 2, height: 2), reading: ctx.reading)
                 return
             }
             let card = LensCard(size: panelSize,
                                 onClose: { [weak self] in self?.close($0) },
                                 onPreview: { [weak self] in self?.preview($1, title: $2, from: $0) })
+        card.vm.chats.open = { [weak self, weak card] in if let self, let card { self.show($0, in: card) } }
             card.originPID = origin
             card.vm.metricsSource = source
             card.source = sourceKey
@@ -553,11 +1482,21 @@ final class LensController {
                 card.vm.onDone = { DebugHarness.report(captured, outcome: "card", card: $0) }
             }
             cards.append(card)
-            card.vm.showReading()
-            place(card, near: mouse, above: under)
+            card.vm.showReading(askFirst: true, ask: ask)   // the lookup explains at once; the ask shortcut opens on the snip menu
+            place(card, near: mouse, above: under, reading: ctx.reading)
 
+            // Accessibility found nothing at the pointer (Chrome's embedded frames, canvases): read the screen there.
+            // Our card is left out of the capture, so it can already show.
+            let ocrTask: Task<ScreenOCR.Hit?, Never>? = under == nil && ctx.selection == nil
+                && ctx.hoveredWord == nil && ctx.elementText == nil ? Task { await ScreenOCR.text(at: point) } : nil
             if includeShot && under == nil {
                 ctx.screenshotJPEG = await ScreenSnapshot.capture(around: point)
+            }
+            if let hit = await ocrTask?.value {
+                ctx.hoveredWord = hit.word
+                ctx.hoveredSentence = hit.line
+                ctx.elementText = hit.nearby
+                ctx.wordSource = "ocr"
             }
 
             lensLog.notice("""
@@ -569,6 +1508,7 @@ final class LensController {
                 stacked=\(under != nil) cards=\(self.cards.count)
                 """)
 
+            card.vm.log.read(ctx)   // for the errors below: start() makes its own
             if parent != nil && ctx.selection == nil && ctx.hoveredWord == nil {
                 recordCapture("card-noword")
                 card.vm.showError("Point at a word or select some text in the card, then press \(AppSettings.shared.shortcut.label) again.")
@@ -577,19 +1517,23 @@ final class LensController {
             guard ctx.hasAnyText || ctx.screenshotJPEG != nil else {
                 recordCapture(AXIsProcessTrusted() ? "empty" : "no-ax")
                 card.vm.showError(AXIsProcessTrusted()
-                    ? "Couldn't read anything under the cursor. Try selecting the text first, or allow Screen Recording in Settings so Context Lens can see apps that don't expose text."
-                    : "Context Lens needs the Accessibility permission to read text under your cursor. Open System Settings → Privacy & Security → Accessibility and turn on Context Lens.")
+                    ? "Couldn't read anything under the cursor. Try selecting the text first, or allow Screen Recording in Settings so Ahamingo can see apps that don't expose text."
+                    : "Ahamingo needs the Accessibility permission to read text under your cursor. Open System Settings → Privacy & Security → Accessibility and turn on Ahamingo.")
                 return
             }
             recordCapture("card")
+            // A local model reads the screen while the card's menu counts down, so the explanation starts writing sooner.
+            if let local = client as? OllamaClient {
+                let system = Prompt.system(at: ctx.capturedAt) + PersonaStore.active.promptLine, content = Prompt.userContent(for: ctx)
+                Task.detached { await local.prefill(system: system, messages: [["role": "user", "content": content]]) }
+            }
             card.vm.start(context: ctx, client: client)
         }
     }
 
     /// Opens a link in the app in front if that's a browser, else in the default browser.
     private static func openInBrowser(_ url: URL, from front: NSRunningApplication?) {
-        let browsers = NSWorkspace.shared.urlsForApplications(toOpen: url).compactMap { Bundle(url: $0)?.bundleIdentifier }
-        if let front, let id = front.bundleIdentifier, browsers.contains(id), let app = front.bundleURL {
+        if let front, LinkOpening.isBrowser(front, for: url), let app = front.bundleURL {
             NSWorkspace.shared.open([url], withApplicationAt: app, configuration: NSWorkspace.OpenConfiguration())
         } else {
             NSWorkspace.shared.open(url)
@@ -604,12 +1548,13 @@ final class LensController {
         let card = LensCard(size: panelSize,
                             onClose: { [weak self] in self?.close($0) },
                             onPreview: { [weak self] in self?.preview($1, title: $2, from: $0) })
+        card.vm.chats.open = { [weak self, weak card] in if let self, let card { self.show($0, in: card) } }
         card.originPID = origin
         card.vm.metricsSource = "underline"
         card.vm.onDone = onDone
         cards.append(card)
         card.vm.showReading()
-        place(card, near: mouse, above: nil)
+        place(card, near: mouse, above: nil, reading: ctx.reading)
         lensLog.notice("term card: \(ctx.selection ?? "-", privacy: .public)")
         card.vm.start(context: ctx, client: client)
         // Tie it to the window and tab it came from, then clear the cards it replaces there.
@@ -618,6 +1563,94 @@ final class LensController {
             card.source = key
             closeUnpinned(origin: origin, source: key, among: older)
         }
+    }
+
+    /// Opens a saved conversation as a card, top-left at `corner` (Cocoa coordinates).
+    func reopen(_ saved: SavedCard, at corner: NSPoint) {
+        guard let client = AppSettings.shared.makeClient() else { return }
+        if let open = cards.compactMap({ $0 as? LensCard }).first(where: { $0.vm.savedID == saved.id }) {
+            open.panel.makeKeyAndOrderFront(nil)   // already showing
+            return
+        }
+        let card = LensCard(size: panelSize,
+                            onClose: { [weak self] in self?.close($0) },
+                            onPreview: { [weak self] in self?.preview($1, title: $2, from: $0) })
+        card.vm.chats.open = { [weak self, weak card] in if let self, let card { self.show($0, in: card) } }
+        card.pinned = true   // not tied to whatever is in front now, and a new lookup doesn't replace it
+        cards.append(card)
+        card.vm.restore(saved, client: client)
+        let vf = (NSScreen.screens.first { NSMouseInRect(corner, $0.frame, false) } ?? NSScreen.main)?.visibleFrame ?? .zero
+        let x = min(max(corner.x, vf.minX), vf.maxX - panelSize.width)
+        let y = min(max(corner.y - panelSize.height, vf.minY), vf.maxY - panelSize.height)
+        card.panel.setFrame(NSRect(origin: NSPoint(x: x, y: y), size: panelSize), display: true)
+        card.panel.makeKeyAndOrderFront(nil)
+        installMonitors()
+        Metrics.shared.record("history_reopen", ["followUps": max(0, saved.turns.count - 1)])
+    }
+
+    /// A chat picked in a card's own list: it takes the place of the one showing, which is saved.
+    private func show(_ saved: SavedCard, in card: LensCard) {
+        if card.vm.chatsOpen { card.vm.toggleChats() }
+        guard card.vm.savedID != saved.id, let client = AppSettings.shared.makeClient() else { return }
+        for other in cards.compactMap({ $0 as? LensCard }) where other !== card && other.vm.savedID == saved.id { close(other) }
+        for web in cards.compactMap({ $0 as? WebCard }) where web.owner === card && !web.pinned { close(web) }
+        card.vm.restore(saved, client: client)
+        Metrics.shared.record("history_reopen", ["followUps": max(0, saved.turns.count - 1), "from": "card"])
+    }
+
+    /// ⌘Y shows a card's previous chats. While you search them, arrows, Return and Esc are the list's.
+    private func chatsKey(_ event: NSEvent) -> Bool {
+        guard let card = cards.first(where: { $0.panel === event.window }) as? LensCard else { return false }
+        let vm = card.vm, mods = event.modifierFlags.intersection([.command, .option, .control, .shift])
+        if mods == .command, event.charactersIgnoringModifiers?.lowercased() == "y" { vm.toggleChats(); return true }
+        guard mods.isEmpty else { return false }
+        if vm.chatsOpen, event.keyCode == 53 { vm.toggleChats(); return true }
+        guard vm.chatsOpen || (vm.size == .full && vm.chatsBeside), vm.chats.searching else { return false }
+        switch event.keyCode {
+        case 125: vm.chats.move(1)
+        case 126: vm.chats.move(-1)
+        case 36, 76: vm.chats.pick()
+        case 53 where !vm.chats.query.isEmpty: vm.chats.query = ""
+        default: return false
+        }
+        return true
+    }
+
+    /// One of our cards or previews is under this point (Cocoa coordinates).
+    func covers(_ mouse: NSPoint) -> Bool {
+        cards.contains { $0.panel.isVisible && $0.panel.frame.contains(mouse) }
+    }
+
+    /// Opens a card for a context the one-shortcut menu already read, starting with what was picked there.
+    func open(_ ctx: CapturedContext, _ what: LensViewModel.Start, at mouse: NSPoint, origin: pid_t?, source: SourceKey?) {
+        let settings = AppSettings.shared
+        guard let client = settings.makeClient() else { return }
+        closeUnpinned(origin: origin, source: source)
+        let card = LensCard(size: panelSize,
+                            onClose: { [weak self] in self?.close($0) },
+                            onPreview: { [weak self] in self?.preview($1, title: $2, from: $0) })
+        card.vm.chats.open = { [weak self, weak card] in if let self, let card { self.show($0, in: card) } }
+        card.originPID = origin
+        card.source = source
+        card.vm.metricsSource = "smart"
+        cards.append(card)
+        card.vm.showReading()
+        place(card, near: mouse, above: nil, reading: ctx.reading)
+        var ctx = ctx
+        Task {
+            if ctx.screenshotJPEG == nil, settings.includeScreenshot {
+                ctx.screenshotJPEG = await ScreenSnapshot.capture(around: ctx.cursorPoint)
+            }
+            card.vm.begin(what, context: ctx, client: client)
+        }
+    }
+
+    /// Opens the link from the one-shortcut menu, the way the lookup shortcut would.
+    func openLink(_ url: URL, title: String, at mouse: NSPoint, origin: pid_t?, source: SourceKey?, reading: ReadingSpot? = nil) {
+        let front = NSWorkspace.shared.frontmostApplication
+        if AppSettings.shared.linkOpening.usesBrowser(from: front, for: url) { return Self.openInBrowser(url, from: front) }
+        openPreview(url, title: title, owner: nil, origin: origin, source: source,
+                    beside: NSRect(x: mouse.x - 1, y: mouse.y - 1, width: 2, height: 2), reading: reading)
     }
 
     /// The card showing a lookup, if it's still open.
@@ -629,9 +1662,9 @@ final class LensController {
     private func captureFromCard(_ card: LensCard, point: CGPoint, atPoint: CapturedContext) -> CapturedContext {
         var ctx = CapturedContext()
         ctx.cursorPoint = point
-        ctx.appName = "Context Lens"
-        ctx.windowTitle = "Context Lens card: \(card.vm.contextSummary)"
-        let cardText = card.vm.copyText.trimmed
+        ctx.appName = "Ahamingo"
+        ctx.windowTitle = "Ahamingo card: \(card.vm.contextSummary)"
+        let cardText = SourceLinks.plain(card.vm.copyText).trimmed
         if !cardText.isEmpty { ctx.pageText = String(cardText.prefix(4000)) }
 
         let selected = Clipboard.capture {
@@ -675,12 +1708,12 @@ final class LensController {
     func preview(_ url: URL, title: String, from owner: LensCard) {
         owner.previews += 1
         openPreview(url, title: title, owner: owner, origin: owner.originPID, source: owner.source,
-                    beside: owner.panel.frame)
+                    beside: owner.panel.frame, focus: owner.vm.focus(for: url))
     }
 
     /// Opens a page in a floating web panel, beside `anchor` (a card's frame, or a small rect at the pointer).
     private func openPreview(_ url: URL, title: String, owner: LensCard?, origin: pid_t?, source: SourceKey?,
-                             beside anchor: NSRect) {
+                             beside anchor: NSRect, reading: ReadingSpot? = nil, focus: PageFocus? = nil, fromWindow: Bool = false) {
         // Already open? Just bring it forward.
         if let owner, let existing = cards.compactMap({ $0 as? WebCard }).first(where: { $0.owner === owner && $0.url == url }) {
             existing.panel.orderFront(nil)
@@ -691,9 +1724,10 @@ final class LensController {
             for old in cards.compactMap({ $0 as? WebCard }) where old.owner === owner && !old.pinned { close(old) }
         }
 
-        let web = WebCard(url: url, title: title, owner: owner, size: previewSize,
+        let web = WebCard(url: url, title: title, owner: owner, size: previewSize, focus: focus,
                           onClose: { [weak self] in self?.close($0) })
         web.originPID = origin
+        web.fromWindow = fromWindow
         web.source = source
         cards.append(web)
 
@@ -706,15 +1740,45 @@ final class LensController {
         var y = of.maxY - previewSize.height                        // top-aligned with the card
         x = min(max(x, vf.minX), vf.maxX - previewSize.width)
         y = min(max(y, vf.minY), vf.maxY - previewSize.height)
-        web.panel.setFrame(NSRect(origin: NSPoint(x: x, y: y), size: previewSize), display: true)
-        if owner != nil {
+        var frame = NSRect(origin: NSPoint(x: x, y: y), size: previewSize)
+        // From a page rather than a card: beside what you're reading, like a card.
+        if owner == nil, let reading {
+            frame = CardPlace.spot(for: reading, mouse: NSPoint(x: anchor.midX, y: anchor.midY), size: previewSize, least: 480, others: staying(but: web)).frame
+        }
+        // From an almost-full card: over its side column, so the answer stays readable.
+        if let owner, owner.vm.size == .full { frame.origin.x = max(vf.minX, owner.panel.frame.maxX - previewSize.width - 16) }
+        if fromWindow, !vf.isEmpty, frame.intersects(anchor) { frame.origin.x = vf.maxX - previewSize.width }   // no room beside it: over its right side
+        web.panel.setFrame(frame, display: true)
+        if owner != nil || fromWindow {
             web.panel.orderFront(nil)   // don't steal focus from the card you're reading
         } else {
             web.panel.makeKeyAndOrderFront(nil)   // opened by the hotkey: Esc should close it
         }
         installMonitors()
         Metrics.shared.record("preview", ["from": owner != nil ? "card" : "pointer"])
+        InteractionLog.shared.write("preview", ["from": owner != nil ? "card" : "pointer", "url": url.absoluteString, "title": title],
+                                    session: owner?.vm.savedID)
         lensLog.notice("preview: \(url.host ?? "-", privacy: .public)")
+    }
+
+    /// A page linked in the main window's chat, beside the window. It replaces the last one, and hides when you leave the app.
+    func previewFromWindow(_ url: URL, title: String, focus: PageFocus?, beside frame: NSRect) {
+        let mine = windowPreviews
+        if let open = mine.first(where: { $0.url == url }) { open.panel.orderFront(nil); return }
+        mine.forEach(close)
+        openPreview(url, title: title, owner: nil, origin: ProcessInfo.processInfo.processIdentifier, source: nil,
+                    beside: frame, focus: focus, fromWindow: true)
+    }
+
+    func closeWindowPreviews() { windowPreviews.forEach(close) }
+
+    private var windowPreviews: [WebCard] {
+        cards.compactMap { $0 as? WebCard }.filter { $0.fromWindow && !$0.pinned }
+    }
+
+    /// The floating card with this chat, now that the main window shows it.
+    func closeCard(savedID: UUID) {
+        for card in cards.compactMap({ $0 as? LensCard }) where card.vm.savedID == savedID { close(card) }
     }
 
     func close(_ card: StackCard) {
@@ -725,6 +1789,7 @@ final class LensController {
                 "pinned": lens.pinned, "previews": lens.previews,
                 "answered": lens.vm.answered, "source": lens.vm.metricsSource,
             ])
+            lens.vm.logClosed(lifetimeMs: Int(Date().timeIntervalSince(lens.openedAt) * 1000), pinned: lens.pinned, previews: lens.previews)
         }
         card.stop()
         card.panel.orderOut(nil)
@@ -757,26 +1822,31 @@ final class LensController {
         if cards.contains(where: { $0 === card }) { close(card) }
     }
 
-    private func place(_ card: LensCard, near mouse: NSPoint, above parent: StackCard?) {
+    /// The frames of the other cards on screen, for a new one to keep off.
+    private func staying(but new: StackCard) -> [NSRect] {
+        cards.filter { $0 !== new && $0.panel.isVisible }.map(\.panel.frame)
+    }
+
+    private func place(_ card: LensCard, near mouse: NSPoint, above parent: StackCard?, reading: ReadingSpot?) {
+        guard let parent else {
+            let spot = CardPlace.spot(for: reading, mouse: mouse, size: panelSize, least: 400, others: staying(but: card))
+            lensLog.notice("place: \(spot.side.rawValue, privacy: .public) of the \(reading?.selection != nil ? "selection" : "pointer", privacy: .public) column=\(reading?.column != nil)")
+            card.panel.setFrame(spot.frame, display: true)
+            card.target = spot.target
+            card.panel.makeKeyAndOrderFront(nil)
+            installMonitors()
+            return
+        }
         let screen = NSScreen.screens.first { NSMouseInRect(mouse, $0.frame, false) } ?? NSScreen.main
         let vf = screen?.visibleFrame ?? NSRect(x: 0, y: 0, width: 1440, height: 900)
         var x: CGFloat, y: CGFloat
 
-        if let parent {
-            // Cascade down-right from the card it came from, so the old one stays visible behind it.
-            let pf = parent.panel.frame
-            x = pf.minX + cascade
-            y = pf.minY - cascade
-            if x + panelSize.width > vf.maxX { x = pf.minX - cascade }
-            if y < vf.minY { y = pf.minY + cascade }
-        } else {
-            // Prefer below-right of the cursor; flip if it would leave the screen.
-            let gap: CGFloat = 18
-            x = mouse.x + gap
-            if x + panelSize.width > vf.maxX { x = mouse.x - gap - panelSize.width }
-            y = mouse.y - gap - panelSize.height
-            if y < vf.minY { y = mouse.y + gap }
-        }
+        // Cascade down-right from the card it came from, so the old one stays visible behind it.
+        let pf = parent.panel.frame
+        x = pf.minX + cascade
+        y = pf.maxY - cascade - panelSize.height
+        if x + panelSize.width > vf.maxX { x = pf.minX - cascade }
+        if y < vf.minY { y = pf.minY + cascade }
         x = min(max(x, vf.minX), vf.maxX - panelSize.width)
         y = min(max(y, vf.minY), vf.maxY - panelSize.height)
 
@@ -787,10 +1857,17 @@ final class LensController {
 
     private func installMonitors() {
         startFollowing()
+        installPinch()
         // Cards stay put when you click into or switch to other apps; only Esc, ×,
         // or a new lookup from outside the cards (which replaces undragged ones) closes them.
         if keyMonitor == nil {
             keyMonitor = NSEvent.addLocalMonitorForEvents(matching: .keyDown) { [weak self] event in
+                if MainActor.assumeIsolated({ (event.window as? LensPanel)?.ownsKeys ?? false }) { return event }
+                if MainActor.assumeIsolated({ self?.zoomKey(event) ?? false }) { return nil }
+                if MainActor.assumeIsolated({ self?.previewKey(event) ?? false }) { return nil }
+                if MainActor.assumeIsolated({ self?.sizeKey(event) ?? false }) { return nil }
+                if MainActor.assumeIsolated({ self?.chatsKey(event) ?? false }) { return nil }
+                if MainActor.assumeIsolated({ self?.askKey(event) ?? false }) { return nil }
                 guard event.keyCode == 53 else { return event } // Esc
                 Task { @MainActor in
                     guard let self else { return }
@@ -808,9 +1885,126 @@ final class LensController {
         }
     }
 
-    /// Esc: closes the top layer only.
+    /// ⌘+, ⌘− and ⌘0 zoom the card or preview under the pointer, else the one being typed in.
+    private func zoomKey(_ event: NSEvent) -> Bool {
+        guard let step = Zoom.step(for: event), let key = cards.first(where: { $0.panel === event.window }) else { return false }
+        let rank = Self.screenOrder()
+        let under = cards.filter { $0.panel.isVisible && $0.panel.frame.contains(NSEvent.mouseLocation) }
+            .min { (rank[$0.panel.windowNumber] ?? Int.max) < (rank[$1.panel.windowNumber] ?? Int.max) }
+        switch under ?? key {
+        case let web as WebCard: web.zoom(step)
+        case let lens as LensCard: lens.zoom(to: Zoom.after(Zoom.saved("cardZoom"), step))
+        default: return false
+        }
+        return true
+    }
+
+    /// ⌘↑ makes the card you're in bigger, ⌘↓ smaller.
+    private func sizeKey(_ event: NSEvent) -> Bool {
+        guard event.modifierFlags.intersection([.command, .option, .control, .shift]) == .command, [125, 126].contains(event.keyCode),
+              let card = cards.first(where: { $0.panel === event.window }) as? LensCard else { return false }
+        if let next = event.keyCode == 126 ? card.vm.size.bigger : card.vm.size.smaller { card.setSize(next) }
+        return true
+    }
+
+    static func caretAtEnd(of text: String, in window: NSWindow?) -> Bool {
+        guard let editor = window?.firstResponder as? NSTextView else { return false }
+        let r = editor.selectedRange()
+        return r.length == 0 && r.location == (editor.string as NSString).length
+    }
+
+    /// Ask mode's keys, while a fresh card can still be either: Tab switches, ⌘1 summarizes the screen.
+    private func askKey(_ event: NSEvent) -> Bool {
+        guard let card = cards.first(where: { $0.panel === event.window }) as? LensCard else { return false }
+        // Feedback being given: Esc closes its box and not the card, and the rest of the keys just type.
+        if card.vm.feedbackOpen {
+            if event.keyCode == 53 { card.vm.closeFeedback(); return true }
+            return false
+        }
+        // ⌘1–3 ask a suggested follow-up once an answer is done.
+        if !card.vm.choosing, !card.vm.suggestions.isEmpty, event.modifierFlags.intersection([.command, .option, .control]) == .command,
+           let n = Int(event.charactersIgnoringModifiers ?? ""), card.vm.suggestions.indices.contains(n - 1) {
+            card.vm.askSuggestion(n - 1)
+            return true
+        }
+        // Tab, or → with the caret at the end, takes the ghost completion.
+        if event.modifierFlags.intersection([.command, .option, .control, .shift]).isEmpty, !card.vm.draft.isEmpty,
+           event.keyCode == 48 || (event.keyCode == 124 && Self.caretAtEnd(of: card.vm.draft, in: event.window)),
+           card.vm.acceptGhost() { return true }
+        guard card.vm.choosing else { return false }
+        if !card.vm.menu.isEmpty {
+            let mods = event.modifierFlags.intersection([.command, .option, .control, .shift])
+            switch event.keyCode {
+            case 126 where mods.isEmpty: card.vm.moveHighlight(-1); return true            // ↑
+            case 125 where mods.isEmpty, 48 where mods.isEmpty: card.vm.moveHighlight(1); return true   // ↓, Tab
+            case 48 where mods == .shift: card.vm.moveHighlight(-1); return true
+            case 53 where card.vm.counting: card.vm.stopCountdown(); return true            // Esc: first stops the countdown
+            case 36 where card.vm.draft.isEmpty, 76 where card.vm.draft.isEmpty: card.vm.choose(card.vm.highlighted); return true   // ↩
+            default:
+                if mods == .command, let n = Int(event.charactersIgnoringModifiers ?? ""), card.vm.menu.indices.contains(n - 1) {
+                    card.vm.choose(n - 1)
+                    return true
+                }
+            }
+            return false
+        }
+        let mods = event.modifierFlags.intersection([.command, .option, .control])
+        if event.keyCode == 48, mods.isEmpty {
+            card.vm.toggleMode()
+            return true
+        }
+        if mods == .command, card.vm.mode == .ask, let n = Int(event.charactersIgnoringModifiers ?? ""),
+           AskStarters.all.indices.contains(n - 1) {
+            card.vm.ask(AskStarters.all[n - 1])
+            return true
+        }
+        return false
+    }
+
+    /// Pinching over a card makes its text larger or smaller (pages zoom themselves).
+    private func installPinch() {
+        guard pinchMonitor == nil else { return }
+        pinchMonitor = NSEvent.addLocalMonitorForEvents(matching: .magnify) { [weak self] event in
+            let handled = MainActor.assumeIsolated {
+                guard let lens = self?.cards.first(where: { $0.panel === event.window }) as? LensCard else { return false }
+                lens.zoom(to: Zoom.saved("cardZoom") * (1 + event.magnification))
+                return true
+            }
+            return handled ? nil : event
+        }
+    }
+
+    /// Esc: closes the top layer only. A full-screen preview goes back to its size first.
     func closeTop() {
-        if let target = topmostVisible() { close(target) }
+        if let web = cards.compactMap({ $0 as? WebCard }).first(where: { $0.isFullScreen && $0.panel.isVisible }) {
+            web.toggleFullScreen()
+            return
+        }
+        guard let target = topmostVisible() else { return }
+        if let lens = target as? LensCard, lens.vm.size == .full { lens.leaveFull() } else { close(target) }
+    }
+
+    /// ⌃⌘F full-screens the preview under the pointer, else the one in front; ⌘⇧C copies its address; ⌘[ and ⌘] go back and forward.
+    private func previewKey(_ event: NSEvent) -> Bool {
+        let mods = event.modifierFlags.intersection(.deviceIndependentFlagsMask)
+        let key = event.charactersIgnoringModifiers?.lowercased()
+        let fullScreen = mods == [.control, .command] && key == "f"
+        let copy = mods == [.command, .shift] && key == "c"
+        let back = mods == [.command] && key == "[", forward = mods == [.command] && key == "]"
+        guard fullScreen || copy || back || forward else { return false }
+        let previews = cards.compactMap { $0 as? WebCard }.filter { $0.panel.isVisible }
+        guard !previews.isEmpty else { return false }
+        let rank = Self.screenOrder()
+        let target = previews.first { $0.panel.frame.contains(NSEvent.mouseLocation) && $0.isFullScreen }
+            ?? previews.filter { $0.panel.frame.contains(NSEvent.mouseLocation) }
+                .min { (rank[$0.panel.windowNumber] ?? Int.max) < (rank[$1.panel.windowNumber] ?? Int.max) }
+            ?? previews.first { $0.panel === event.window }
+        guard let target else { return false }
+        if fullScreen { target.toggleFullScreen() }
+        else if back { target.goBack() }
+        else if forward { target.goForward() }
+        else { target.copyURL() }
+        return true
     }
 
     /// For the debug harness: what's open, front to back.
@@ -854,6 +2048,8 @@ final class LensController {
     private func removeMonitors() {
         if let keyMonitor { NSEvent.removeMonitor(keyMonitor) }
         keyMonitor = nil
+        if let pinchMonitor { NSEvent.removeMonitor(pinchMonitor) }
+        pinchMonitor = nil
     }
 }
 
@@ -911,6 +2107,23 @@ enum MarkdownLinks {
         return (regex?.matches(in: text, range: NSRange(location: 0, length: ns.length)) ?? []).compactMap { m in
             guard let u = URL(string: ns.substring(with: m.range(at: 2))) else { return nil }
             return (ns.substring(with: m.range(at: 1)), u)
+        }
+    }
+}
+
+/// Marks where a double-click changes the card's size (`LensPanel.sendEvent` does it, as with dragging).
+struct DoubleClickArea: NSViewRepresentable {
+    var action: () -> Void
+
+    func makeNSView(context: Context) -> Area { let v = Area(); v.action = action; return v }
+    func updateNSView(_ v: Area, context: Context) { v.action = action }
+
+    final class Area: NSView {
+        var action: () -> Void = {}
+        override func hitTest(_ point: NSPoint) -> NSView? { nil }
+        override func viewDidMoveToWindow() {
+            super.viewDidMoveToWindow()
+            (window as? LensPanel)?.doubleClick = self
         }
     }
 }

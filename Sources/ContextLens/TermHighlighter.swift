@@ -329,10 +329,11 @@ final class TermHighlighter {
 
     func start(pid override: pid_t? = nil, openSettings: @escaping () -> Void) {
         stop()
-        guard let client = AppSettings.shared.makeTermClient() else { openSettings(); return }
+        let log = LogContext()
+        guard let client = AppSettings.shared.makeTermClient()?.logged("underline-terms", log) else { openSettings(); return }
         let mouse = NSEvent.mouseLocation
         guard AXIsProcessTrusted() else {
-            hud.show("Context Lens needs Accessibility access to read the window", near: mouse, hideAfter: 2.5)
+            hud.show("Ahamingo needs Accessibility access to read the window", near: mouse, hideAfter: 2.5)
             return
         }
         let me = ProcessInfo.processInfo.processIdentifier
@@ -361,6 +362,7 @@ final class TermHighlighter {
                 return
             }
             self.screen = st
+            log.fields["app"] = st.appName
             self.startOCR(st)
             self.report.blocks = st.blocks.count
             self.report.chars = st.joined.count
@@ -556,6 +558,7 @@ final class TermHighlighter {
             let f = cocoaFrame(last)
             anchor = NSPoint(x: f.minX - 18, y: f.minY - 4)
         }
+        ctx.reading = ReadingSpot(selection: mark.rects.reduce(nil) { $0?.union($1) ?? $1 }, column: AXGeom.frame(of: st.blocks[mark.block].element))
         lens.lookup(ctx, at: anchor, origin: originPID, onDone: onCardDone)
     }
 

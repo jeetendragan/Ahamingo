@@ -6,7 +6,13 @@ enum StreamEvent {
     case citation(url: String, title: String)
     /// A page the web search returned (used as sources when the answer cites nothing).
     case searchResult(url: String, title: String)
+    /// Text the model read on a page: Claude's cited text, or a search result's snippet. Lets the preview scroll to it.
+    case quote(url: String, text: String)
     case stopped(reason: String)
+    /// What a local model is doing on its own between searches ("Reading example.com…"), for the card's status.
+    case step(String)
+    /// A line the card keeps under the answer, such as "search fell back to Wikipedia".
+    case notice(String)
     /// Token counts so far (sent after message_start and again with the final message_delta).
     case usage(Usage)
 }
@@ -85,6 +91,7 @@ struct ClaudeClient: LLMClient {
         }
 
         var usage = Usage()
+        var searchInput: String?   // the words of a search, as they stream in, for the interaction log
         for try await line in bytes.lines {
             try Task.checkCancellation()
             guard line.hasPrefix("data:") else { continue }
@@ -103,6 +110,7 @@ struct ClaudeClient: LLMClient {
                 let block = obj["content_block"] as? [String: Any]
                 if block?["type"] as? String == "server_tool_use" {
                     await onEvent(.searching)
+                    searchInput = ""
                 }
                 if block?["type"] as? String == "web_search_tool_result",
                    let results = block?["content"] as? [[String: Any]] {
@@ -120,9 +128,19 @@ struct ClaudeClient: LLMClient {
                 case "citations_delta":
                     if let c = delta["citation"] as? [String: Any], let url = c["url"] as? String {
                         await onEvent(.citation(url: url, title: (c["title"] as? String) ?? url))
+                        if let q = c["cited_text"] as? String, !q.isEmpty { await onEvent(.quote(url: url, text: q)) }
                     }
+                case "input_json_delta":
+                    searchInput? += delta["partial_json"] as? String ?? ""
                 default:
                     break
+                }
+            case "content_block_stop":
+                if let s = searchInput {
+                    searchInput = nil
+                    if let o = (try? JSONSerialization.jsonObject(with: Data(s.utf8))) as? [String: Any], let q = o["query"] as? String {
+                        await ModelCall.current?.searched(q)
+                    }
                 }
             case "message_delta":
                 if let u = obj["usage"] as? [String: Any] {

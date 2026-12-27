@@ -1909,6 +1909,2382 @@
         ]
       ],
       "total" : 0.86971902847290039
+    },
+    {
+      "case" : "85a992cf",
+      "date" : "2026-12-13",
+      "first" : 71.49848198890686,
+      "id" : "ceo-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Satya_Nadella",
+        "https://news.microsoft.com/source/exec/satya-nadella/",
+        "https://www.linkedin.com/in/satyanadella",
+        "https://www.forbes.com/profile/satya-nadella/",
+        "https://www.microsoft.com/en-us/investor/events/fy-2027/latest-from-satya"
+      ],
+      "text" : "# Satya Nadella\n_Person · Microsoft CEO_\nSatya Nadella is the current chairman and chief executive officer (CEO) of Microsoft, having succeeded Steve Ballmer in 2014. He previously served as executive vice president of Microsoft's cloud and enterprise group.\n- **Role:** Chairman and CEO of Microsoft; succeeded Steve Ballmer as CEO in February 2014 and became chairman in 2021.\n- **Background:** Joined Microsoft in 1992, leading to his rise through the company’s leadership structure before becoming CEO.\n- **Mission:** Empowers every person and organization globally to achieve more (per his LinkedIn profile).\n- **Recent Activity:** Participated in a Microsoft Ignite investor Q&A session on November 17, 2026.\n\n**In this context:** He is preparing for a partner briefing focused on Copilot roadmap updates.",
+      "total" : 95.48365306854248,
+      "usage" : {
+        "input" : 2737,
+        "output" : 185,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "b2679fac",
+      "date" : "2026-12-13",
+      "first" : 8.6329540014266968,
+      "id" : "scientist-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://arxiv.org/abs/2011.14597",
+        "http://groups.seas.harvard.edu/courses/cs281/papers/hinton-etal-2006.pdf",
+        "https://dbirman.github.io/learn/hierarchy/pdfs/Hinton2006.pdf",
+        "https://www.scirp.org/reference/referencespapers?referenceid=1802859",
+        "https://www.scirp.org/reference/ReferencesPapers?ReferenceID=2408776"
+      ],
+      "text" : "# Geoffrey Hinton\n_Person · AI pioneer and deep learning researcher_  \nGeoffrey Hinton is a leading figure in artificial intelligence, known for foundational work on neural networks and deep learning. His 2006 paper introduced restricted Boltzmann machines (RBMs), which became pivotal for unsupervised pretraining in deep architectures.\n\n- **Role:** Co-founder of Google Brain; former professor at University of Toronto and University of Montreal  \n- **Impact:** RBMs enabled breakthroughs in image recognition, natural language processing, and generative models. His work influenced modern large-scale AI systems like GPT.  \n- **Recent Activity:** Active in research on reinforcement learning and neural network training methods.  \n\n**In this context:** The citation refers to his 2006 paper introducing RBMs for unsupervised pretraining of deep networks, a key technique used in early deep learning architectures.",
+      "total" : 17.764100074768066,
+      "usage" : {
+        "input" : 2767,
+        "output" : 184,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "b9183009",
+      "date" : "2026-12-13",
+      "first" : 8.7738519906997681,
+      "id" : "mathematician-notes",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+        "https://www.britannica.com/biography/Srinivasa-Ramanujan",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/",
+        "https://en.wikipedia.org/wiki/The_Man_Who_Knew_Infinity",
+        "https://www2.american-usa.com/report/u6H4DMBZ6QBV/RamanujanAndAncientIndianMathematicians"
+      ],
+      "text" : "# Srinivasa Ramanujan\n_Person · Indian mathematician and self-taught genius_\nRamanujan made groundbreaking contributions to mathematical analysis, number theory, and infinite series before his early death at 32. His work on the partition function and taxicab numbers remains influential.\n- **Birth & Death:** Born December 22, 1887, in Erode, India; died April 26, 1920, in Kumbakonam\n- **Key Contributions:** Solutions to unsolved problems (e.g., partition function), taxicab number theory, and elliptic functions\n- **Legacy:** Became a Cambridge Fellow despite no formal education; his notebooks contain thousands of results\n- **Recognition:** Honored with the Copley Medal and featured in *The Man Who Knew Infinity* film\n\nIn this context: The phrase \"Ramanujan's notebooks\" refers to his handwritten mathematical notes, which contained groundbreaking ideas. Did you mean: Ramanujan's taxicab number 1729?",
+      "total" : 19.701122045516968,
+      "usage" : {
+        "input" : 2834,
+        "output" : 226,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "822bc3f0",
+      "date" : "2026-12-13",
+      "first" : 8.0715839862823486,
+      "id" : "athlete-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Roger_Federer",
+        "https://www.atptour.com/en/players/wikidata/f324/overview",
+        "https://www.tennismajors.com/people/roger-federer",
+        "https://en.as.com/other_sports/the-incredible-stat-about-roger-federers-career-youd-never-guess-f202606-n/",
+        "https://www.rogerfederer.com/profile/"
+      ],
+      "text" : "# Roger Federer\n_Person · Swiss former professional tennis player_\nFederer's Wimbledon record, including his 20 Grand Slam singles titles and multiple Grand Slam finals appearances, remains unmatched in men's tennis history. His longevity and consistency have made him a legend.\n- **Career Highlights:** Won 20 Grand Slam singles titles (including 8 at Wimbledon), ranked world No. 1 for 310 weeks, including 237 consecutive weeks.\n- **Wimbledon Legacy:** Holds the record for most men's singles titles at Wimbledon with 8 wins; his dominance there is considered untouchable by many.\n- **Recent Activity:** Still active in tennis as of late 2026; recent news focuses on his ongoing legacy and impact on the sport.\n- **Notable Achievements:** Holds the record for most men's singles Grand Slam titles won at Wimbledon (8) and has been ranked world No. 1 for a total of 310 weeks.\n\n**In this context:** The statement refers to his enduring legacy in men's tennis, particularly at Wimbledon where he is widely regarded as one of the greatest players ever.\nDid you mean: Roger Federer?",
+      "total" : 19.592642068862915,
+      "usage" : {
+        "input" : 2620,
+        "output" : 245,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "4c8757ae",
+      "date" : "2026-12-13",
+      "first" : 8.2394450902938843,
+      "id" : "author-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/The_White_Album_(book)",
+        "https://en.wikipedia.org/wiki/Joan_Didion",
+        "https://www.britannica.com/biography/Joan-Didion",
+        "https://www.goodreads.com/book/show/421.The_White_Album",
+        "https://archive.org/details/whitealbum0000didi"
+      ],
+      "text" : "# Joan Didion\n_Person · American essayist and novelist_\nThe essay borrows its cadence from Joan Didion's influential 1979 book *The White Album*, which redefined cultural commentary through her signature style.\n\n- **Role:** Renowned for lucid prose, she wrote essays on social unrest and psychological fragmentation; notable works include *Play It as It Lays* (1970), *The Year of Magical Thinking* (2005).\n- **Notable Work:** *The White Album* (1979) is a collection of magazine pieces documenting 1960s upheavals, featuring essays on Charles Manson and the Black Panthers.\n- **Impact:** Helped shape modern mass culture understanding by blending personal reflection with societal critique.\n- **Recognition:** Widely covered in literary circles; her writing style has been cited as influential in journalism and literature.\n\n**In this context:** The essay references Didion’s *The White Album* (1979), a landmark work of cultural criticism.",
+      "total" : 18.802192091941833,
+      "usage" : {
+        "input" : 2795,
+        "output" : 216,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "08478f5b",
+      "date" : "2026-12-13",
+      "first" : 8.9949719905853271,
+      "id" : "stripe-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://stripe.com/payments",
+        "https://stripe.com/",
+        "https://www.nerdwallet.com/business/software/learn/what-is-stripe",
+        "https://dashboard.stripe.com/",
+        "https://docs.stripe.com/payments"
+      ],
+      "text" : "# Stripe\n_Company · Global payment processing platform_\nStripe is a financial infrastructure company that enables businesses to accept payments online and offline, manage billing, and process transactions globally. It's widely used by startups and enterprises for its flexible payment solutions.\n\n- **Type:** Payment processing platform  \n  Handles credit card, bank transfer, and digital currency payments across multiple countries.\n- **Key Features:** \n  - Supports EU payments via Stripe (as mentioned in the document)\n  - Integrates with e-commerce sites and POS systems\n  - Offers tools for managing refunds, disputes, and financial operations\n- **Use Case Context:**  \n  Used here to route EU payments due to its global coverage and compliance with European payment standards.\n\nIn this context: The document specifies Stripe is chosen over Adyen for EU transactions because it’s the preferred platform for online payments.",
+      "total" : 17.559569954872131,
+      "usage" : {
+        "input" : 2562,
+        "output" : 172,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "8a6aaf40",
+      "date" : "2026-12-13",
+      "first" : 9.1263461112976074,
+      "id" : "ticker-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://www.tsmc.com/english",
+        "https://en.wikipedia.org/wiki/TSMC",
+        "https://finance.yahoo.com/quote/TSM/",
+        "https://www.tsmc.com/english/dedicatedFoundry/manufacturing",
+        "https://investor.tsmc.com/english/fundamentals"
+      ],
+      "text" : "# TSM\n_Company · Semiconductor manufacturer_\nThe user is likely checking the current status or performance of Taiwan Semiconductor Manufacturing Company (TSMC) as part of their investment decisions after trimming NVDA and adding to TSM on a dip.\n\n- **Company:** Taiwan Semiconductor Manufacturing Company Limited, founded in 1987, is a Taiwanese multinational semiconductor contract manufacturing company. It's the world's leading dedicated foundry with advanced process technology and design enablement solutions.\n- **Stock & Market:** Listed on TWSE (2330) and NYSE (TSM), TSMC serves over 465 customers globally and manufactures more than 9,920 products across computer, communications, and consumer electronics sectors. It's a key player in the semiconductor industry.\n- **Recent Activity:** As of late 2026, TSMC has been actively expanding its capacity and maintaining high yield rates for diverse customer needs, including critical applications like AI chips.\n\nIn this context: The user is comparing stock movements between NVDA (NVIDIA) and TSM (TSMC), likely assessing whether to hold or add to TSM based on market dips.",
+      "total" : 21.114776015281677,
+      "usage" : {
+        "input" : 2690,
+        "output" : 241,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "12ffaf7c",
+      "date" : "2026-12-13",
+      "first" : 8.5538390874862671,
+      "id" : "jaguar-animal",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Jaguar",
+        "https://www.jaguaridproject.com/pantanals-jaguars",
+        "https://www.lorenzoexpeditions.com/wildlife-in-south-america-the-pantanal-home-of-the-brazilian-jaguar/",
+        "https://planetaexo.com/blog/pantanal-animals-wildlife",
+        "https://www.jaguarwildlifetours.com/animals"
+      ],
+      "text" : "# Jaguar (Pantanal)\n_Animal · Species of wild cat_  \nThe jaguar is a large feline native to the Pantanal wetlands, where it hunts caiman as part of its diet. It’s a keystone species critical for ecosystem balance but faces threats from habitat loss and human conflict.\n\n- **Conservation Status:** Near threatened by IUCN; Pantanal holds 4,000–7,000 jaguars (densest population in South America).\n- **Habitat & Role:** Lives in remote Pantanal regions; regulates prey populations through predation.\n- **Threats:** Habitat fragmentation and poaching for body parts or human-wildlife conflict with ranchers.\n\n**In this context:** The Pantanal is a key habitat where jaguars hunt caiman, highlighting their ecological importance.  \nDid you mean: *jaguar (animal)*?",
+      "total" : 17.536588072776794,
+      "usage" : {
+        "input" : 2675,
+        "output" : 185,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "e2918dbc",
+      "date" : "2026-12-13",
+      "first" : 8.3750910758972168,
+      "id" : "unknown-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://www.zentailabs.com/",
+        "https://zentrovai.com/",
+        "https://zentrovahq.com/",
+        "https://zentrovallc.com/",
+        "https://www.zentrovatech.com/"
+      ],
+      "text" : "# Zentrova\n_Company · Data pipeline software provider_\nHas anyone tried Zentrova for the data pipeline? Their sales rep keeps emailing me.\n- **Product:** A private on-premises data pipeline with AI-assisted reconciliation and live dashboards, designed for sensitive data like patient records.\n- **Use Case:** Targets enterprises needing secure, cloud-free data processing (e.g., healthcare) where sending data to cloud tools is prohibited.\n- **Alternative:** Competes with other data engineering solutions; no direct mention of pricing or comparisons in results.\n- **Domain:** Focuses on enterprise AI & data engineering solutions for businesses requiring compliance and security.\n\nIn this context: The user is comparing Zentrova’s data pipeline tool against others, likely due to persistent sales outreach. Did you mean: ZentrovAI (business intelligence platform)?",
+      "total" : 16.263878107070923,
+      "usage" : {
+        "input" : 2606,
+        "output" : 174,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "a6add672",
+      "date" : "2026-12-13",
+      "first" : 8.2838479280471802,
+      "id" : "a16z-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://a16z.com/",
+        "https://a16z.com/about/",
+        "https://a16zfrontier.com/",
+        "https://www.a16z.news/about",
+        "https://jobs.a16z.com/company/a16z"
+      ],
+      "text" : "# a16z\n_Venture capital firm · Andreessen Horowitz_\na16z is a venture capital firm led by Marc Andreessen and Ben Horowitz, focusing on technology startups across AI, biotech, crypto, and other emerging fields. It has raised multiple rounds of funding for companies like Stripe and Coinbase.\n- **Funding:** Led $12M seed round (as in the screen text), with Y Combinator also participating; known for backing early-stage tech ventures since 2009.\n- **Focus Areas:** AI, biotech, crypto, consumer tech, fintech, and American Dynamism.\n- **Structure:** Operates as a team-driven firm with offices in Menlo Park, San Francisco, and globally.\n- **Notable Portfolio:** Includes companies like Stripe (founded by Dan Brown), Coinbase, and others in emerging sectors.\n- **Recent Activity:** Active in AI and crypto investments; launched the Frontier fund for frontier technologies.\n\n**In this context:** The screen text describes a seed round led by a16z, confirming it as a venture capital firm backing startups.",
+      "total" : 18.929705023765564,
+      "usage" : {
+        "input" : 2687,
+        "output" : 230,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "65cf8c4a",
+      "date" : "2026-12-13",
+      "first" : 7.9162130355834961,
+      "id" : "yc-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://www.ycombinator.com/",
+        "https://www.youtube.com/c/ycombinator",
+        "https://www.ycombinator.com/about",
+        "https://www.linkedin.com/school/y-combinator/",
+        "https://www.ycombinator.com/apply"
+      ],
+      "text" : "# Y Combinator\n_Organization · Startup accelerator and venture capital firm_\nY Combinator is a well-known startup accelerator that provides funding and mentorship to early-stage startups, with a focus on helping them grow rapidly.\n\n- **What it does:** Offers seed funding ($50k-$100k) for 4 cohorts per year (including winter batch), along with intensive mentorship in San Francisco.\n- **Size & impact:** Has invested in over 5,400 companies since 2005 and has a large alumni network of entrepreneurs.\n- **Structure:** Startups spend three months at YC before presenting to investors on Demo Day; the program continues beyond Demo Day with ongoing support.\n- **Recent activity:** Winter batch applications open around February (deadline Feb 15), with decisions by March 5.\n\n**In this context:** The user is celebrating acceptance into YC's winter batch, a major milestone for startup founders seeking funding and mentorship.",
+      "total" : 16.873795986175537,
+      "usage" : {
+        "input" : 2654,
+        "output" : 202,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "5ffcae7a",
+      "date" : "2026-12-13",
+      "first" : 8.2743250131607056,
+      "id" : "hampi-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Hampi",
+        "https://en.wikipedia.org/wiki/Hampi_(town)",
+        "https://www.tripadvisor.com/Tourism-g319725-Hampi_Bellary_District_Karnataka-Vacations.html",
+        "https://hampi.in/",
+        "https://karnatakatourism.org/en/destinations/hampi/"
+      ],
+      "text" : "# Hampi\n_Town · Ancient capital of Vijayanagara Empire_\nHampi is a UNESCO World Heritage Site in Karnataka, India, known for its ancient ruins and religious significance as the former capital of the Vijayanagara Empire (14th-15th centuries). It features over 500 monuments including temples like Virupaksha and Lakshmi Narasimha.\n- **Location:** Vijayanagara district, Karnataka, India\n- **UNESCO Status:** World Heritage Site since 1986\n- **Historical Role:** Capital of the Vijayanagara Empire; center of Hindu culture and trade\n- **Key Attractions:** Boulders-strewn ruins, temples (e.g., Virupaksha), Hemakuta Hill\n- **Religious Significance:** Sacred site with major Hindu pilgrimage centers\n- **Travel Context:** Often reached via overnight train from Bengaluru; popular for historical tourism\n\n**In this context:** The text describes traveling to Hampi specifically to view its boulder-strewn ruins, which are part of the UNESCO-listed Group of Monuments at Hampi.",
+      "total" : 19.09763503074646,
+      "usage" : {
+        "input" : 2699,
+        "output" : 234,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "154bc216",
+      "date" : "2026-12-13",
+      "first" : 9.1383500099182129,
+      "id" : "georgia-country",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Georgia_(country)",
+        "https://en.wikipedia.org/wiki/Geography_of_Georgia_(country)",
+        "https://en.wikivoyage.org/wiki/Georgia_(country)",
+        "https://www.worldatlas.com/maps/georgia",
+        "https://geographypin.com/georgia-country/"
+      ],
+      "text" : "# Georgia (country)\n_Country · Caucasus region on Black Sea coast_\nPlanning a trip to Georgia in October: it's a mountainous country in the Caucasus, bordered by Russia, Turkey, Armenia, and Azerbaijan; known for hiking in Svaneti and visiting Tbilisi.  \n- **Location:** Eastern Europe/West Asia intersection (transcontinental), Black Sea coast, bordered by Russia (north), Turkey (south), Armenia (south), Azerbaijan (southeast).  \n- **Geography:** Mountainous terrain with Caucasus Mountains dominating; highest peak is Mount Shkhara (5,189 m).  \n- **Climate:** October brings mild temperatures (avg 10–20°C) and clear skies ideal for hiking.  \n- **Cultural Note:** Svaneti region features ancient rock-cut churches and traditional Georgian culture.  \n\n**In this context:** The trip plan mentions hiking in Svaneti (a mountainous region) followed by Tbilisi, Georgia’s capital.",
+      "total" : 18.732676029205322,
+      "usage" : {
+        "input" : 2808,
+        "output" : 207,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "64035181",
+      "date" : "2026-12-13",
+      "first" : 8.3704630136489868,
+      "id" : "shimokita-notes",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://www.gotokyo.org/en/destinations/western-tokyo/shimokitazawa/index.html",
+        "https://en.wikipedia.org/wiki/Shimokitazawa",
+        "https://tokyocheapo.com/locations/west-tokyo/shimokitazawa-2/",
+        "https://girleatworld.net/shimokitazawa-tokyo-guide/",
+        "https://www.tokyotourism.org/shimokitazawa-guide/"
+      ],
+      "text" : "# Shimokitazawa\n_Neighborhood · Tokyo's bohemian district_\nShimokitazawa is a vibrant, creative neighborhood in Setagaya, Tokyo known for vintage shops, indie cafés, and artist communities. It’s popular for affordable fashion, live music, and hidden gems.\n- **Location:** Southwest corner of Kitazawa district, near Inokashira/Odakyu lines; reachable from Shibuya via 2–3 train stops.\n- **Cultural Highlights:** Vintage clothing stores, independent theaters, artist studios, and small Shinto shrines (e.g., at night).\n- **Vibe:** Laid-back \"hip\" area for creative types and budget shoppers; narrow streets with boutique fashion outlets and curry spots.\n- **Accessibility:** Short train ride from central Tokyo; popular for weekend trips focused on thrift shopping and coffee.\n\n**In this context:** The user is planning a Sunday trip to explore local shops and cafes in Shimokitazawa as part of their Tokyo itinerary.",
+      "total" : 18.541348934173584,
+      "usage" : {
+        "input" : 2753,
+        "output" : 207,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "d7ad69ec",
+      "date" : "2026-12-13",
+      "first" : 9.3322229385375977,
+      "id" : "katz-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://www.tripadvisor.com/Restaurant_Review-g60763-d425787-Reviews-Katz_s_Deli-New_York_City_New_York.html",
+        "https://katzsdelicatessen.com/?srsltid=AY6E963TNgtgPfYLLiLdPIkwsHVwJI2NHOrBpP-MV6UMjFtifQw0CjAk",
+        "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/katz-s",
+        "https://katzsdelicatessen.com/store-menu?srsltid=AY6E960U0tPXGbjj7WXWzrz_g7E-BLzYqCylT217EY-MtGnn4YymrRd-",
+        "https://www.iloveny.com/listing/katzs-delicatessen/25084/"
+      ],
+      "text" : "# Katz's Delicatessen\n_Restaurant · NYC's oldest deli_\nKatz's is a historic Manhattan deli known for its pastrami and classic deli dishes, popular with tourists and locals since 1888.\n\n- **Location:** 205 E. Houston St., Manhattan, NY 10002 (Lower East Side)\n- **History:** Founded in 1888; NYC's oldest deli\n- **Menu Highlights:** House-cured pastrami, corned beef, brisket, and knoblewurst sandwiches\n- **Cuisine Type:** Eastern European-inspired deli fare\n- **Crowd:** Popular with tourists, hipsters, and locals (requires ticket to enter)\n- **Rating:** Top 575 restaurants in NYC on Tripadvisor\n\nIn this context: The user is planning a Manhattan itinerary including pastrami at Katz's before visiting the Tenement Museum.",
+      "total" : 17.611418962478638,
+      "usage" : {
+        "input" : 2729,
+        "output" : 197,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "71b1242c",
+      "date" : "2026-12-13",
+      "first" : 8.8911670446395874,
+      "id" : "visionpro-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://www.apple.com/apple-vision-pro/",
+        "https://www.apple.com/shop/buy-vision/apple-vision-pro",
+        "https://www.forbes.com/sites/forbes-personal-shopper/article/apple-vision-pro-review/",
+        "https://support.apple.com/en-us/117810",
+        "https://en.wikipedia.org/wiki/Apple_Vision_Pro"
+      ],
+      "text" : "# Vision Pro\n_Product · Apple's spatial computing device_\nApple Vision Pro is a high-performance wearable computer designed for immersive experiences, integrating digital media with the real world through motion gestures, eye tracking, and speech recognition; it uses 100% recycled materials in its construction.\n\n- **Product Type:** Spatial computer (wearable, no glasses required)\n- **Key Features:** Magnetic ZEISS Optical Inserts for glasses users, advanced environmental design\n- **Use Case:** Immersive work experiences with real-world integration\n- **Status:** Apple's first major product category since 2015\n- **Environmental Impact:** Made with 100% recycled aluminum and rare earth elements\n\n**In this context:** The user is planning to order it for a demo room before an offsite event.",
+      "total" : 15.474682092666626,
+      "usage" : {
+        "input" : 2623,
+        "output" : 164,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "9bee99b8",
+      "date" : "2026-12-13",
+      "first" : 6.7761610746383667,
+      "id" : "figma-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://www.figma.com/",
+        "https://www.figma.com/downloads/",
+        "https://www.figma.com/education/",
+        "https://www.figma.com/design/",
+        "https://www.instagram.com/figma/?hl=en"
+      ],
+      "text" : "# Figma\n_App · Collaborative design tool for teams_\nFigma is a cloud-based design platform used by designers to create and collaborate on UI/UX mockups, prototypes, and other visual projects. It's widely adopted in product design workflows due to its real-time collaboration features.\n\n- **Collaboration:** Real-time co-editing with version history tracking across multiple users\n- **Platform:** Supports desktop (macOS/Windows), iOS, Android, and web browsers\n- **Features:** Includes prototyping, vector graphics, typography tools, and AI-powered design suggestions\n- **Pricing:** Free tier for individuals; paid plans available for teams with advanced features\n\n**In this context:** The user is a designer or product manager working on UI/UX mockups in Slack (as indicated by the window title \"#design\"), needing to share their work via Figma.",
+      "total" : 14.182971000671387,
+      "usage" : {
+        "input" : 2574,
+        "output" : 178,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "31ee9d4b",
+      "date" : "2026-12-13",
+      "first" : 7.4298479557037354,
+      "id" : "llama-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Llama_(language_model)",
+        "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+        "https://dev.meta.ai/llama",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://medium.com/@anilAmbharii/llama-the-new-open-source-large-language-model-shaking-up-the-ai-world-01d2da109c80"
+      ],
+      "text" : "# Llama (model)\n_Person · Large Language Model_  \nMeta's open-source family of large language models, fine-tuned for specific tasks like support tickets.\n\n- **What it is:** A series of open-source foundation models developed by Meta AI, ranging from 7B to 65B parameters.\n- **Key features:** Designed for natural language processing; includes instruction-tuned versions (e.g., Llama 2) alongside base models.\n- **Usage context:** Fine-tuned on internal support tickets to improve answer quality in customer service scenarios.\n- **Relevance here:** The model was adapted using company-specific data to enhance responses, as noted in the Slack message.\n\n**In this context:** Meta’s open-source LLMs used for internal support ticket resolution.",
+      "total" : 17.260788917541504,
+      "usage" : {
+        "input" : 2682,
+        "output" : 159,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "c6ec129c",
+      "date" : "2026-12-13",
+      "first" : 8.5877799987792969,
+      "id" : "brettonwoods-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+        "https://www.investopedia.com/terms/b/brettonwoodsagreement.asp",
+        "https://www.investopedia.com/articles/forex/122215/bretton-woods-system-how-it-changed-world.asp",
+        "https://en.wikipedia.org/wiki/Bretton_Woods_Conference",
+        "https://history.state.gov/milestones/1937-1945/bretton-woods"
+      ],
+      "text" : "# Bretton Woods system\n_Concept · Historical monetary agreement for international trade_  \nThis refers to the post-World War II framework where currencies were pegged to the US dollar, which was convertible to gold. It governed global financial relations until the 1976 Jamaica Accords.\n\n- **Purpose:** Established rules for international commercial and financial relations among 44 countries after WWII.\n- **Key institutions created:** International Monetary Fund (IMF) and World Bank.\n- **Duration:** Active from 1944 until the Jamaica Accords in 1976, which ended fixed exchange rates.\n- **Impact:** Shaped global finance by promoting currency stability and trade through pegged exchange rates.\n\n**In this context:** The system is described as the framework where most currencies were pegged to the US dollar (convertible to gold) after WWII.",
+      "total" : 17.31441593170166,
+      "usage" : {
+        "input" : 2675,
+        "output" : 177,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "4cdb4f49",
+      "date" : "2026-12-13",
+      "first" : 8.6747390031814575,
+      "id" : "ashes-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/List_of_Ashes_series",
+        "https://en.wikipedia.org/wiki/The_Ashes",
+        "https://www.cricket.com.au/mens-ashes",
+        "https://www.cricinfo.com/series/the-ashes-2025-26-1455610/match-schedule-fixtures-and-results",
+        "https://www.lords.org/lords/our-history/the-ashes"
+      ],
+      "text" : "# Ashes (cricket series)\n_Cricket series · Test match rivalry between England and Australia_\nThe Ashes is a long-running Test cricket series contested biennially between England and Australia, named after an 1882 satirical obituary. It's the sport's most famous rivalry with matches played over five Tests since 1998.\n- **Origin:** Named from a *Sporting Times* mock obituary for English cricket after Australia's 1882 victory at The Oval, implying England's \"ashes\" would be taken to Australia.\n- **Format:** Five Test matches per series (since 1998), alternating between England and Australia hosting. Winner gets the Ashes urn.\n- **Significance:** Cricket’s oldest active rivalry; the term \"Ashes\" is used for the trophy, which remains at Lord's Museum.\n- **Current Series:** The 2025/26 series features matches across venues like Headingley, Lord's, and Oval.  \n**In this context:** This refers to the ongoing cricket series where England needs 120 runs on day one to win back the trophy from Australia.",
+      "total" : 20.888782024383545,
+      "usage" : {
+        "input" : 2728,
+        "output" : 243,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "33bdafda",
+      "date" : "2026-12-13",
+      "first" : 8.7715320587158203,
+      "id" : "piranesi-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Piranesi_(novel)",
+        "https://www.goodreads.com/en/book/show/50202953-piranesi",
+        "https://www.amazon.com/Piranesi-Susanna-Clarke/dp/163557563X",
+        "https://www.goodreads.com/author/list/8842.Susanna_Clarke",
+        "https://en.wikipedia.org/wiki/Susanna_Clarke"
+      ],
+      "text" : "# Piranesi\n_Book · Speculative fiction novel by Susanna Clarke_\nPiranesi is a 2020 fantasy novel by English author Susanna Clarke, known for its surreal and dreamlike setting. It's Clarke's second book after Jonathan Strange & Mr Norrell (2004), which won the Hugo Award.\n- **Author:** Susanna Clarke (born 1959) is an English writer famous for her debut novel *Jonathan Strange & Mr Norrell*, a Hugo Award winner; she has 33 books on Goodreads with over 2.4 million ratings.\n- **Genre:** Speculative fiction, fantasy, and surrealism; the book is described as \"a wild, twisted and surreal ride\" with \"hypnotic\" storytelling.\n- **Publication:** Published by Bloomsbury in 2020; it's a New York Times bestseller and was called \"a miraculous and luminous feat of storytelling\" by Madeline Miller.\n- **Style:** Features a dreamlike alternative reality, blending horror aesthetics with intricate worldbuilding. It’s praised for its pacing and ability to keep readers engaged through constant tension and insight.\n\nIn this context: The book is the next selection for a book club, described as \"short, strange and lovely.\"",
+      "total" : 21.264782071113586,
+      "usage" : {
+        "input" : 2669,
+        "output" : 266,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "083ff7e9",
+      "date" : "2026-12-13",
+      "first" : 7.9830979108810425,
+      "id" : "oppenheimer-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+        "https://simple.wikipedia.org/wiki/Oppenheimer_(movie)",
+        "https://www.britannica.com/topic/Oppenheimer-film",
+        "https://de.wikipedia.org/wiki/Oppenheimer_(2023)",
+        "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9C%AC%E6%B5%B7%E9%BB%98_(%E9%9B%BB%E5%BD%B1)"
+      ],
+      "text" : "# Oppenheimer\n_Film · 2023 biographical thriller about J. Robert Oppenheimer_\nOppenheimer is a critically acclaimed 2023 film directed by Christopher Nolan, based on the biography *American Prometheus* by Kai Bird and Martin J. Sherwin. It explores the life of physicist J. Robert Oppenheimer, who led the Manhattan Project's development of atomic weapons.\n\n- **Film Title:** A biographical thriller about J. Robert Oppenheimer, the American theoretical physicist known as \"the father of the atomic bomb.\"\n- **Director & Release:** Directed by Christopher Nolan; released globally on July 21, 2023.\n- **Box Office Success:** Grossed over $983 million worldwide (as of early 2026), making it one of the highest-grossing films of 2023.\n- **Plot Focus:** Centers on Oppenheimer's role in creating nuclear weapons during World War II and his later reflections on the ethical implications of atomic technology.\n\n**In this context:** The user is planning a movie night before the Oscars, likely seeking details to discuss or compare with others.",
+      "total" : 18.647995948791504,
+      "usage" : {
+        "input" : 2862,
+        "output" : 241,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "06cc4bc0",
+      "date" : "2026-12-13",
+      "first" : 5.9014509916305542,
+      "id" : "paper-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://arxiv.org/abs/1706.03762",
+        "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+        "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+        "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf?utm_source=nationaltribune&utm_medium=nationaltribune&utm_campaign=news",
+        "https://research.google/pubs/attention-is-all-you-need/"
+      ],
+      "text" : "# Attention Is All You Need\n_Paper · 2017 research paper on machine learning_\nThis is the foundational paper introducing the Transformer architecture, which revolutionized sequence modeling by replacing recurrent neural networks with self-attention mechanisms.\n\n- **Definition:** A seminal 2017 paper proposing a new deep learning model based entirely on attention mechanisms, eliminating recurrence and convolutions.\n- **Key Innovation:** Introduced the Transformer architecture that uses self-attention to process sequences in parallel instead of sequentially.\n- **Impact:** Became the dominant framework for modern neural machine translation and other sequence tasks, enabling faster training and better performance.\n- **Context:** The paper describes how attention functions map query-key-value pairs to outputs via weighted sums, with weights determined by compatibility between query and key vectors.\n\n**In this context:** It's referenced as the source architecture for an encoder in a technical document about machine learning models.",
+      "total" : 8.6705639362335205,
+      "usage" : {
+        "input" : 2758,
+        "output" : 182,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "8f7dc34c",
+      "date" : "2026-12-13",
+      "first" : 3.6399059295654297,
+      "id" : "ebitda-numbers",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://investors.westlake.com/news-releases/news-release-details/westlake-corporation-reports-third-quarter-2026-results",
+        "https://www.investing.com/news/company-news/vale-q2-2026-slides-record-output-lifts-ebitda-19-despite-cost-pressures-93CH-4828908",
+        "https://www.saudiexchange.sa/Resources/fsPdf/34414_439_2026-10-27_21-08-59_en.pdf",
+        "https://www.freightwaves.com/news/zim-q3-profit-surges-to-830-million-as-freight-rates-jump-55",
+        "https://investor.maersk.com/static-files/d2b58e5f-0772-4ec3-8a62-49533c45d4d1"
+      ],
+      "text" : "# EBITDA\n_Concept · Financial metric for profitability_\nEBITDA (Earnings Before Interest, Taxes, Depreciation, and Amortization) is a measure of operational profit that excludes financing costs, tax effects, and non-cash expenses. It helps assess core business performance before accounting for capital structure or tax policies.\n\n- **Definition:** EBITDA margin shows how much profit a company generates per dollar of revenue after subtracting operating expenses but not interest, taxes, depreciation, or amortization.\n- **Context here:** This metric is used to evaluate financial health despite rising freight costs, indicating operational efficiency in the quarter.\n- **Why it matters:** Higher margins suggest better cost management; lower than expected margins might signal hidden challenges (e.g., supply chain issues).\n- **In this context:** The phrase \"EBITDA margin expanded to 18% despite higher freight costs\" implies a company improved profitability even as shipping expenses rose.\n\nDid you mean: EBITDA vs. EBIT?",
+      "total" : 6.7643280029296875,
+      "usage" : {
+        "input" : 2720,
+        "output" : 206,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "472d2eb4",
+      "date" : "2026-12-13",
+      "first" : 2.9043710231781006,
+      "id" : "idempotent-github",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://restfulapi.net/idempotent-rest-apis/",
+        "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent",
+        "https://cloud.google.com/discover/idempotency",
+        "https://medium.com/techieahead/idempotency-in-rest-apis-what-it-is-why-it-matters-and-how-to-implement-it-fa63606fa148",
+        "https://www.splunk.com/en_us/blog/learn/idempotent-design.html"
+      ],
+      "text" : "# idempotent\n_Term · Technical concept for API reliability_\nMaking the retry handler idempotent ensures that duplicate requests (like double-delivered webhooks) don't cause unintended side effects, such as charging twice or duplicating data. It's crucial for safe retries in systems where network issues might lead to repeated requests.\n\n- **Definition:** An operation is idempotent if applying it multiple times has the same effect as applying it once.\n- **Why it matters here:** Prevents duplicate charges by ensuring each webhook delivery is processed exactly once, even with retry logic.\n- **How it works:** Uses an idempotency key (e.g., a unique identifier) to track requests; systems reject duplicates by checking this key.\n- **Common use case:** Webhooks and payment processing where retries could lead to financial errors.\n\n**In this context:** This is about avoiding duplicate billing in webhook retry logic for the GitHub pull request.",
+      "total" : 6.7524250745773315,
+      "usage" : {
+        "input" : 2689,
+        "output" : 190,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "a54c7eba",
+      "date" : "2026-12-13",
+      "first" : 3.7291809320449829,
+      "id" : "forcemajeure-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://legal.thomsonreuters.com/blog/force-majeure/",
+        "https://www.law.cornell.edu/wex/force_majeure",
+        "https://www.investopedia.com/terms/f/forcemajeure.asp",
+        "https://www.docusign.com/blog/force-majeure-clause",
+        "https://www.frankandfranklaw.com/blog/2026/01/force-majeure-clauses-are-important-in-contracts/"
+      ],
+      "text" : "# force majeure\n<term> · Legal contract clause_\nA contractual provision that excuses performance when an unforeseen, uncontrollable event makes it impossible or impracticable to fulfill obligations.\n\n- **Definition:** A clause freeing parties from liability for delays caused by extraordinary events beyond their control.\n- **Key elements:** Must be explicitly listed in the contract; courts interpret narrowly based on specific wording.\n- **Common examples:** Fire, flood, war, government actions (as listed here).\n- **Purpose:** Protects against non-performance due to catastrophic or unavoidable circumstances.\n\n**In this context:** Explicitly defined as a clause in a Master Services Agreement that covers delays from events like fire, flood, war, or government acts.",
+      "total" : 5.9997819662094116,
+      "usage" : {
+        "input" : 2673,
+        "output" : 147,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "06e710d6",
+      "date" : "2026-12-13",
+      "first" : 3.9919220209121704,
+      "id" : "pr-code",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://www.ibm.com/think/topics/pull-request",
+        "https://docs.github.com/articles/about-pull-requests",
+        "https://foundations.projectpythia.org/foundations/github/github-pull-request/",
+        "https://www.youtube.com/watch?v=nCKdihvneS0",
+        "https://specstory.com/learning/code-review/pull-request"
+      ],
+      "text" : "# Pull Request\n_Pull Request · Code change proposal_\nA formal way for developers to submit code changes for review before merging into the main project. It allows collaboration by discussing and verifying fixes, like the authentication fix mentioned.\n\n- **Definition:** A request to merge code changes from one branch into another, requiring review.\n- **Purpose:** To discuss, verify, and approve changes before integrating them into the main codebase.\n- **Process:** Developers fork a repository, commit changes to a new branch, then create a PR for others to review.\n- **Platform:** Commonly used on GitHub, GitLab, etc., as a key collaboration feature.\n- **Context:** In this Slack message, it refers to an authentication fix needing review before a standup meeting.\n\n**In this context:** A code change proposal in software development workflow.",
+      "total" : 6.5756820440292358,
+      "usage" : {
+        "input" : 2602,
+        "output" : 169,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "6c78d4dd",
+      "date" : "2026-12-13",
+      "first" : 3.9522349834442139,
+      "id" : "pr-comms",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Public_relations",
+        "https://www.badenbower.com/pr-team/",
+        "https://bizfluent.com/13721317/pr-team-definition-structure-role-in-your-business",
+        "https://b2press.com/blog/role-and-functions-of-a-pr-team",
+        "https://easyprwire.com/blog/what-is-a-pr-team"
+      ],
+      "text" : "# PR\n_Person · Public Relations department_  \nThe PR team is responsible for managing an organization’s public image and communication strategies, including media relations, crisis management, and reputation monitoring.  \n\n- **Definition:** A group of communication specialists who manage how a business interacts with the public, press, investors, and search engines.  \n- **Key Roles:** Media relations, content creation, crisis response, and reputation monitoring.  \n- **Structure:** Typically includes executives, middle managers, analysts, writers, and community outreach staff.  \n- **Purpose:** To maintain a positive brand image and ensure effective communication with stakeholders.  \n\n**In this context:** The PR team is coordinating the timing of a product launch to align with marketing strategy and public attention.",
+      "total" : 6.27640700340271,
+      "usage" : {
+        "input" : 2625,
+        "output" : 151,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "18caecc7",
+      "date" : "2026-12-13",
+      "first" : 3.7132260799407959,
+      "id" : "sigsegv-terminal",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://stackoverflow.com/questions/63316024/program-terminated-with-signal-sigsegv-segmentation-fault",
+        "https://phoenixnap.com/kb/sigsegv",
+        "https://stackoverflow.com/questions/1564372/what-causes-a-sigsegv",
+        "https://www.liquidweb.com/blog/signal11/",
+        "https://en.wikipedia.org/wiki/Segmentation_fault"
+      ],
+      "text" : "# SIGSEGV\n_Signal · Segmentation fault error_\nThis error occurs when a program tries to access memory it shouldn't, causing the system to terminate the process immediately.\n\n- **Definition:** A segmentation fault (SIGSEGV) happens when a program attempts to read or write to a memory location that is not allocated to it. This invalid memory access triggers an immediate termination of the process.\n- **Cause:** Common reasons include dereferencing a null pointer, buffer overflows, accessing freed memory, or trying to modify protected memory regions.\n- **Resolution:** Check for null pointers, buffer boundaries, and memory allocation issues in the code causing this error. The specific context here is a `./render` process failing during execution.\n\n**In this context:** This appears in a terminal while running a script named `render`, indicating an issue with the program's memory handling during its operation.",
+      "total" : 6.4386531114578247,
+      "usage" : {
+        "input" : 2674,
+        "output" : 180,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "16c0e9e1",
+      "date" : "2026-12-13",
+      "first" : 3.6063330173492432,
+      "id" : "passage-fed",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://www.federalreserve.gov/",
+        "https://www.frbservices.org/",
+        "https://www.federalreserve.gov/aboutthefed.htm",
+        "https://www.federalreserve.gov/aboutthefed/fedexplained/who-we-are.htm",
+        "https://www.youtube.com/federalreserve"
+      ],
+      "text" : "# Dot Plot\n_Concept · Financial tool for monetary policy signals_\nThe Federal Reserve's dot plot communicates its expected interest rate path; holding rates steady means no immediate cuts, but signaling two cuts indicates future reductions.\n\n- **Dot Plot:** A visual representation of the Federal Reserve's projected interest rate changes, where each dot signifies a member's expected move (e.g., \"cut\" or \"hold\").\n- **Signalling Two Cuts:** Indicates members believe the Fed will lower rates twice in 2026 to stimulate the economy.\n- **Steady Rates:** Shows current policy is unchanged; no immediate rate adjustments are anticipated.\n\n**In this context:** Used by the Federal Reserve to communicate future monetary policy expectations, with dots placed along a timeline of potential rate changes.",
+      "total" : 5.9837130308151245,
+      "usage" : {
+        "input" : 2605,
+        "output" : 158,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "11c3c462",
+      "date" : "2026-12-13",
+      "first" : 1.7565759420394897,
+      "id" : "llm-metrics",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://clickhouse.com/resources/engineering/llm-inference-latency",
+        "https://www.cloudraft.io/what-is/llm-inference-metrics",
+        "https://docs.nvidia.com/nim/benchmarking/llm/metrics",
+        "https://inworld.ai/resources/fastest-llm-inference-api",
+        "https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/prov-throughput-run-benchmark"
+      ],
+      "text" : "# LLM Inference Metrics\n_Concept · Key performance indicators for large language models_\nThese terms describe critical metrics for measuring how quickly and efficiently a language model serves requests, especially in high-concurrency environments. The order reflects tuning priorities: first optimize the time to first token (TTFT), then tokens per output token (TPOT), finally throughput.\n\n- **TTFT:** Time to first token - the latency from request submission until the first character of response appears. Critical for user experience as it determines initial response speed.\n- **TPOT:** Tokens per output token - measures how many tokens are processed per second after the first token. Affects scalability and resource utilization.\n- **Throughput:** Output tokens per second across all concurrent requests. Indicates system capacity under load, directly tied to server performance.\n\n**In this context:** These metrics specifically apply to tuning large language model serving stacks for high-scale deployment (e.g., NVIDIA NIM benchmarks), where optimizing TTFT first ensures low-latency responses before scaling throughput for maximum concurrency.",
+      "total" : 4.7949559688568115,
+      "usage" : {
+        "input" : 1617,
+        "output" : 208,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "03ef5702",
+      "date" : "2026-12-13",
+      "first" : 4.4985990524291992,
+      "id" : "pic-boarding",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://www.flightstats.com/v2/flight-tracker/route/LHR/JFK",
+        "https://www.flightaware.com/live/findflight/EGLL/KJFK",
+        "https://www.flightstats.com/v2/flight-tracker/route/JFK/LHR",
+        "https://transit.navitime.com/en/flight/schedule?depAirport=LHR&arvAirport=JFK",
+        "https://delayatlas.com/europe-to-us/lhr-to-jfk"
+      ],
+      "text" : "# LHR\n_Airport · London Heathrow Airport_\nLHR is the airport code for London Heathrow, a major international airport in London, UK. It's one of the busiest airports globally and serves as a key hub for flights to North America (including JFK), Europe, and beyond.\n- **Location:** Central London, England\n- **IATA Code:** LHR\n- **ICAO Code:** EGLL\n- **Significance:** Major international airport with high passenger traffic; connects to global destinations including New York JFK via frequent flights\n- **Recent Activity:** Scheduled flights like Virgin Atlantic's A339 departing at 09:05AM GMT on Sun (from the flight status data)\n**In this context:** The red ring highlights LHR as the departure airport for a flight to JFK, with gate B12 and boarding time 7:40.",
+      "total" : 7.253777027130127,
+      "usage" : {
+        "input" : 2638,
+        "output" : 183,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "33eff429",
+      "date" : "2026-12-13",
+      "first" : 3.4755799770355225,
+      "id" : "pic-grocery",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 0,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Gochujang",
+        "https://www.beyondkimchee.com/homemade-gochujang/",
+        "https://discoverasianworld.com/gochujang-recipe-authentic-korean-chili-paste/",
+        "https://www.justonecookbook.com/gochujang/",
+        "https://figaroshakes.com/cultural-ferments/gochujang-recipe-korean-fermented-chili-paste-from-scratch/"
+      ],
+      "text" : "# Gochujang\n_Product · Korean fermented chili paste_\nGochujang is a savory, sweet, and spicy fermented condiment made from red chilies, glutinous rice, soybeans, and salt, essential in Korean cooking for sauces, marinades, and stews.\n\n- **Ingredients:** Made with gochugaru (red chili powder), chapssal (glutinous rice), meju (fermented soybean), yeotgireum (barley malt powder), and salt.\n- **Flavor Profile:** Spicy, savory, slightly sweet, and rich in umami.\n- **Cultural Role:** A staple condiment in Korean cuisine, used alongside ganjang (soy sauce) and doenjang (fermented soybean paste).\n- **Homemade Option:** Can be made at home with a traditional fermentation process; often used as a substitute for store-bought versions.\n\n**In this context:** Listed under \"Groceries\" in a shopping list, likely for meal preparation.",
+      "total" : 6.6262909173965454,
+      "usage" : {
+        "input" : 2679,
+        "output" : 207,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "85a992cf",
+      "date" : "2026-12-13",
+      "first" : 2.2899349927902222,
+      "id" : "ceo-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Satya_Nadella",
+        "https://www.microsoft.com/en-us/investor/events/fy-2027/latest-from-satya",
+        "https://ctomagazine.com/ceo-satya-nadella-leadership-style/",
+        "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%86%E3%82%A3%E3%82%A2%E3%83%BB%E3%83%8A%E3%83%87%E3%83%A9",
+        "https://www.reddit.com/r/stocks/comments/1ygt9j7/microsoft_ceo_satya_nadella_calls_for_ai_laws/"
+      ],
+      "text" : "# Satya Nadella\n_Person · Microsoft CEO_\nSatya Nadella is Microsoft's current chairman and chief executive officer, having succeeded Steve Ballmer in 2014. He has led the company through significant growth, including reaching a $3 trillion market cap.\n- **Role:** Chairman & CEO of Microsoft (succeeded Steve Ballmer in 2014)\n- **Background:** Indian-American business executive; previously served as Executive Vice President of Microsoft's cloud and enterprise group\n- **Impact:** Transformed Microsoft's culture and business approach, leading to its rise as the second-largest company by market cap globally\n- **Recent Focus:** Addressed AI regulation concerns during a recent event, emphasizing the need for safety measures in developing advanced AI models\n\n**In this context:** Leading Microsoft’s partner briefing on Copilot roadmap development ahead of Thursday's meeting.",
+      "total" : 5.0209819078445435,
+      "usage" : {
+        "input" : 2865,
+        "output" : 177,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "b2679fac",
+      "date" : "2026-12-13",
+      "first" : 1.923193097114563,
+      "id" : "scientist-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.researchgate.net/publication/6912170_Reducing_the_Dimensionality_of_Data_with_Neural_Networks",
+        "https://dl.acm.org/doi/10.5555/2627435.2670313",
+        "https://dbirman.github.io/learn/hierarchy/pdfs/Hinton2006.pdf",
+        "https://www.researchgate.net/publication/7017915_A_Fast_Learning_Algorithm_for_Deep_Belief_Nets",
+        "https://www.cs.toronto.edu/~hinton/absps/ncfast.pdf"
+      ],
+      "text" : "# Geoffrey Hinton\n_Person · AI pioneer and co-founder of DeepMind_  \nGeoffrey Hinton is a leading figure in machine learning research, known for foundational work on neural networks and deep learning. His 2006 paper \"Reducing the Dimensionality of Data with Neural Networks\" significantly advanced unsupervised feature learning.\n\n- **Role:** Co-inventor of restricted Boltzmann machines (RBMs), pivotal for training deep belief networks.\n- **Affiliation:** Professor at University of Toronto; former Google AI researcher and DeepMind co-founder.\n- **Impact:** His work enabled modern neural architectures like CNNs, influencing AI research globally.  \n**In this context:** The citation refers to his 2006 paper on RBMs, which the author follows for pretraining methods in their model.",
+      "total" : 4.5687310695648193,
+      "usage" : {
+        "input" : 2712,
+        "output" : 169,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "b9183009",
+      "date" : "2026-12-13",
+      "first" : 1.9851150512695312,
+      "id" : "mathematician-notes",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+        "https://www.biography.com/scientists/srinivasa-ramanujan",
+        "https://www.imsc.res.in/~rao/ramanujan/raoindex.html",
+        "https://cs.nyu.edu/faculty/davise/personal/PJDBib/Ramanujan.html",
+        "https://de.wikipedia.org/wiki/Srinivasa_Ramanujan"
+      ],
+      "text" : "# Srinivasa Ramanujan\n_Person · Indian mathematician_  \nRamanujan was a self-taught genius who made groundbreaking contributions to number theory, infinite series, and continued fractions before his early death. His work on the taxicab number 1729 (sum of two cubes in multiple ways) remains famous.  \n\n- **Birth & Death:** Born December 22, 1887, in Erode; died April 26, 1920, in Madras.  \n- **Key Contributions:** Solved problems like the partition function and developed new formulas for infinite series.  \n- **Legacy:** His notebooks contain thousands of results, many unproven at his death.  \n- **Recognition:** Honored with the Bharat Ratna (India's highest civilian award) posthumously; featured in popular culture as a mathematical hero.  \n\n**In this context:** The user is researching Ramanujan’s work on number theory and the taxicab problem, likely for academic or personal interest.  \nDid you mean: \"Ramanujan\" (the mathematician) vs. other meanings?",
+      "total" : 5.8386150598526001,
+      "usage" : {
+        "input" : 2782,
+        "output" : 242,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "822bc3f0",
+      "date" : "2026-12-13",
+      "first" : 2.0959360599517822,
+      "id" : "athlete-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Roger_Federer",
+        "https://www.tennismajors.com/people/roger-federer",
+        "https://en.as.com/other_sports/the-incredible-stat-about-roger-federers-career-youd-never-guess-f202606-n/",
+        "https://www.atptour.com/en/players/wikidata/f324/overview",
+        "https://en.wikipedia.org/wiki/Roger_Federer_career_statistics"
+      ],
+      "text" : "# Roger Federer\n_Person · Swiss former professional tennis player_\nRoger Federer's Wimbledon record is a major part of his legacy as one of the greatest players in history, with his performance at the All England Club still considered unmatched.\n- **Career Highlights:** Won 20 Grand Slam singles titles (including 8 at Wimbledon), ranked world No. 1 for 310 weeks, and holds records like most consecutive weeks at #1.\n- **Wimbledon Legacy:** Holds the record for most Grand Slam singles titles won at Wimbledon (8) and has a career win percentage of over 75% in matches played since his first appearance.\n- **Recent Activity:** Still active on tour with ongoing participation in tournaments, though he has not won a major title since 2019.\n- **Legacy Status:** Universally regarded as one of the greatest tennis players ever, with Nadal and Djokovic now holding more Grand Slam titles but Federer's longevity and consistency remain unmatched.\n\n**In this context:** The sentence refers to his Wimbledon record being \"untouchable\" due to his 8 major singles titles at the tournament.",
+      "total" : 5.740077018737793,
+      "usage" : {
+        "input" : 2696,
+        "output" : 234,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "4c8757ae",
+      "date" : "2026-12-13",
+      "first" : 2.4808919429779053,
+      "id" : "author-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/The_White_Album_(book)",
+        "https://en.wikipedia.org/wiki/Joan_Didion",
+        "https://www.britannica.com/biography/Joan-Didion",
+        "https://archive.org/details/whitealbum0000didi",
+        "https://us.macmillan.com/books/9780374532079/thewhitealbum/"
+      ],
+      "text" : "# Joan Didion\n_Person · American essayist and novelist_  \nJoan Didion is a renowned American writer known for her influential essays and novels, particularly *The White Album* (1979), which reflects on the cultural shifts of the 1960s. Her work often explores themes like social unrest and psychological fragmentation.  \n\n- **Role:** Essayist, novelist, memoirist  \n- **Notable Works:** *The White Album* (1979), *Play It as It Lays* (1970), *The Year of Magical Thinking* (2005)  \n- **Style:** Lucid prose with deep psychological insight; often cited for her \"incisive depictions\" of societal change.  \n- **Context:** Her 1979 book *The White Album* compiled magazine essays from publications like *Life*, *Esquire*, and *The New York Times*.  \n\n**In this context:** The essay being reviewed references Didion’s *The White Album* as a source for its cadence, highlighting her literary influence.",
+      "total" : 5.9552619457244873,
+      "usage" : {
+        "input" : 2779,
+        "output" : 226,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "08478f5b",
+      "date" : "2026-12-13",
+      "first" : 1.8737640380859375,
+      "id" : "stripe-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://stripe.com/payments",
+        "https://stripe.com/",
+        "https://docs.stripe.com/payments",
+        "https://en.wikipedia.org/wiki/Stripe,_Inc.",
+        "https://en.wikipedia.org/wiki/Stripe,_LLC"
+      ],
+      "text" : "# Stripe\n_Company · Payment processing platform_\nStripe is a global financial services company that enables businesses to accept payments online and offline through its API-based software, with a focus on e-commerce and mobile applications.\n\n- **Headquarters:** South San Francisco, California, USA; Dublin, Ireland  \n- **Business Model:** Provides payment processing, billing, and money management tools for merchants worldwide.  \n- **Key Feature:** Offers seamless integration for online payments, in-person terminals (e.g., via Adyen), and custom revenue models.  \n- **Market Position:** Largest privately held fintech company by valuation ($159B) with over $1.9T in annual payment volume processed.  \n\n**In this context:** Used to route EU payments due to its global infrastructure, while Adyen handles physical terminals.  \nDid you mean: Stripe (payment processor)?",
+      "total" : 4.5699480772018433,
+      "usage" : {
+        "input" : 2606,
+        "output" : 175,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "8a6aaf40",
+      "date" : "2026-12-13",
+      "first" : 1.7584869861602783,
+      "id" : "ticker-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://finance.yahoo.com/quote/TSM/",
+        "https://en.wikipedia.org/wiki/TSM_(esports)",
+        "https://finance.yahoo.com/quote/TSM/chart/",
+        "https://www.youtube.com/@tsm",
+        "https://www.msn.com/en-us/money/stockdetails/nys-tsm/fi-a24kjc"
+      ],
+      "text" : "# TSM\n_Company · Taiwan Semiconductor Manufacturing Company Limited_\nThe user is likely asking about the company's current status or recent performance in relation to their portfolio trade.\n\n- **Stock:** Taiwan Semiconductor Manufacturing Company (TSM) is a major semiconductor manufacturer based in Hsinchu, Taiwan. It's one of the world's largest chipmakers, focusing on advanced process nodes and foundry services.\n- **Recent Activity:** TSM has been a key player in the semiconductor industry, with significant growth driven by demand for chips in AI, automotive, and consumer electronics sectors. Its stock price is often tracked closely by investors due to its strategic importance in global supply chains.\n\n**In this context:** The user mentioned trimming NVDA (NVIDIA) and adding TSM on a dip, indicating they're evaluating the company's potential as an investment opportunity during a market correction.\nDid you mean: esports organization Team SoloMid?",
+      "total" : 4.6546750068664551,
+      "usage" : {
+        "input" : 2608,
+        "output" : 185,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "12ffaf7c",
+      "date" : "2026-12-13",
+      "first" : 1.9767869710922241,
+      "id" : "jaguar-animal",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://planetaexo.com/blog/pantanal-animals-wildlife",
+        "https://www.worldwildlife.org/resources/facts/5-amazing-animals-that-live-in-the-pantanaland-need-our-help/",
+        "https://www.worldwildlife.org/places/pantanal/",
+        "https://photosafaris.com/trip-reports/jaguars-pantanal-2026-report-2/",
+        "https://www.chimuadventures.com/en-us/blog/wildlife-guide-pantanal?srsltid=AY6E9620eWv8J1Puj1gJNXzb7DEUFUz8zuoQZe-CXO_YxU6JHmYZCl1M"
+      ],
+      "text" : "# Jaguar\n_Person · Large feline predator_\nThe jaguar is a top predator in the Pantanal ecosystem, known for hunting caiman and other large animals.\n- **Range:** Native to South America, once spanning from southernmost tip to US border; now concentrated in Pantanal and parts of Brazil.\n- **Habitat:** Inhabits grasslands, forests, and riverbanks; one of the largest felines in the Americas.\n- **Status:** Critically endangered due to habitat loss and poaching; found in Pantanal's high concentration of wildlife.\n- **Diet:** Preys on caiman, deer, and other large mammals; capable of taking down prey larger than itself.\n**In this context:** The Pantanal is a major habitat for jaguars, with the species being a key part of local ecosystems.",
+      "total" : 4.619966983795166,
+      "usage" : {
+        "input" : 2647,
+        "output" : 171,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "e2918dbc",
+      "date" : "2026-12-13",
+      "first" : 1.7600890398025513,
+      "id" : "unknown-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.zentrovatech.com/strategic-technology-hiring/",
+        "https://www.instagram.com/p/Dgx-0oIGnRf/",
+        "https://pt.linkedin.com/in/valentine-amadi",
+        "https://beagentive.com/",
+        "https://hashvaultsystems.com/"
+      ],
+      "text" : "# Zentrova\n_Company · Software company for data pipeline solutions_\nZentrova is a technology consulting firm focused on helping organizations build strong tech capabilities, with recent activity around data pipeline services. Their sales team actively reaches out to potential clients.\n- **Company Type:** Technology consulting and talent solutions provider specializing in data infrastructure support.\n- **Recent Activity:** Sales representatives are persistently contacting prospects for data pipeline implementation.\n- **Key Role:** Provides technical expertise to strengthen organizational technology capabilities, particularly around data management.\n- **Notable Feature:** Offers services related to building robust data pipelines for enterprise clients.\n\n**In this context:** The user is comparing Zentrova's data pipeline solutions against other options in a Slack channel focused on data engineering. Did you mean: \"Zentrova\" (software company) or \"Zentrova\" (a different entity)?",
+      "total" : 4.5598310232162476,
+      "usage" : {
+        "input" : 2581,
+        "output" : 179,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "a6add672",
+      "date" : "2026-12-13",
+      "first" : 1.8357570171356201,
+      "id" : "a16z-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://a16z.com/",
+        "https://a16z.com/about/",
+        "https://www.linkedin.com/company/a16z",
+        "https://a16zfrontier.com/",
+        "https://jobs.a16z.com/company/a16z"
+      ],
+      "text" : "# a16z\n_Venture Capital Firm · Venture capital firm founded by Marc Andreessen and Ben Horowitz_\na16z is a prominent Silicon Valley venture capital firm that leads investments in technology startups, including consumer tech, enterprise software, fintech, crypto, bio/health, games, and American Dynamism. It raised $12M in this seed round with Y Combinator participation.\n- **Founder:** Marc Andreessen and Ben Horowitz (co-founders)\n- **Focus Areas:** AI, biology, crypto, hardware, consumer tech, enterprise software\n- **Structure:** Team-based approach prioritizing firm interests over individual members\n- **Location:** Menlo Park, San Francisco, and international offices\n- **Recent Activity:** Active in seed rounds with notable participation from Y Combinator\n- **Funding:** Raised $12M in this specific seed round (as per screen context)\n**In this context:** This refers to the venture capital firm leading a seed round for a startup.",
+      "total" : 5.1243020296096802,
+      "usage" : {
+        "input" : 2675,
+        "output" : 209,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "65cf8c4a",
+      "date" : "2026-12-13",
+      "first" : 2.4834870100021362,
+      "id" : "yc-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.ycombinator.com/",
+        "https://www.ycombinator.com/companies",
+        "https://en.wikipedia.org/wiki/Y_Combinator",
+        "https://www.linkedin.com/school/y-combinator/",
+        "https://www.startupschool.org/"
+      ],
+      "text" : "# Y Combinator\n_Organization · Startup accelerator and venture capital firm_\nWe got into YC (Y Combinator) for the winter batch, which means they accepted us into their startup funding program. They've invested in over 5,000 companies since 2005.\n- **Model:** Four times a year, invests $500k in startups; provides mentorship and resources before Demo Day\n- **Location:** Based in San Francisco, California\n- **Impact:** Operates as the leading startup accelerator for entrepreneurs globally\n- **Funding:** Invested in over 5,400 companies since founding (per LinkedIn data)\n- **Alumni Network:** Has a large network of successful founders and investors\n\n**In this context:** This refers to Y Combinator's winter batch program where startups receive funding and mentorship.",
+      "total" : 5.2244470119476318,
+      "usage" : {
+        "input" : 2665,
+        "output" : 180,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "5ffcae7a",
+      "date" : "2026-12-13",
+      "first" : 1.8822060823440552,
+      "id" : "hampi-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Hampi_(town)",
+        "https://en.wikipedia.org/wiki/Hampi",
+        "https://karnatakatourism.org/en/destinations/hampi/",
+        "https://www.britannica.com/place/Hampi",
+        "https://karnatakatourism.org/destinations/hampi/"
+      ],
+      "text" : "# Hampi\n_Town · UNESCO World Heritage Site in Karnataka, India_\nHampi is a historic town in Karnataka, India, renowned for its ancient ruins and temples from the Vijayanagara Empire. It's a major cultural and religious center with over 1,600 monuments.\n- **Location:** Town of Hampi, Vijayanagara district, east-central Karnataka, India\n- **Significance:** UNESCO World Heritage Site (Group of Monuments at Hampi) featuring temples, ruins, and historical structures from the 14th–15th centuries\n- **History:** Capital of the Vijayanagara Empire; mentioned in Hindu scriptures as Pampa Devi Tirtha Kshetra\n- **Cultural Role:** Religious center with festivals like Hampi Utsava; home to temples such as Virupaksha Temple and Hoysaleswara Temple\n- **Size:** 16-square-mile (40-square-km) site with over 1,600 monuments\n\n**In this context:** The user is planning a trip from Bengaluru to visit the ruins of Hampi.",
+      "total" : 5.4655669927597046,
+      "usage" : {
+        "input" : 2707,
+        "output" : 232,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "154bc216",
+      "date" : "2026-12-13",
+      "first" : 2.0560330152511597,
+      "id" : "georgia-country",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Georgia_(country)",
+        "https://en.wikipedia.org/wiki/Geography_of_Georgia_(country)",
+        "https://geographypin.com/georgia-country/",
+        "https://en.wikivoyage.org/wiki/Georgia_(country)",
+        "https://www.worldatlas.com/maps/georgia"
+      ],
+      "text" : "# Georgia\n_Country · Country in Caucasus region_\nPlanning a trip to Georgia in October for hiking in Svaneti and visiting Tbilisi.  \n- **Location:** Eastern Europe/West Asia border; Black Sea coast, bordered by Russia (north), Turkey (south), Armenia (south), Azerbaijan (southeast).  \n- **Geography:** Mountainous with Caucasus Mountains dominating northern/southern landscapes; 69,700 sq km area.  \n- **Climate in October:** Mild temperatures ideal for hiking and sightseeing.  \n- **Cultural Context:** Known for diverse cuisine, historic sites, and vibrant festivals during fall.  \n\n**In this context:** The user is planning a trip to Georgia (country), highlighting Svaneti (hiking region) and Tbilisi (capital city).",
+      "total" : 4.6982330083847046,
+      "usage" : {
+        "input" : 2774,
+        "output" : 169,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "64035181",
+      "date" : "2026-12-13",
+      "first" : 2.0192539691925049,
+      "id" : "shimokita-notes",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.gotokyo.org/en/destinations/western-tokyo/shimokitazawa/index.html",
+        "https://girleatworld.net/shimokitazawa-tokyo-guide/",
+        "https://tokyocheapo.com/locations/west-tokyo/shimokitazawa-2/",
+        "https://www.youtube.com/watch?v=QSidJ7e4Ugo",
+        "https://www.forbes.com/sites/davidhochman/2026/05/14/shimokitazawa-tokyo-guide-where-to-shop-eat-drink-coffee-and-stay/"
+      ],
+      "text" : "# Shimokitazawa\n_Neighborhood · Bohemian district in Tokyo_\nShimokitazawa is a trendy, bohemian neighborhood near central Tokyo known for vintage shops, cafés, and creative culture. It's often called \"Shimokita\" and has narrow streets with artist studios, boutiques, and live music venues.\n\n- **Location:** A few train stops from Shibuya, accessible via Inokashira or Odakyu lines.\n- **Cultural vibe:** Laid-back, hip, and creative; popular for thrift shopping, coffee, and indie arts.\n- **Price range:** Budget-friendly with affordable vintage clothing and local eats.\n- **Tourist appeal:** Hidden gems for locals and visitors seeking charm beyond Tokyo’s main areas.\n\n**In this context:** The user is planning a Sunday trip focused on thrift shops and coffee in this neighborhood.",
+      "total" : 4.8000580072402954,
+      "usage" : {
+        "input" : 2696,
+        "output" : 179,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "d7ad69ec",
+      "date" : "2026-12-13",
+      "first" : 1.8768850564956665,
+      "id" : "katz-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.tripadvisor.com/Restaurant_Review-g60763-d425787-Reviews-Katz_s_Deli-New_York_City_New_York.html",
+        "https://katzsdelicatessen.com/?srsltid=AY6E9632j3Y9eyl-6rRYVFrzLVoMPHXtg6tdxpzG-AEo3t-sdJYwdw2v",
+        "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/katz-s",
+        "https://www.foodnetwork.com/restaurants/ny/new-york/katzs-deli-restaurant",
+        "https://katzsdelicatessen.com/store-menu?srsltid=AY6E963GatutPUI7QJC4xoYQ56Ao77Km5nwgB4KnRU_rgtP4M6xoLBvt"
+      ],
+      "text" : "# Katz's\n_Restaurant · NYC's oldest deli_\nKatz's Delicatessen is a historic New York City landmark known for its famous pastrami sandwiches and as the setting of *When Harry Met Sally*; it’s a popular spot for tourists and locals alike.  \n- **History:** Opened in 1888, Katz's has been serving classic deli dishes since the early 20th century.  \n- **Menu:** Specializes in pastrami sandwiches, corned beef, brisket, and other Eastern European-inspired fare.  \n- **Cuisine:** Traditional deli food with a focus on hand-carved meats and authentic New York-style sandwiches.  \n- **Location:** Situated on the Lower East Side of Manhattan near the Tenement Museum (a short walk away).  \n\n**In this context:** The plan mentions pastrami at Katz's followed by a visit to the Tenement Museum, indicating it’s part of a NYC itinerary.",
+      "total" : 5.1149129867553711,
+      "usage" : {
+        "input" : 2713,
+        "output" : 203,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "71b1242c",
+      "date" : "2026-12-13",
+      "first" : 1.8116849660873413,
+      "id" : "visionpro-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.apple.com/apple-vision-pro/",
+        "https://www.apple.com/shop/buy-vision/apple-vision-pro",
+        "https://support.apple.com/en-us/117810",
+        "https://www.apple.com/shop/buy-vision",
+        "https://www.apple.com/apple-vision-pro/specs/"
+      ],
+      "text" : "# Apple Vision Pro\n_Product · Advanced AR headset_  \nApple Vision Pro is an augmented reality (AR) headset designed for immersive experiences, featuring a 23 million-pixel display and stereoscopic 3D camera system. It’s marketed as a \"glasses-free\" device with optional ZEISS Optical Inserts for users who need corrective lenses.\n\n- **Purpose:** Enables AR experiences without glasses; uses magnetic ZEISS inserts for vision correction.\n- **Key features:** 256GB capacity, iris-based Optic ID, and environmental sustainability (100% recycled materials).\n- **Availability:** Can be ordered online or via in-store demos; requires a Specialist consultation for setup.\n- **Context:** Used for demo rooms and offsite events as part of Apple’s product rollout strategy.\n\n**In this context:** Mentioned in a request to order equipment for a demo room before an offsite event.",
+      "total" : 4.7421839237213135,
+      "usage" : {
+        "input" : 2583,
+        "output" : 186,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "9bee99b8",
+      "date" : "2026-12-13",
+      "first" : 1.9934639930725098,
+      "id" : "figma-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.figma.com/",
+        "https://www.figma.com/design/",
+        "https://zapier.com/blog/what-is-figma/",
+        "https://www.geeksforgeeks.org/websites-apps/figma-tutorial/",
+        "https://www.figma.com/education/"
+      ],
+      "text" : "# Figma\n_Web-based design software · Collaborative canvas for design, code, and AI_\nFigma is a collaborative design tool where teams can create, share, and iterate on mockups and prototypes in real time across multiple devices.\n\n- **Type:** Web-based design platform  \n- **Key Features:** Real-time collaboration, cross-platform access (web/desktop), version control, prototyping tools, and seamless integration with code.  \n- **Use Case:** Enables designers to work together on UI/UX projects from initial sketches to final product delivery.  \n- **Free Tier:** Offers basic features for personal or small-team use; paid plans include advanced collaboration and export options.  \n- **Industry Role:** Widely adopted by design teams for creating digital products, websites, and interfaces.  \n\n**In this context:** The user is likely a designer or team member in a Slack channel named \"design\" who needs to share mockups with the team using Figma’s collaborative features.",
+      "total" : 5.0803209543228149,
+      "usage" : {
+        "input" : 2622,
+        "output" : 198,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "31ee9d4b",
+      "date" : "2026-12-13",
+      "first" : 2.4790630340576172,
+      "id" : "llama-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Llama_(language_model)",
+        "https://research.facebook.com/publications/llama-open-and-efficient-foundation-language-models/",
+        "https://arxiv.org/abs/2302.13971",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://dev.meta.ai/llama"
+      ],
+      "text" : "# Llama\n_Language Model · Meta's open-source large language model family_\nMeta released a series of open-source foundation models called Llama, ranging from 7B to 65B parameters, trained on public datasets without proprietary data. These models were fine-tuned for instruction-following and improved support ticket responses.\n\n- **Type:** Large Language Model (LLM)\n- **Parameters Range:** 7B–65B\n- **Training Data:** Publicly available datasets only\n- **Key Feature:** Open-source foundation models\n- **Release Timeline:** February 2023 to April 2025\n\n**In this context:** The team fine-tuned these models on support tickets, improving answer quality.",
+      "total" : 4.773379921913147,
+      "usage" : {
+        "input" : 2747,
+        "output" : 151,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "c6ec129c",
+      "date" : "2026-12-13",
+      "first" : 2.066364049911499,
+      "id" : "brettonwoods-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.federalreservehistory.org/essays/bretton-woods-created",
+        "https://www.stlouisfed.org/on-the-economy/2021/march/bretton-woods-europe-postwar-reconstruction",
+        "https://www.youtube.com/watch?v=zfxoLv-4gd8",
+        "https://learn.apmex.com/learning-guide/history/what-was-the-bretton-woods-agreement/",
+        "https://brettonwoods.org/bretton-woods-why-the-dollar/"
+      ],
+      "text" : "# Bretton Woods\n_**System · Historical monetary agreement**_\nThe Bretton Woods system was an international monetary arrangement established after World War II, where most currencies were pegged to the US dollar (which was convertible to gold), aiming for exchange rate stability and economic growth. This framework lasted until 1973 when it collapsed.\n\n- **Purpose:** To create a stable international monetary system preventing competitive devaluations.\n- **Key Mechanism:** Countries fixed their exchange rates to the US dollar, which was pegged to gold at $35 per ounce.\n- **Institutions Created:** International Monetary Fund (IMF) and World Bank for financial stability and postwar reconstruction.\n- **Duration:** Active from 1946 until the early 1970s when it collapsed due to US dollar overvaluation and global economic shifts.\n\n**In this context:** The system was designed to ensure exchange rate stability, prevent competitive devaluations, and promote economic growth after World War II.",
+      "total" : 5.1698340177536011,
+      "usage" : {
+        "input" : 2653,
+        "output" : 204,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "4cdb4f49",
+      "date" : "2026-12-13",
+      "first" : 1.996641993522644,
+      "id" : "ashes-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/The_Ashes",
+        "https://en.wikipedia.org/wiki/List_of_Ashes_series",
+        "https://www.cricketnews.com/en/cricket/news/ashes-2027-schedule-dates-date-venues-full-fixtures-eng-vs-aus-test/c329d85264c85b572cad8d47",
+        "https://www.cricket.com.au/mens-ashes",
+        "https://www.briostories.com/the-ashes-series-results/"
+      ],
+      "text" : "# Ashes\n_Cricket series · Test match rivalry between England and Australia_\nThe term refers to a long-running biennial cricket series contested between England and Australia since 1882, with the most recent series won by Australia in 2025-26.  \n- **Origin:** Named after a satirical obituary for \"the Ashes\" of English cricket following Australia's victory in 1882.  \n- **Format:** Typically five Test matches; England must score at least 120 runs on the final day to win the series (as seen here).  \n- **History:** 74 series since 1882, with Australia winning 35 and England 32.  \n- **Urn:** A replica urn is presented to the winning captain; the original remains at Lord's Museum.  \n\n**In this context:** The phrase \"regain the Ashes\" refers to England needing a specific score in the final Test match of the series, as it’s the most recent competition where Australia held the urn after their 2025-26 victory.",
+      "total" : 5.6020070314407349,
+      "usage" : {
+        "input" : 2727,
+        "output" : 232,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "33bdafda",
+      "date" : "2026-12-13",
+      "first" : 2.5569590330123901,
+      "id" : "piranesi-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Piranesi_(novel)",
+        "https://en.wikipedia.org/wiki/Susanna_Clarke",
+        "https://www.goodreads.com/en/book/show/50202953-piranesi",
+        "https://www.goodreads.com/author/list/8842.Susanna_Clarke",
+        "https://www.amazon.com/Piranesi-Susanna-Clarke/dp/163557563X"
+      ],
+      "text" : "# Piranesi (novel)\n_Book · Speculative fiction novel by Susanna Clarke_\nThis is the 2020 speculative fiction novel by English author Susanna Clarke, her second book after *Jonathan Strange & Mr Norrell* (2004), known for its surreal and haunting narrative about a man living in an ancient house with mysterious inhabitants.\n- **Author:** Susanna Clarke, an English novelist famous for *Jonathan Strange & Mr Norrell*, which won the Hugo Award; she has 33 books on Goodreads with over 2.4 million ratings.\n- **Genre:** Speculative fiction blending historical mystery and magical realism, described as \"short, strange and lovely\" with a \"radiant, gentle, melancholy heart.\"\n- **Publication:** Released by Bloomsbury Publishing in 2020; praised for its \"wild, twisted and surreal ride\" that is hard to put down.\n- **Themes:** Explores themes of isolation, memory, and the meaning found in mundane life within a mysterious house.\n- **Critical reception:** Nominated for multiple awards including the Booker Prize (though not won), with reviews calling it \"one of the greatest novelists writing today.\"\n**In this context:** Book club pick described as short, strange, and lovely.",
+      "total" : 6.6903409957885742,
+      "usage" : {
+        "input" : 2704,
+        "output" : 266,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "083ff7e9",
+      "date" : "2026-12-13",
+      "first" : 1.9840580224990845,
+      "id" : "oppenheimer-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+        "https://www.britannica.com/topic/Oppenheimer-film",
+        "https://simple.wikipedia.org/wiki/Oppenheimer_(movie)",
+        "https://en.wikipedia.org/?title=Oppenheimer_(2023_film)&redirect=no",
+        "https://www.imdb.com/title/tt15398776/plotsummary/"
+      ],
+      "text" : "# Oppenheimer\n_Film · 2023 biographical drama about J. Robert Oppenheimer_\nThe user is asking about the movie they're rewatching before the Oscars party; it's a critically acclaimed 2023 film directed by Christopher Nolan, focusing on the physicist's role in creating the atomic bomb and his ethical dilemmas during the Manhattan Project.\n- **Genre:** Biographical drama/thriller\n- **Director:** Christopher Nolan (co-writer, producer)\n- **Premise:** Follows J. Robert Oppenheimer’s life as \"father of the atomic bomb,\" covering scientific achievements, moral conflicts, and the Manhattan Project.\n- **Box Office:** Grossed over $983 million globally in 2023, becoming the third-highest-grossing film of that year.\n- **Awards:** Won multiple Academy Awards (e.g., Best Picture), including Best Director for Nolan.\n- **Context:** It’s a major Oscar contender with historical significance and critical praise.\n\nIn this context: The user is rewatching it before the Oscars party, likely to discuss or compare its reception.",
+      "total" : 5.7375730276107788,
+      "usage" : {
+        "input" : 2708,
+        "output" : 235,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "06cc4bc0",
+      "date" : "2026-12-13",
+      "first" : 2.0281410217285156,
+      "id" : "paper-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://arxiv.org/abs/1706.03762",
+        "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+        "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf?utm_source=nationaltribune&utm_medium=nationaltribune&utm_campaign=news",
+        "https://research.google/pubs/attention-is-all-you-need/",
+        "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
+      ],
+      "text" : "# Attention Is All You Need\n_Paper · 2017 research paper on machine learning_\nThis paper introduced the Transformer architecture, which uses attention mechanisms instead of recurrence or convolutions for sequence transduction tasks like translation.\n\n- **Architecture:** A deep learning model based solely on attention mechanisms, eliminating recurrent and convolutional layers entirely.\n- **Key innovation:** Uses an attention function to map query-key-value pairs to outputs via weighted sums, enabling parallelization and faster training.\n- **Impact:** Became the dominant architecture for modern NLP models; foundational for BERT, GPT, etc.\n- **Authors:** Vaswani et al. (Google researchers)\n- **Publication:** Presented at NeurIPS 2017; arXiv preprint [1706.03762]\n- **Significance:** Revolutionized sequence modeling by enabling parallel training and better performance on translation tasks.\n\n**In this context:** The paper is cited as the source for an encoder's architecture in a technical document about machine learning models.",
+      "total" : 5.4411680698394775,
+      "usage" : {
+        "input" : 2758,
+        "output" : 213,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "8f7dc34c",
+      "date" : "2026-12-13",
+      "first" : 2.0961179733276367,
+      "id" : "ebitda-numbers",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://investor.maersk.com/static-files/d2b58e5f-0772-4ec3-8a62-49533c45d4d1",
+        "https://www.investing.com/news/company-news/vale-q2-2026-slides-record-output-lifts-ebitda-19-despite-cost-pressures-93CH-4828908",
+        "https://www.saudiexchange.sa/Resources/fsPdf/34414_439_2026-10-27_21-08-59_en.pdf",
+        "https://www.freightwaves.com/news/zim-q3-profit-surges-to-830-million-as-freight-rates-jump-55",
+        "https://investors.westlake.com/news-releases/news-release-details/westlake-corporation-reports-third-quarter-2026-results"
+      ],
+      "text" : "# EBITDA\n_Concept · Financial metric for profitability_\nEBITDA (Earnings Before Interest, Taxes, Depreciation, and Amortization) is a measure of operating profit that excludes interest, taxes, depreciation, and amortization. It's used to assess core business performance without accounting for financing decisions or tax environments.\n\n- **Definition:** EBITDA represents earnings before non-operating expenses like interest, taxes, depreciation, and amortization.\n- **Purpose:** Helps compare operational efficiency across companies with different capital structures or tax situations.\n- **Context in this sentence:** The margin expanded to 18% despite higher freight costs, indicating improved profitability from core operations even as transportation costs rose.\n\n**In this context:** This is a financial metric used in the Q3 review of a company's performance (likely shipping/transportation sector given \"freight costs\" and \"Zim Integrated Shipping Services\" reference).",
+      "total" : 5.0761699676513672,
+      "usage" : {
+        "input" : 2720,
+        "output" : 188,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "472d2eb4",
+      "date" : "2026-12-13",
+      "first" : 1.4813719987869263,
+      "id" : "idempotent-github",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://restfulapi.net/idempotent-rest-apis/",
+        "https://www.geeksforgeeks.org/javascript/what-is-an-idempotent-rest-api/",
+        "https://cloud.google.com/discover/idempotency",
+        "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent",
+        "https://medium.com/@antonellosemeraro/what-idempotent-actually-means-829a02d63a79"
+      ],
+      "text" : "# Idempotent\n_Term · Technical concept for API reliability_\nMaking a retry handler idempotent ensures that duplicate requests (like double-delivered webhooks) produce identical results, preventing charges or data duplication. This is critical in systems where retries occur due to network issues.\n\n- **Definition:** An operation is *idempotent* if applying it multiple times has the same effect as applying it once—no unintended side effects from repeated calls.\n- **Why it matters here:** Prevents duplicate billing for webhooks by ensuring each request is processed exactly once, even with retries.\n- **How to implement:** Use an idempotency key (e.g., a unique identifier) in the webhook payload so the server recognizes duplicates and skips processing.\n- **In context:** This fix ensures no extra charges when retrying failed webhook deliveries.\n\nDid you mean: \"idempotent\" as a technical term for API design?",
+      "total" : 4.4152719974517822,
+      "usage" : {
+        "input" : 2714,
+        "output" : 187,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "a54c7eba",
+      "date" : "2026-12-13",
+      "first" : 1.3859480619430542,
+      "id" : "forcemajeure-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://legal.thomsonreuters.com/blog/force-majeure/",
+        "https://www.law.cornell.edu/wex/force_majeure",
+        "https://www.investopedia.com/terms/f/forcemajeure.asp",
+        "https://www.docusign.com/blog/force-majeure-clause",
+        "https://www.frankandfranklaw.com/blog/2026/01/force-majeure-clauses-are-important-in-contracts/"
+      ],
+      "text" : "# force majeure\n_Concept · Legal term for contract clauses_\nThis clause excuses performance delays from unforeseen, uncontrollable events like fire or war, protecting both parties from liability.\n\n- **Definition:** A contractual provision freeing parties from obligation when extraordinary events prevent fulfillment.\n- **Key elements:** Must be explicitly listed in the contract; courts interpret narrowly based on specific wording.\n- **Purpose:** Covers catastrophic events beyond reasonable control (e.g., natural disasters, government actions).\n- **Legal impact:** Without such clauses, parties may still argue impracticability or frustration of purpose.\n\n**In this context:** Used to shield both sides from liability in a Master Services Agreement for unforeseen disruptions.",
+      "total" : 3.5242270231246948,
+      "usage" : {
+        "input" : 2673,
+        "output" : 140,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "06e710d6",
+      "date" : "2026-12-13",
+      "first" : 1.8964189291000366,
+      "id" : "pr-code",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.ibm.com/think/topics/pull-request",
+        "https://docs.github.com/articles/about-pull-requests",
+        "https://foundations.projectpythia.org/foundations/github/github-pull-request/",
+        "https://linearb.io/blog/what-is-a-pull-request",
+        "https://www.youtube.com/watch?v=nCKdihvneS0"
+      ],
+      "text" : "# PR\n_Pull Request · Code change proposal_\nA pull request (PR) is a formal mechanism for requesting integration of code changes into a project's main branch, allowing teams to discuss, review, and merge updates while maintaining code quality. It’s the standard way to propose fixes or new features in collaborative coding environments like GitHub.\n\n- **Definition:** A PR proposes merging code changes from one repository branch into another; it includes context for reviewers.\n- **Purpose:** Enables discussion, peer review, and ensures changes meet project standards before integration.\n- **Process:** Developers fork the main repo, commit changes to a new branch, then submit a PR for approval.\n- **Tooling:** Primarily used on platforms like GitHub, with features for commenting, assigning reviewers, and tracking status.\n\n**In this context:** The user is asking for review of an auth fix (authentication fix) before a standup meeting in their backend team.",
+      "total" : 4.7636599540710449,
+      "usage" : {
+        "input" : 2638,
+        "output" : 188,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "6c78d4dd",
+      "date" : "2026-12-13",
+      "first" : 1.7981510162353516,
+      "id" : "pr-comms",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Public_relations",
+        "https://www.badenbower.com/pr-team/",
+        "https://bizfluent.com/13721317/pr-team-definition-structure-role-in-your-business",
+        "https://b2press.com/blog/role-and-functions-of-a-pr-team",
+        "https://easyprwire.com/blog/what-is-a-pr-team"
+      ],
+      "text" : "# PR team\n_Person · Public Relations department_\nThe PR team is responsible for managing an organization's communication with the public, media, investors, and customers to maintain a positive image. They handle media relations, content creation, crisis management, and reputation monitoring.\n\n- **Definition:** A group of communication specialists who manage how organizations interact with stakeholders.\n- **Key Responsibilities:** Media relations, content strategy, crisis response, and reputation management.\n- **Structure:** Typically includes roles like executive PR managers, media relations officers, analysts, and writers.\n- **Purpose:** To shape public perception and maintain a positive brand image.\n- **Common Settings:** In-house teams or external agencies for businesses of all sizes.\n\n**In this context:** The team is coordinating the timing of a product launch announcement to align with strategic marketing goals.",
+      "total" : 4.3614840507507324,
+      "usage" : {
+        "input" : 2625,
+        "output" : 165,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "18caecc7",
+      "date" : "2026-12-13",
+      "first" : 2.5518620014190674,
+      "id" : "sigsegv-terminal",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://phoenixnap.com/kb/sigsegv",
+        "https://stackoverflow.com/questions/1564372/what-causes-a-sigsegv",
+        "https://en.wikipedia.org/wiki/Segmentation_fault",
+        "https://www.namehero.com/blog/what-is-sigsegv-and-how-do-we-fix-it/",
+        "https://www.liquidweb.com/blog/signal11/"
+      ],
+      "text" : "# SIGSEGV\n_Signal · Segmentation violation signal_\nThis error occurs when a program tries to access memory it shouldn't, causing the system to terminate the process.\n\n- **Signal Type:** A Unix/Linux system signal (SIGSEGV) indicating a segmentation fault.\n- **Cause:** Attempting to read/write from an invalid memory address (e.g., accessing freed or unmapped memory).\n- **Behavior:** The program terminates immediately; no recovery possible without fixing the underlying issue.\n- **Context:** Happens during execution of `./render` in this terminal session, likely due to a bug in code handling memory boundaries.\n\nIn this context: A segmentation fault error from running `./render`, common when programs access invalid memory locations.",
+      "total" : 4.8026160001754761,
+      "usage" : {
+        "input" : 2671,
+        "output" : 150,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "16c0e9e1",
+      "date" : "2026-12-13",
+      "first" : 2.0345280170440674,
+      "id" : "passage-fed",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.federalreserve.gov/",
+        "https://en.wikipedia.org/wiki/Federal_Reserve",
+        "https://www.frbservices.org/",
+        "https://www.federalreserve.gov/newsevents.htm",
+        "https://www.federalreserve.gov/releases/h6/current/default.htm"
+      ],
+      "text" : "# Dot plot\n_Concept · Monetary policy tool for central banks_\nThe Fed's dot plot is a visual representation showing the probability of interest rate cuts by the Federal Reserve. It communicates future monetary policy expectations to markets and policymakers.\n\n- **Dot plot:** A graphical tool used by central banks like the Fed to communicate their expected path of interest rates over time, where each dot represents the probability of a specific rate change.\n- **Signalling two cuts:** Indicates the Federal Reserve expects to lower interest rates twice in the coming period, which is part of its monetary policy strategy to manage economic conditions.\n\n**In this context:** This refers to the Federal Reserve's communication method for signaling future interest rate decisions, specifically indicating two potential rate cuts in 2026.",
+      "total" : 4.3345210552215576,
+      "usage" : {
+        "input" : 2676,
+        "output" : 154,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "11c3c462",
+      "date" : "2026-12-13",
+      "first" : 1.9788309335708618,
+      "id" : "llm-metrics",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.cloudraft.io/what-is/llm-inference-metrics",
+        "https://clickhouse.com/resources/engineering/llm-inference-latency",
+        "https://docs.nvidia.com/nim/benchmarking/llm/metrics",
+        "https://medium.com/better-ml/throughput-latency-tradeoff-in-llm-inference-part-ii-6fa67d975aaa",
+        "https://inworld.ai/resources/fastest-llm-inference-api"
+      ],
+      "text" : "# LLM Inference Metrics\n_Concept · Key performance indicators for large language model serving_\nThe selected text lists three critical metrics for tuning large language model (LLM) serving stacks: TTFT, TPOT, and throughput. These measure different aspects of response speed and efficiency in real-world deployment scenarios.\n\n- **TTFT:** Total Time to First Token – the time taken from request arrival until the first token is returned. This directly affects user experience as it determines how quickly users see initial content.\n- **TPOT:** Tokens Per Output Second – measures how many tokens are generated per second, reflecting throughput capacity. A TPOT of 50 ms equals 20 tokens per second per user.\n- **Throughput:** Total output token rate across all simultaneous requests. Higher throughput means more concurrent users can be served without degrading performance.\n\n**In this context:** These metrics are prioritized in order during serving stack tuning, where optimizing TTFT first improves initial response speed but may reduce throughput; balancing them ensures both low latency and high capacity for real-world LLM deployments.",
+      "total" : 5.0579719543457031,
+      "usage" : {
+        "input" : 1616,
+        "output" : 218,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "03ef5702",
+      "date" : "2026-12-13",
+      "first" : 3.5071370601654053,
+      "id" : "pic-boarding",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://www.flightstats.com/v2/flight-tracker/route/LHR/JFK",
+        "https://www.flightconnections.com/flights-from-lhr-to-jfk",
+        "https://www.skyscanner.com/routes/lhr/jfk/london-heathrow-to-new-york-john-f-kennedy.html",
+        "https://www.flightaware.com/live/findflight?origin=jfk&destination=lhr",
+        "https://www.flightpaths.com/LHR-JFK"
+      ],
+      "text" : "# LHR → JFK\n_Airport code · London Heathrow to New York JFK flight route_\nThis is the flight path from London Heathrow Airport (LHR) to John F. Kennedy International Airport (JFK), with boarding at Gate B12 and seat 32A.\n\n- **Route:** LHR (London Heathrow) → JFK (New York JFK)\n- **Flight Details:** Boarding at Gate B12, departing before 7:40 AM\n- **Frequency:** 126 flights weekly (avg. 18/day), operating from 07:25 to 20:10\n- **Distance:** Approximately 3,481–3,725 miles based on recorded flights\n\n**In this context:** This is a specific flight segment for the user's upcoming journey, likely confirming their travel plan.",
+      "total" : 6.3024330139160156,
+      "usage" : {
+        "input" : 2607,
+        "output" : 182,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "33eff429",
+      "date" : "2026-12-13",
+      "first" : 2.0038609504699707,
+      "id" : "pic-grocery",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 1,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Gochujang",
+        "https://happyspicyhour.com/how-spicy-is-gochujang/",
+        "https://www.justonecookbook.com/gochujang/",
+        "https://www.amazon.com/Sempio-Organic-Gochujang-Korean-purpose/dp/B09XM23QG9",
+        "https://www.beyondkimchee.com/homemade-gochujang/"
+      ],
+      "text" : "# gochujang\n_Product · Korean fermented red chili paste_  \nA traditional Korean condiment made from red chilies, glutinous rice, soybeans, and salt; it’s savory, sweet, and moderately spicy with a complex umami flavor.  \n\n- **Ingredients:** Made from gochugaru (red chili powder), chapssal (glutinous rice), meju (fermented soybean), yeotgireum (barley malt powder), and salt.  \n- **Spice Level:** Moderately spicy, graded on a 5-point scale (mild: under 30 GHU to extreme hot: 100+).  \n- **Culinary Use:** Essential in Korean cooking for dishes like kimchi, stews, and sauces; often used as a base for other pastes.  \n- **Fermentation:** Traditionally fermented for flavor depth (though some modern recipes skip fermentation).  \n\n**In this context:** Listed under \"Groceries\" alongside eggs and rice, likely part of a meal prep list where it’s needed for Korean-inspired dishes.",
+      "total" : 5.4177919626235962,
+      "usage" : {
+        "input" : 2684,
+        "output" : 226,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "85a992cf",
+      "date" : "2026-12-13",
+      "first" : 2.4053239822387695,
+      "id" : "ceo-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Satya_Nadella",
+        "https://news.microsoft.com/source/exec/satya-nadella/",
+        "https://www.linkedin.com/in/satyanadella",
+        "https://www.forbes.com/profile/satya-nadella/",
+        "https://www.britannica.com/money/Satya-Nadella"
+      ],
+      "text" : "# Satya Nadella\n_Person · Chairman and CEO of Microsoft_\nSatya Nadella is currently the chairman and CEO of Microsoft, having succeeded Steve Ballmer in 2014. He was previously the executive vice president of Microsoft's cloud and enterprise group.\n- **Role:** Chair and CEO of Microsoft; named chairman in 2021 after John W. Thompson\n- **Background:** Indian-American business executive who joined Microsoft in 1992, grew up in Hyderabad, studied electrical engineering at Mangalore University\n- **Impact:** Known for transforming Microsoft's culture to focus on customer-centric innovation and cloud computing; led the company through significant growth in Azure and AI initiatives\n- **Recent Activity:** Preparing for a partner briefing focused on Copilot roadmap (as noted in user's context)\n\n**In this context:** User is preparing for a partner briefing about Microsoft's Copilot roadmap, where Nadella will open the session.",
+      "total" : 5.3319809436798096,
+      "usage" : {
+        "input" : 2701,
+        "output" : 194,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "b2679fac",
+      "date" : "2026-12-13",
+      "first" : 1.8444479703903198,
+      "id" : "scientist-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://dbirman.github.io/learn/hierarchy/pdfs/Hinton2006.pdf",
+        "https://www.researchgate.net/publication/7017915_A_Fast_Learning_Algorithm_for_Deep_Belief_Nets",
+        "https://cs.colby.edu/courses/S16/cs365/papers/hinton-learningFeatures-2006.pdf",
+        "https://arxiv.org/pdf/2107.12521",
+        "http://www.cs.toronto.edu/~hinton/absps/momentum.pdf"
+      ],
+      "text" : "# Geoffrey Hinton\n_Person · AI pioneer and co-founder of DeepMind_  \nHinton is a leading figure in deep learning, known for foundational work on neural networks and unsupervised pretraining methods. His 2006 paper introduced greedy layerwise pretraining using restricted Boltzmann machines (RBMs), which became critical for training deep architectures.\n\n- **Role:** Co-founder of DeepMind; former professor at University of Toronto; key contributor to modern AI.\n- **Impact:** Pioneered techniques enabling deep learning breakthroughs, including autoencoders and RBMs. His work directly influenced the field’s growth post-2010.\n- **Recent Activity:** Active in research (e.g., 2023 paper on neural networks) and public commentary on AI ethics; frequently cited in academic literature.\n\n**In this context:** The reference to Hinton et al. (2006) specifically describes the foundational pretraining method for deep belief networks, which the author is adapting in their work.",
+      "total" : 5.0956310033798218,
+      "usage" : {
+        "input" : 2708,
+        "output" : 210,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "b9183009",
+      "date" : "2026-12-13",
+      "first" : 2.0337140560150146,
+      "id" : "mathematician-notes",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+        "https://www.biography.com/scientists/srinivasa-ramanujan",
+        "https://de.wikipedia.org/wiki/Srinivasa_Ramanujan",
+        "https://www.britannica.com/story/interesting-facts-about-srinivasa-ramanujan",
+        "https://cs.nyu.edu/faculty/davise/personal/PJDBib/Ramanujan.html"
+      ],
+      "text" : "# Srinivasa Ramanujan\n_Person · Indian mathematician_  \nHe was an autodidact who made major contributions to number theory and mathematical analysis, including solutions to unsolved problems like the taxicab number 1729. His work remains influential in mathematics today.  \n\n- **Birth & Death:** Born December 22, 1887, in Erode; died April 26, 1920, in Madras (now Chennai).  \n- **Key Contributions:** Developed the Ramanujan prime, discovered infinite series for π, and solved Diophantine equations.  \n- **Legacy:** His notebooks contain thousands of results, many unproven at his time; inspired modern mathematicians like Hardy.  \n- **Education:** Self-taught through books like *A Synopsis of Elementary Results in Pure and Applied Mathematics*.  \n\n**In this context:** The user is researching Ramanujan’s mathematical work, particularly the taxicab number 1729 (which he famously described as \"the smallest number expressible as the sum of two cubes in two different ways\").  \nDid you mean: *taxicab number*?",
+      "total" : 6.0697391033172607,
+      "usage" : {
+        "input" : 2847,
+        "output" : 248,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "822bc3f0",
+      "date" : "2026-12-13",
+      "first" : 2.0370550155639648,
+      "id" : "athlete-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Roger_Federer",
+        "https://www.atptour.com/en/players/wikidata/f324/overview",
+        "https://www.tennismajors.com/people/roger-federer",
+        "https://www.rogerfederer.com/profile/",
+        "https://en.wikipedia.org/wiki/Roger_Federer_career_statistics"
+      ],
+      "text" : "# Roger Federer\n_Person · Swiss former professional tennis player_\nFederer is widely regarded as one of the greatest tennis players in history, known for his exceptional skill, sportsmanship, and longevity. His Wimbledon record includes winning 20 Grand Slam singles titles (including 14 at Wimbledon) and holding the world No. 1 ranking for 310 weeks.\n- **Career Highlights:** Won 103 ATP singles titles including 20 majors; ranked world No. 1 for 310 weeks; holds the record for most Grand Slam singles titles won by a Swiss player (20).\n- **Wimbledon Record:** Won 20 Grand Slam singles titles, with 8 at Wimbledon; held the world No. 1 ranking for 310 weeks.\n- **Legacy:** Known for his elegant style and sportsmanship; remains one of the most iconic tennis players in history.\n\n**In this context:** The phrase \"Federer's Wimbledon record still feels untouchable\" refers to his unmatched achievements at the All England Club, including winning 20 Grand Slam singles titles (including 8 at Wimbledon) and holding the world No. 1 ranking for 310 weeks.\nDid you mean: Roger Federer?",
+      "total" : 6.3123470544815063,
+      "usage" : {
+        "input" : 2670,
+        "output" : 260,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "4c8757ae",
+      "date" : "2026-12-13",
+      "first" : 2.3109040260314941,
+      "id" : "author-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/The_White_Album_(book)",
+        "https://en.wikipedia.org/wiki/Joan_Didion",
+        "https://www.britannica.com/biography/Joan-Didion",
+        "https://archive.org/details/whitealbum0000didi",
+        "https://www.goodreads.com/book/show/421.The_White_Album"
+      ],
+      "text" : "# Joan Didion\n_Person · American essayist and novelist_  \nShe is known for works like *The White Album* (1979), which reflects on 1960s upheavals, and *Play It as It Lays* (1970). Her writing style is noted for lucid prose and psychological depth.  \n\n- **Role:** Essayist, novelist, memoirist  \n- **Notable works:** *The White Album*, *Slouching Towards Bethlehem*, *The Year of Magical Thinking*  \n- **Style:** Precise, reflective, often exploring social unrest and personal trauma  \n- **Influence:** Defined modern American literary style; her essays were published in major magazines like *Life* and *The New York Times*  \n\n**In this context:** The essay being reviewed references Didion’s 1979 collection *The White Album*, which inspired its cadence.",
+      "total" : 5.4486140012741089,
+      "usage" : {
+        "input" : 2828,
+        "output" : 190,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "08478f5b",
+      "date" : "2026-12-13",
+      "first" : 2.0607709884643555,
+      "id" : "stripe-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://stripe.com/payments",
+        "https://stripe.com/",
+        "https://en.wikipedia.org/wiki/Stripe,_Inc.",
+        "https://en.wikipedia.org/wiki/Stripe,_LLC",
+        "https://dashboard.stripe.com/"
+      ],
+      "text" : "# Stripe\n_Company · Payment processing platform_  \nStripe is a financial services company that provides payment processing software and APIs for businesses globally. It handles EU payments via its global infrastructure while keeping Adyen for in-person terminal solutions.\n\n- **Headquarters:** Dual-headquartered in South San Francisco, California (USA) and Dublin, Ireland\n- **Business Model:** SaaS platform enabling e-commerce, mobile apps, and payment processing with flexible billing tools\n- **Market Position:** Largest privately held fintech company by valuation ($159B), handling over $1.9T in annual payment volume\n- **Key Differentiator:** Offers seamless integration for global payments including EU compliance through its infrastructure\n\n**In this context:** This is a specific reference to Stripe's role in routing EU payments, distinguishing it from Adyen which handles physical terminals.\n\nDid you mean: \"Stripe (payment processing company)\"?",
+      "total" : 4.9375590085983276,
+      "usage" : {
+        "input" : 2598,
+        "output" : 183,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "8a6aaf40",
+      "date" : "2026-12-13",
+      "first" : 1.9826370477676392,
+      "id" : "ticker-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://www.tsmc.com/english",
+        "https://www.taiwansemi.com/en",
+        "https://www.britannica.com/money/Taiwan-Semiconductor-Manufacturing-Co",
+        "https://www.morningstar.com/stocks/xnys/tsm/quote",
+        "https://www.linkedin.com/company/tsmc"
+      ],
+      "text" : "# TSM\n_Company · Semiconductor manufacturer_\nYou're likely checking TSM (Taiwan Semiconductor Manufacturing Company) as part of your portfolio adjustments; it’s a major chip foundry with strong market position.\n- **Market Position:** World's largest dedicated semiconductor foundry, holding over 70% market share as of mid-2026.  \n- **Business Model:** Supports global customers and partners through leading process technology and design enablement solutions.  \n- **History:** Founded in 1987 by Morris Chang; headquartered in Hsin-chu, Taiwan.  \n- **Recent Activity:** Notable for its role in advancing semiconductor manufacturing globally.  \n\n**In this context:** You're comparing portfolio moves (trimming NVDA, adding TSM) amid market dips.",
+      "total" : 4.5706100463867188,
+      "usage" : {
+        "input" : 2644,
+        "output" : 161,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "12ffaf7c",
+      "date" : "2026-12-13",
+      "first" : 2.0644840002059937,
+      "id" : "jaguar-animal",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Jaguar",
+        "https://www.jaguarwildlifetours.com/animals",
+        "https://planetaexo.com/blog/pantanal-animals-wildlife",
+        "https://www.worldwildlife.org/species/jaguar/",
+        "https://pantanalbrazil.com.br/wildlife/jaguar"
+      ],
+      "text" : "# Jaguar  \n_Animal · Big cat species in South America_  \nThe jaguar is a large wild cat native to Central and South America, known for its role as a top predator in ecosystems like the Pantanal. It hunts caimans, capybaras, and fish along riverbanks.  \n\n- **Habitat:** Thrives in wetlands, forests, and riverbanks of the Pantanal (Brazil), one of the world’s largest tropical wetlands.  \n- **Diet:** Primarily preys on caimans, capybaras, and fish; a top predator regulating prey populations.  \n- **Threats:** Faces habitat loss, fragmentation, poaching for body parts, and human-wildlife conflict (e.g., rancher attacks).  \n- **Conservation Status:** Critically endangered due to threats like deforestation and illegal hunting.  \n\n**In this context:** The Pantanal is a key habitat where jaguars hunt caimans along riverbanks; Porto Jofre in the North Pantanal has the highest concentration of jaguars globally.",
+      "total" : 5.6980210542678833,
+      "usage" : {
+        "input" : 2696,
+        "output" : 222,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "e2918dbc",
+      "date" : "2026-12-13",
+      "first" : 1.8125849962234497,
+      "id" : "unknown-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://zentrovasolutions.com/",
+        "https://www.zentrovatech.com/",
+        "https://zentrovasolutions.com/about-us/",
+        "https://ie.linkedin.com/company/zentrova-solutions",
+        "https://www.instagram.com/_zentrova_/"
+      ],
+      "text" : "# Zentrova\n_Company · Customer support and technology services provider_\nZentrova is an outsourced customer support solutions company focused on sectors like Fintech, E-commerce, Healthcare, Retail, and Technology. They offer tailored services for digital transformation and talent solutions.\n- **Industry Focus:** Specializes in customer service outsourcing with emphasis on Fintech, E-commerce, Healthcare, Retail, and Technology sectors.\n- **Service Type:** Provides outsourced support services including technology consulting and talent solutions.\n- **Business Model:** Offers \"outsourced customer support services tailored to industries\" as their core offering.\n- **Recent Activity:** Active on LinkedIn with 277 followers and has a presence on Instagram.\n\n**In this context:** The user is asking about Zentrova in the context of data pipeline software, but search results indicate it's primarily known for customer service outsourcing. Did you mean: \"Zentrova\" as a software company or \"Zentrova Solutions\" (customer support)?",
+      "total" : 5.1902369260787964,
+      "usage" : {
+        "input" : 2586,
+        "output" : 207,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "a6add672",
+      "date" : "2026-12-13",
+      "first" : 2.2494789361953735,
+      "id" : "a16z-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://a16z.com/",
+        "https://a16z.com/about/",
+        "https://www.a16z.news/about",
+        "https://jobs.a16z.com/company/a16z",
+        "https://a16zfrontier.com/"
+      ],
+      "text" : "# a16z\n_Venture Capital Firm · Venture Capital Firm_  \na16z is a Silicon Valley venture capital firm founded by Marc Andreessen and Ben Horowitz, leading seed rounds like the $12M one mentioned here.  \n\n- **Funding Focus:** Invests in early-stage tech startups across AI, biotech, crypto, fintech, and American Dynamism; supports founders from seed to growth stages.  \n- **Key Details:** Founded in 2009, headquartered in Menlo Park, San Francisco, with international offices; known for backing bold entrepreneurs building future technologies.  \n- **Recent Activity:** Led a $12M seed round (as per the context), alongside Y Combinator participation.  \n\n**In this context:** The \"a16z\" refers to Andreessen Horowitz, the venture capital firm leading this funding round in the document’s discussion of startup financing.",
+      "total" : 5.3376749753952026,
+      "usage" : {
+        "input" : 2687,
+        "output" : 190,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "65cf8c4a",
+      "date" : "2026-12-13",
+      "first" : 1.9080510139465332,
+      "id" : "yc-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://www.ycombinator.com/",
+        "https://www.startupschool.org/",
+        "https://www.ycombinator.com/about",
+        "https://www.linkedin.com/school/y-combinator/",
+        "https://www.ycombinator.com/apply"
+      ],
+      "text" : "# Y Combinator\n_Organization · Startup accelerator and venture capital firm_\nY Combinator is a well-known startup accelerator that offers funding and mentorship to early-stage companies, with a focus on helping them grow rapidly.\n\n- **What it does:** Provides $500k in seed funding for startups, along with intensive mentorship over three months. Alumni are then presented to investors on Demo Day.\n- **Key details:**\n  - Founded in 2005\n  - Invests in over 5,400 companies since inception\n  - Operates four times yearly (winter batch mentioned here)\n  - HQ located in San Francisco\n\n**In this context:** The user is likely referring to the \"winter batch\" application cycle for YC's startup accelerator program.",
+      "total" : 4.5808049440383911,
+      "usage" : {
+        "input" : 2656,
+        "output" : 163,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "5ffcae7a",
+      "date" : "2026-12-13",
+      "first" : 1.9214979410171509,
+      "id" : "hampi-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Hampi_(town)",
+        "https://en.wikipedia.org/wiki/Hampi",
+        "https://karnatakatourism.org/en/destinations/hampi/",
+        "https://www.britannica.com/place/Hampi",
+        "https://karnatakatourism.org/destinations/hampi/"
+      ],
+      "text" : "# Hampi\n_Town · UNESCO World Heritage Site in Karnataka, India_\nHampi is a town in Karnataka known for its ancient ruins and temples, which are part of the UNESCO World Heritage Site. It was the capital of the Vijayanagara Empire and features over 1,600 monuments.\n- **Location:** In Vijayanagara district, east-central Karnataka, India (near Bengaluru).\n- **History:** Capital of the Vijayanagara Empire; mentioned in Hindu scriptures as a religious site.\n- **Monuments:** Includes temples like Virupaksha Temple and Hoysaleswara Temple.\n- **Significance:** UNESCO World Heritage Site with over 1,600 monuments from the Vijayanagara era.\n- **Cultural Events:** Hosts festivals like Hampi Utsava.\n- **Travel Tips:** Best visited during dry season; requires booking for entry to some sites.\n\n**In this context:** The user is planning a trip from Bengaluru to see the ruins, likely referring to the historical site.",
+      "total" : 5.4724019765853882,
+      "usage" : {
+        "input" : 2707,
+        "output" : 212,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "154bc216",
+      "date" : "2026-12-13",
+      "first" : 2.3233559131622314,
+      "id" : "georgia-country",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Georgia_(country)",
+        "https://agbu.org/georgia-today/georgia-brief-history",
+        "https://en.wikipedia.org/wiki/Geography_of_Georgia_(country)",
+        "https://geographypin.com/georgia-country/",
+        "https://www.worldatlas.com/maps/georgia"
+      ],
+      "text" : "# Georgia\n_Country · Country in Caucasus region_\nPlanning a trip to Georgia in October for hiking in Svaneti and visiting Tbilisi.  \n- **Location:** A transcontinental country at the intersection of Eastern Europe and West Asia, bordered by Russia (north), Turkey (southwest), Armenia (southeast), Azerbaijan (southeast), and the Black Sea (west).  \n- **Geography:** Mountainous terrain with the Caucasus Mountains dominating the north and central regions; highlands in Svaneti region known for hiking.  \n- **Climate:** October is mild, ideal for outdoor activities like hiking in Svaneti’s mountain trails and exploring Tbilisi.  \n- **Cultural Context:** Known for its rich history, diverse landscapes (including Black Sea wetlands), and vibrant culture; Svaneti is a traditional highland region with unique architecture.  \n\n**In this context:** The user plans a trip to Georgia in October, focusing on hiking in Svaneti and visiting Tbilisi.",
+      "total" : 5.9629049301147461,
+      "usage" : {
+        "input" : 2769,
+        "output" : 209,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "64035181",
+      "date" : "2026-12-13",
+      "first" : 2.0319849252700806,
+      "id" : "shimokita-notes",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://www.gotokyo.org/en/destinations/western-tokyo/shimokitazawa/index.html",
+        "https://girleatworld.net/shimokitazawa-tokyo-guide/",
+        "https://www.youtube.com/watch?v=QSidJ7e4Ugo",
+        "https://tokyocheapo.com/locations/shimokitazawa-2/articles/",
+        "https://www.forbes.com/sites/davidhochman/2026/05/14/shimokitazawa-tokyo-guide-where-to-shop-eat-drink-coffee-and-stay/"
+      ],
+      "text" : "# Shimokitazawa\n_Neighborhood · Bohemian district in Tokyo_  \nA trendy, bohemian neighborhood known for thrift shops, coffee culture, and street art; close to central Tokyo via Inokashira or Odakyu lines.  \n\n- **Location:** A few train stops from Shibuya, accessible via dark blue (Inokashira) or light blue (Odakyu) lines.  \n- **Cultural vibe:** Combines storytelling, comedy, and street art; often called \"Shimokita\" by locals, blending Silver Lake meets Williamsburg aesthetics with Tokyo’s charm.  \n- **Activities:** Thrifting, coffee shops, hidden gems, and local events.  \n\n**In this context:** The plan mentions thrift shops and coffee, aligning with Shimokitazawa's reputation as a hub for vintage shopping and casual dining.",
+      "total" : 4.9504469633102417,
+      "usage" : {
+        "input" : 2645,
+        "output" : 177,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "d7ad69ec",
+      "date" : "2026-12-13",
+      "first" : 1.9549089670181274,
+      "id" : "katz-chrome",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://www.tripadvisor.com/Restaurant_Review-g60763-d425787-Reviews-Katz_s_Deli-New_York_City_New_York.html",
+        "https://katzsdelicatessen.com/?srsltid=AY6E963Q3DYlwlCRcMdp17B5fA7Yxg2pDJS-bhiY6y15w4Ei1QUIPB-y",
+        "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/katz-s",
+        "https://katzsdelicatessen.com/store-menu?srsltid=AY6E961cmLydSDj6RtESvID0CO1SWEwzib0DxLyjXzzzqIFWyB0_t2SN",
+        "https://www.iloveny.com/listing/katzs-delicatessen/25084/"
+      ],
+      "text" : "# Katz's Delicatessen\n_Restaurant · NYC's oldest deli_\nKatz's is a historic New York City deli known for its pastrami and classic deli dishes, located in Manhattan near the Tenement Museum.\n\n- **Location:** 205 E. Houston St., Manhattan, NY 10002 (Downtown)\n- **History:** Opened since 1888; one of NYC's oldest delis\n- **Cuisine:** Eastern European specialties like pastrami, corned beef, and brisket\n- **Atmosphere:** Nostalgic charm with crowds of tourists and locals\n- **Booking Note:** Tickets required to enter (front staff are not hosts)\n- **Rating:** Ranked #575 among 9,236 NYC restaurants on Tripadvisor\n\n**In this context:** The plan mentions pastrami at Katz's before walking to the Tenement Museum, which is a short walk from the deli in Manhattan.",
+      "total" : 5.4882559776306152,
+      "usage" : {
+        "input" : 2729,
+        "output" : 209,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "71b1242c",
+      "date" : "2026-12-13",
+      "first" : 2.2483539581298828,
+      "id" : "visionpro-mail",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://www.apple.com/apple-vision-pro/",
+        "https://www.apple.com/shop/buy-vision/apple-vision-pro",
+        "https://en.wikipedia.org/wiki/Apple_Vision_Pro",
+        "https://support.apple.com/en-us/117810",
+        "https://www.forbes.com/sites/forbes-personal-shopper/article/apple-vision-pro-review/"
+      ],
+      "text" : "# Vision Pro\n_Product · Apple's spatial computer_  \nApple Vision Pro is Apple’s first major product category since the Apple Watch, designed as a spatial computer integrating digital media with the real world using motion gestures, eye tracking, and speech recognition. It uses ZEISS Optical Inserts for precise viewing without glasses.\n\n- **Product Type:** Spatial computing device (wearable, no glasses required)\n- **Key Features:** Advanced AR/VR capabilities, environmental sustainability (100% recycled materials), magnetic Zeiss inserts\n- **Use Case:** Designed for immersive experiences like work, entertainment, and digital media integration\n- **Current Status:** Released in 2023; sold through Apple’s official channels\n\n**In this context:** Mentioned as a potential demo room item before an offsite meeting.  \nDid you mean: \"Vision Pro\" (Apple product) or another term?",
+      "total" : 5.1484869718551636,
+      "usage" : {
+        "input" : 2623,
+        "output" : 181,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "9bee99b8",
+      "date" : "2026-12-13",
+      "first" : 1.9473729133605957,
+      "id" : "figma-slack",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://www.figma.com/",
+        "https://www.figma.com/login",
+        "https://en.wikipedia.org/wiki/Figma",
+        "https://help.figma.com/hc/en-us/articles/14563969806359-What-is-Figma",
+        "https://help.figma.com/hc/en-us"
+      ],
+      "text" : "# Figma\n_App · Collaborative design tool for UI/UX teams_\nFigma is a web-based platform where designers collaborate on user interface (UI) and user experience (UX) projects in real time, supporting mobile apps, websites, and illustrations. It's widely used by design teams globally.\n\n- **Collaboration:** Real-time co-editing with team members across different locations.\n- **Design Features:** Supports vector graphics, prototyping, and interactive elements for web and app design.\n- **Community & Resources:** Offers tutorials, templates, and a large community of designers sharing assets.\n- **User Base:** Serves over 13 million users as of 2025, with strong adoption in tech and creative industries.\n\n**In this context:** The message is part of a Slack notification for design team members to share new onboarding mockups.",
+      "total" : 4.9308439493179321,
+      "usage" : {
+        "input" : 2613,
+        "output" : 176,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "31ee9d4b",
+      "date" : "2026-12-13",
+      "first" : 1.8907469511032104,
+      "id" : "llama-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Llama_(language_model)",
+        "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+        "https://dev.meta.ai/llama",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/open-models/use-llama"
+      ],
+      "text" : "# Llama\n_Language model · Large language model by Meta AI_\nMeta's family of large language models (LLMs) fine-tuned for specific tasks like support tickets; the \"Llama\" in this context refers to the base model used, not a specific version.  \n- **What it is:** A foundational open-source LLM series released by Meta AI since 2023, with variants ranging from 7B to 4B parameters (e.g., Llama 2, Llama 3).  \n- **Key features:** Open-source, designed for instruction-following and multilingual tasks; fine-tuned versions improve performance on niche applications like customer support.  \n- **Usage context:** The model was adapted using internal support tickets to enhance answer quality in real-world scenarios.  \n\n**In this context:** Used by the ML team to refine responses via fine-tuning, improving accuracy for specific use cases.",
+      "total" : 5.0305449962615967,
+      "usage" : {
+        "input" : 2667,
+        "output" : 189,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "c6ec129c",
+      "date" : "2026-12-13",
+      "first" : 2.1710699796676636,
+      "id" : "brettonwoods-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+        "https://www.federalreservehistory.org/essays/bretton-woods-launched",
+        "https://www.federalreservehistory.org/essays/bretton-woods-created",
+        "https://www.investopedia.com/terms/b/brettonwoodsagreement.asp",
+        "https://www.nber.org/system/files/chapters/c6867/c6867.pdf"
+      ],
+      "text" : "# Bretton Woods\n_Historical monetary agreement · International financial framework established after WWII_\nThe Bretton Woods system was an international monetary arrangement created in 1944 that pegged most currencies to the US dollar, which was convertible to gold, until its collapse in 1976. It aimed to stabilize exchange rates and prevent competitive devaluations.\n\n- **System:** A fixed exchange rate regime where major currencies were tied to the US dollar (which itself was convertible to gold), established by the 1944 Bretton Woods Agreement.\n- **Key Institutions:** Created the International Monetary Fund (IMF) and World Bank to oversee monetary policy, provide financial stability, and manage international trade.\n- **Duration:** Operated from 1945 until the Jamaica Accords in 1976, when fixed exchange rates were abandoned.\n- **Goals:** Promote economic growth through stable exchange rates, prevent competitive devaluations, and facilitate international monetary cooperation.\n- **Collapse:** Ended with the US dollar losing its gold convertibility, leading to floating exchange rates and the rise of the \"new\" international monetary system.\n\n**In this context:** The text describes the post-WWII monetary framework where most currencies were pegged to the US dollar (convertible to gold) as a result of the Bretton Woods Agreement.",
+      "total" : 6.7555609941482544,
+      "usage" : {
+        "input" : 2695,
+        "output" : 273,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "4cdb4f49",
+      "date" : "2026-12-13",
+      "first" : 1.956354022026062,
+      "id" : "ashes-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/The_Ashes",
+        "https://en.wikipedia.org/wiki/List_of_Ashes_series",
+        "https://www.cricketnews.com/en/cricket/news/ashes-2027-schedule-dates-date-venues-full-fixtures-eng-vs-aus-test/c329d85264c85b572cad8d47",
+        "https://www.cricket.com.au/mens-ashes",
+        "https://ashescricket.uk/winners-list/"
+      ],
+      "text" : "# Ashes\n_Cricket series · Test match rivalry between England and Australia_\nThe Ashes is a long-running biennial Test cricket series contested between England and Australia, originating from a satirical obituary after Australia's 1882 victory. It's the sport's most celebrated rivalry with a rich history spanning over 140 years.\n- **Origin:** Named after a satirical newspaper article following Australia's 1882 win at The Oval\n- **Format:** Five Test matches since 1998, alternating between England and Australia hosting\n- **Trophy:** Features an urn kept at the MCC Museum; winners receive a replica\n- **Significance:** Considered cricket's fiercest rivalry with iconic moments across decades\n- **Recent Context:** Current series (2027) scheduled for summer 2027, with England needing 120 runs to regain it as shown in your screenshot\n\n**In this context:** The phrase \"regain the Ashes\" refers to winning the historic Test cricket rivalry between England and Australia.",
+      "total" : 5.6289499998092651,
+      "usage" : {
+        "input" : 2672,
+        "output" : 222,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "33bdafda",
+      "date" : "2026-12-13",
+      "first" : 2.42405104637146,
+      "id" : "piranesi-safari",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Piranesi_(novel)",
+        "https://www.goodreads.com/book/show/50202953-piranesi",
+        "https://www.amazon.com/Piranesi-Susanna-Clarke/dp/163557563X",
+        "https://www.goodreads.com/author/list/8842.Susanna_Clarke",
+        "https://www.theguardian.com/books/2026/jul/05/susanna-clarke-i-had-been-ill-for-11-years-i-felt-like-i-was-about-to-fall-off-the-world"
+      ],
+      "text" : "# Piranesi\n_Book · Speculative fiction novel by Susanna Clarke_\nPiranesi is a 2020 fantasy novel by English author Susanna Clarke, known for its surreal and dreamlike setting. It's her second book after Jonathan Strange & Mr Norrell (2004), praised as \"a miraculous and luminous feat of storytelling\" by Madeline Miller.\n\n- **Author:** Susanna Clarke is an award-winning English novelist with 33 books on Goodreads, best known for Piranesi and Jonathan Strange & Mr Norrell.\n- **Genre:** Speculative fiction/fantasy; blends elements of horror and surrealism.\n- **Publication:** Published in 2020 by Bloomsbury Publishing; part of a series of literary works exploring language and perception.\n- **Style:** Known for intricate worldbuilding, hypnotic prose, and themes of memory and identity.\n- **Reception:** Critically acclaimed as \"wild, twisted and surreal\" with strong reader engagement.\n\n**In this context:** Book club selection for a short, strange, and lovely novel.",
+      "total" : 6.0138070583343506,
+      "usage" : {
+        "input" : 2676,
+        "output" : 225,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "083ff7e9",
+      "date" : "2026-12-13",
+      "first" : 2.2860389947891235,
+      "id" : "oppenheimer-chat",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+        "https://www.imdb.com/title/tt15398776/",
+        "https://www.britannica.com/topic/Oppenheimer-film",
+        "https://www.imdb.com/title/tt15398776/plotsummary/",
+        "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
+      ],
+      "text" : "# Oppenheimer\n_Film · 2023 biographical drama about atomic bomb development_\nRewatching the critically acclaimed film that grossed over $983 million worldwide, becoming the third-highest-grossing film of 2023.\n- **Director:** Christopher Nolan  \n- **Starring:** Cillian Murphy (Oppenheimer), Emily Blunt (Kitty Oppenheimer)  \n- **Plot:** Follows physicist J. Robert Oppenheimer's role in creating the atomic bomb during WWII, exploring ethical dilemmas and personal consequences.  \n- **Awards:** Won 3 Academy Awards including Best Picture; nominated for 10 total.  \n- **Release Year:** 2023 (highest-grossing biographical film until overtaken by \"Michael\" in 2026).  \n\n**In this context:** The user is planning a movie night before the Oscars party, so they're likely interested in details about the film's reception and plot.",
+      "total" : 5.6003730297088623,
+      "usage" : {
+        "input" : 2718,
+        "output" : 205,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "06cc4bc0",
+      "date" : "2026-12-13",
+      "first" : 2.0590039491653442,
+      "id" : "paper-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://arxiv.org/pdf/1706.03762",
+        "https://arxiv.org/abs/1706.03762",
+        "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+        "https://research.google/pubs/attention-is-all-you-need/",
+        "https://papers.nips.cc/paper/7181-attention-is-all-you-need"
+      ],
+      "text" : "# Attention Is All You Need\n_Paper · Machine learning research paper_\nThis is the foundational 2017 paper introducing the Transformer architecture, a revolutionary deep learning model that replaced recurrent neural networks with attention mechanisms for sequence processing. It's widely cited as the starting point for modern large-scale language models and NLP systems.\n\n- **Title:** The name refers to its core claim: \"Attention\" is sufficient for modeling sequences without recurrence or convolution.\n- **Authors:** Vaswani et al., including Ashish Vaswani (lead author) and Google researchers.\n- **Key innovation:** Introduced the Transformer architecture, which uses self-attention mechanisms entirely instead of recurrent layers or convolutions.\n- **Impact:** Became the dominant foundation for modern NLP models like BERT, GPT, and others; enabled parallel training and faster computation.\n\n**In this context:** The paper is cited as the architectural reference for an encoder design in a technical document about sequence modeling.",
+      "total" : 5.8272299766540527,
+      "usage" : {
+        "input" : 2763,
+        "output" : 196,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "8f7dc34c",
+      "date" : "2026-12-13",
+      "first" : 2.0839619636535645,
+      "id" : "ebitda-numbers",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://www.investopedia.com/terms/e/ebitda.asp",
+        "https://corporatefinanceinstitute.com/resources/valuation/what-is-ebitda/",
+        "https://www.investopedia.com/articles/analyst/020602.asp",
+        "https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization",
+        "https://www.revenued.com/articles/business-cash-flow/what-is-ebitda-a-key-financial-metric/"
+      ],
+      "text" : "# EBITDA\n_Concept · Financial metric for operating profitability_\nEBITDA measures core operational profit by excluding financing costs, taxes, and non-cash expenses like depreciation. It's widely used to compare company performance but has limitations in reflecting true financial health.\n\n- **Definition:** Earnings before interest, taxes, depreciation, and amortization (EBITDA) is a key financial metric showing operating profitability.\n- **Calculation:** Subtract costs of capital (interest), tax, and non-cash expenses (depreciation/amortization) from revenue.  \n- **Purpose:** Helps assess operational efficiency without accounting for financing decisions or asset wear-and-tear.  \n- **Limitations:** Ignores debt obligations and tax impacts; may overstate profitability if depreciation is high.\n- **Context in this sentence:** Used to evaluate a company's ability to generate profit from core operations despite rising freight costs.\n\n**In this context:** A financial term indicating operating income before specific non-operational expenses.",
+      "total" : 5.2698899507522583,
+      "usage" : {
+        "input" : 2626,
+        "output" : 202,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "472d2eb4",
+      "date" : "2026-12-13",
+      "first" : 2.0166089534759521,
+      "id" : "idempotent-github",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+        "https://www.geeksforgeeks.org/system-design/role-of-idempotent-apis-in-modern-systems-design/",
+        "https://www.geeksforgeeks.org/javascript/what-is-an-idempotent-rest-api/",
+        "https://www.alekseialeinikov.com/en/blog/topics/architecture/idempotency-in-practice-api-retries-2026",
+        "https://nhimg.org/glossary/idempotent-processing/"
+      ],
+      "text" : "# idempotent\n_Concept · Software engineering term for retry safety_\nMaking a retry handler idempotent ensures that duplicate requests (like double-delivered webhooks) don't cause unintended side effects, such as double charges. This is critical in distributed systems where retries are common.\n\n- **Definition:** An operation or API endpoint that produces the same result when executed multiple times with identical inputs.\n- **Why it matters here:** Prevents duplicate processing of requests (e.g., webhooks) to avoid billing errors and simplify client-side logic.\n- **Implementation tip:** Use an idempotency key (a unique identifier for each request) so systems can safely retry without causing duplicates.\n- **Real-world impact:** Ensures financial accuracy in payment systems, avoids data corruption, and reduces operational complexity.\n\n**In this context:** This is a specific concern in webhook handling within billing systems where retries must be safe to prevent double charges.",
+      "total" : 5.4343060255050659,
+      "usage" : {
+        "input" : 2732,
+        "output" : 188,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "a54c7eba",
+      "date" : "2026-12-13",
+      "first" : 1.5275919437408447,
+      "id" : "forcemajeure-pdf",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://legal.thomsonreuters.com/blog/force-majeure/",
+        "https://www.investopedia.com/terms/f/forcemajeure.asp",
+        "https://www.law.cornell.edu/wex/force_majeure",
+        "https://en.wikipedia.org/wiki/Force_majeure",
+        "https://weblegal.net/article/force-majeure-clause-wording-courts-recognize"
+      ],
+      "text" : "# Force Majeure\n_Concept · Legal clause term_\nThis legal term refers to an unforeseen event beyond parties' control that excuses performance in contracts. It's a common clause protecting against events like fire, flood, war or government actions.\n\n- **Definition:** A contractual provision freeing both parties from liability when extraordinary events prevent performance.\n- **Key elements:** Must be explicitly listed; courts interpret narrowly (e.g., only specific events named).\n- **Purpose:** Prevents liability for delays caused by uncontrollable circumstances.\n- **Legal context:** Courts require precise wording and proof of direct causation to enforce.\n- **Usage:** Common in contracts, especially business deals with high risk.\n\n**In this context:** This clause appears in a Master Services Agreement (PDF), protecting both parties from liability during unforeseen disruptions.",
+      "total" : 4.4472509622573853,
+      "usage" : {
+        "input" : 2742,
+        "output" : 165,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "06e710d6",
+      "date" : "2026-12-13",
+      "first" : 1.9067480564117432,
+      "id" : "pr-code",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://www.geeksforgeeks.org/git/git-pull-request/",
+        "https://www.ibm.com/think/topics/pull-request",
+        "https://stackoverflow.com/questions/21657430/why-is-a-git-pull-request-not-called-a-push-request",
+        "https://docs.github.com/en/pull-requests/reference/pull-requests",
+        "https://docs.github.com/en/pull-requests"
+      ],
+      "text" : "# PR\n_Pull Request · Code Review Feature_\nA pull request (PR) is a way for developers to propose changes to a codebase before merging them into the main repository. It allows collaboration by enabling discussion, review, and feedback on proposed changes.\n\n- **Definition:** A request to merge changes from one branch into another in a Git repository.\n- **Purpose:** To discuss and review code changes before integrating them into the main project.\n- **Workflow:** Developers fork the main repo, commit their work to a new branch, then create a PR for review.\n- **Tools Used:** GitHub is a common platform where PRs are managed.\n- **Key Benefit:** Helps teams maintain code quality by catching issues early.\n\n**In this context:** This refers to a specific change request related to authentication fixes in the backend team's workflow.",
+      "total" : 4.5976020097732544,
+      "usage" : {
+        "input" : 2640,
+        "output" : 169,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "6c78d4dd",
+      "date" : "2026-12-13",
+      "first" : 2.1182680130004883,
+      "id" : "pr-comms",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://www.badenbower.com/pr-team/",
+        "https://bizfluent.com/13721317/pr-team-definition-structure-role-in-your-business",
+        "https://b2press.com/blog/role-and-functions-of-a-pr-team",
+        "https://easyprwire.com/blog/what-is-a-pr-team",
+        "https://marketersmedia.com/blog/pr-team"
+      ],
+      "text" : "# PR team\n_Person · Public Relations department_\nThe PR team manages how the public, press, investors, and search engines perceive a business, focusing on media relations, crisis response, reputation monitoring, and thought leadership. They coordinate messaging to maintain a positive image.\n\n- **Role:** Oversees communication strategies with stakeholders, including managing crises, creating content, and maintaining relationships with media.\n- **Structure:** Typically includes roles like media relations specialists, community outreach managers, analysts, writers, and executives.\n- **Function:** Ensures the organization's public image remains strong through consistent messaging and proactive engagement.\n\n**In this context:** The PR team is responsible for lifting a launch embargo to manage timing of product releases.",
+      "total" : 4.4524939060211182,
+      "usage" : {
+        "input" : 2631,
+        "output" : 144,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "18caecc7",
+      "date" : "2026-12-13",
+      "first" : 2.0091149806976318,
+      "id" : "sigsegv-terminal",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://stackoverflow.com/questions/1564372/what-causes-a-sigsegv",
+        "https://phoenixnap.com/kb/sigsegv",
+        "https://stackoverflow.com/questions/2663456/how-to-write-a-signal-handler-to-catch-sigsegv",
+        "https://www.liquidweb.com/blog/signal11/",
+        "https://en.wikipedia.org/wiki/Segmentation_fault"
+      ],
+      "text" : "# SIGSEGV\n_Signal · Memory access error in programming_\nThis error occurs when a program tries to read or write memory it doesn't have permission to access, causing immediate termination.\n\n- **Definition:** A segmentation fault caused by attempting to access memory outside the allocated space for the process.\n- **Cause:** Trying to read/write from an invalid memory address (e.g., null pointer dereference).\n- **Resolution:** Check code for out-of-bounds array accesses or improper pointer usage.\n- **Context:** Common in C/C++ programs when using pointers incorrectly; often indicates a bug in the rendering function (`./render`).\n\n**In this context:** This error appears during execution of `./render`, likely due to a memory access violation in the rendering code.",
+      "total" : 4.6518009901046753,
+      "usage" : {
+        "input" : 2689,
+        "output" : 155,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "16c0e9e1",
+      "date" : "2026-12-13",
+      "first" : 1.9820079803466797,
+      "id" : "passage-fed",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://www.federalreserve.gov/",
+        "https://www.federalreserve.gov/aboutthefed/the-fed-explained.htm",
+        "https://en.wikipedia.org/wiki/Federal_Reserve",
+        "https://en.wikipedia.org/wiki/Federal_Reserve_Bank",
+        "https://www.frbservices.org/"
+      ],
+      "text" : "# Fed\n_Person · Central bank of the United States_\nThe Federal Reserve (the \"Fed\") is the central banking system responsible for monetary policy in the U.S., with its decisions influencing interest rates and economic stability.\n\n- **Role:** Sets monetary policy, manages inflation, and ensures financial stability.\n- **Structure:** Comprises the Board of Governors, 12 regional Federal Reserve Banks, and various committees.\n- **Key Function:** Controls interest rates (e.g., federal funds rate) to manage economic conditions like recessions or inflation.\n- **Recent Activity:** Held rates steady but signaled potential cuts in its dot plot, indicating future monetary policy direction.\n\n**In this context:** The Fed's actions directly impact market expectations and investment decisions.",
+      "total" : 4.6405760049819946,
+      "usage" : {
+        "input" : 2649,
+        "output" : 151,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "11c3c462",
+      "date" : "2026-12-13",
+      "first" : 2.2357690334320068,
+      "id" : "llm-metrics",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://medium.com/@amitshekhar/what-are-ttft-tpot-itl-and-throughput-and-how-do-they-trade-against-each-other-0ebce460df4f",
+        "https://outcomeschool.substack.com/p/what-are-ttft-tpot-itl-and-throughput",
+        "https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html",
+        "https://gradientupdate.substack.com/p/llm-inference-metrics-reference",
+        "https://aiinfrainterviews.com/concepts/latency-metrics-ttft-tpot-goodput"
+      ],
+      "text" : "# LLM Inference Metrics\n_Concepts · Key performance indicators for large language model serving_\nThese are metrics used to evaluate how well a server handles requests for large language models (LLMs). They measure different aspects of response time and output speed, with trade-offs between them.\n\n- **TTFT:** First-token latency - the time from request until first token is returned. Smaller values indicate faster initial responses.\n- **TPOT:** Per-token latency - average time per token generated after the first one. Lower values mean quicker generation pace.\n- **Throughput:** Total output tokens per second across all users on the server. Higher throughput means more capacity.\n\n**In this context:** These metrics are being tuned in sequence when optimizing a serving stack for LLMs, where TTFT is prioritized first before TPOT and then throughput.",
+      "total" : 4.7734090089797974,
+      "usage" : {
+        "input" : 1681,
+        "output" : 170,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "03ef5702",
+      "date" : "2026-12-13",
+      "first" : 3.5009270906448364,
+      "id" : "pic-boarding",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://www.flightstats.com/v2/flight-tracker/route/LHR/JFK",
+        "https://www.flightaware.com/live/findflight?origin=jfk&destination=lhr",
+        "https://www.flightconnections.com/flights-from-lhr-to-jfk",
+        "https://flightseatmap.com/flights-from-lhr-to-jfk",
+        "https://airportsboard.live/en/route/LHR-JFK"
+      ],
+      "text" : "# LHR → JFK\n_Airport code · Flight route between London Heathrow and John F. Kennedy International Airport_\nThis is a direct flight from London Heathrow Airport (LHR) to New York John F. Kennedy International Airport (JFK), with gate B12, boarding at 7:40 AM, and seat 32A.\n- **Route:** LHR → JFK means a non-stop flight from London Heathrow Airport to JFK.\n- **Airport Codes:** LHR = London Heathrow (UK), JFK = John F. Kennedy International (USA).\n- **Flight Type:** Direct flight with no stops between the two airports.\n- **Boarding Details:** Gate B12, boarding time 7:40 AM, seat 32A.\n- **Airports:** LHR is London's main international airport; JFK is New York’s primary hub for transatlantic travel.\n\nIn this context: Flight details for a specific route between major UK and US airports.",
+      "total" : 6.7343040704727173,
+      "usage" : {
+        "input" : 2544,
+        "output" : 205,
+        "searches" : 0
+      }
+    },
+    {
+      "case" : "33eff429",
+      "date" : "2026-12-13",
+      "first" : 2.000836968421936,
+      "id" : "pic-grocery",
+      "kind" : "lookup",
+      "prompt" : "5fe6b93b",
+      "run" : 2,
+      "searched" : true,
+      "sources" : [
+        "https://en.wikipedia.org/wiki/Gochujang",
+        "https://www.tastingtable.com/2129634/korean-gochujang-paste-guide/",
+        "https://mykoreankitchen.com/gochujang-korean-chili-paste/",
+        "https://www.justonecookbook.com/gochujang/",
+        "https://www.beyondkimchee.com/homemade-gochujang/"
+      ],
+      "text" : "# Gochujang\n_Product · Korean fermented chili paste_  \nA savory, sweet, and spicy condiment made from red chilies, glutinous rice, soybeans, and salt. Used as a staple in Korean cooking for flavoring dishes like bibimbap.\n\n- **Origin:** Traditional Korean ingredient with roots in fermentation techniques.\n- **Ingredients:** Gochugaru (red chili powder), chapssal (glutinous rice), meju (fermented soybean), yeotgireum (barley malt powder), and salt.\n- **Flavor Profile:** Spicy, savory, slightly sweet; often used as a base for sauces or seasonings.\n- **Cultural Significance:** Essential component of Korean cuisine alongside ganjang (soy sauce) and doenjang (fermented soybean paste).\n- **Usage Examples:** Commonly added to kimchi, stews, rice dishes, and marinades.\n\n**In this context:** Listed as a grocery item in the user's shopping list.",
+      "total" : 5.3262529373168945,
+      "usage" : {
+        "input" : 2636,
+        "output" : 207,
+        "searches" : 0
+      }
     }
   ]
 }

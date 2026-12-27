@@ -48,6 +48,11 @@ struct SourceKey: @unchecked Sendable, CustomStringConvertible {
         "pid=\(pid) window=\(window != nil) tab=\(tab != nil ? "#\(tabIndex ?? -1)" : "-") doc=\(document != nil) title=\(title != nil)"
     }
 
+    /// For the interaction log, which keeps titles and addresses.
+    var logFields: [String: Any] {
+        ["window": tabTitle ?? title, "url": document].compactMapValues { $0 }
+    }
+
     var description: String {
         "pid=\(pid) window=\(window != nil) tab=\(tabTitle.map { "“\($0.prefix(40))”#\(tabIndex ?? -1)" } ?? (tab != nil ? "?" : "-")) " +
         "doc=\(document.map { String($0.suffix(40)) } ?? "-") title=\(title.map { String($0.prefix(40)) } ?? "-")"

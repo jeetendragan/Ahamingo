@@ -1,21 +1,41 @@
-# Context Lens benchmark
+# Ahamingo benchmark
 
-How well does a model explain something you point at on your screen? Each case gives the model what Context Lens would see, such as a selection, the text around it and a screenshot, and checks the card it writes.
+How well does a model explain something you point at on your screen? Each case gives the model what Ahamingo would see, such as a selection, the text around it and a screenshot, and checks the card it writes.
 
 Every case is made up: the sentences were written for this test and the screenshots were drawn by `shots.swift`. One case is based on a public web page, reworded.
 
 ## Results
 
-| Model | Right subject | Right facts | Passed every check | Full card, median | Searched | Terms underlined |
-|---|---|---|---|---|---|---|
-| claude-haiku-5-5 | 60/60 | 60/60 | 40/60 | 6.7 s | 50/60 | 54/57 |
-| qwen3-vl:8b | 60/60 | 57/60 | 57/60 | 7.4 s | 60/60 | 51/57 |
-| qwen3-vl:4b | 60/60 | 55/60 | 50/60 | 5.4 s | 58/60 | 48/57 |
-| llama3.1:latest | 45/60 | 41/60 | 33/60 | 4.8 s | 52/60 | 38/57 |
+53 lookup cases, the first answer of each model, graded by Claude Sonnet (`judge.py --judge cli:sonnet --runs 1`) on 13 December 2026:
 
-Llama can't see pictures, so it fails the cases that only have one. Cards over the word limit fail "Passed every check", which is the only thing Claude fails on.
+| Model | Good cards | Must-facts stated | Other false statements | Clean cards | Full card, median |
+|---|---|---|---|---|---|
+| gemma4:26b | 89% | 85% | 4% | 87% | 6.5 s |
+| Claude Haiku (through the CLI) | 89% | 86% | 9% | 83% | (CLI, not comparable) |
+| qwen3-vl:8b | 87% | 79% | 26% | 66% | 9.2 s |
+| qwen3-vl:4b | 79% | 73% | 38% | 55% | 7.5 s |
 
-The automatic checks look at the subject, a few required facts and the layout. **They miss many wrong facts**, so read the cards in `results/` before trusting a model. Claude's answers are from 9 and 10 December 2026. Most came before the latest wording of the app's instructions, so they aren't an exact like-for-like comparison.
+A good card says what the thing is and makes none of the case's listed wrong claims; a clean card also has no other false statement that Sonnet confirmed with a web search. Times are on an M5 Pro with 64 GB, model already loaded, web search on. Claude's time includes starting the CLI.
+
+The older table, from the first 20 cases and score.py's word checks, missed most of these errors: it gave qwen3-vl:8b 57 of 60.
+
+## Ground truth and the grader
+
+Each lookup case also has:
+
+- `must`: the facts a good card has to state, in plain words. The first one says what the thing is.
+- `wrong`: claims that make a card wrong, such as the planet when the page is about Mercury the bank.
+- `subject`: the kind of thing (person, company, investor, place, restaurant, product, event, work, jargon, acronym, passage, unknown), and `app` the app it's in, so scores can be split by both.
+
+`judge.py` grades the cards against them with a model and saves the grades in `results/<name>-judged.json`, so each card is graded once per judge:
+
+```bash
+python3 Benchmark/judge.py Benchmark/cases.json Benchmark/results/*b.json Benchmark/results/claude-*.json
+```
+
+A **good card** says what the thing is and makes none of the listed wrong claims. The table also gives the share of must-facts stated, and how often the judge flagged some other error (check those by hand: a small judge flags true things too). The default judge is `gemma4:26b`, free and local. `--judge cli:sonnet` grades with Claude through the `claude` command line tool instead, on a Claude subscription, which is how to check the local judge.
+
+Answers from Claude can come the same way: give `--eval` a model named `cli:sonnet` or `cli:haiku`. It runs the app's own prompt with only web search allowed. The app itself always uses the API.
 
 ## Run it on another model
 

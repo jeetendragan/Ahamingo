@@ -382,8 +382,10 @@ final class VoiceFollowUp: ObservableObject {
 
     func start() async {
         guard phase == .idle else { return }
+        Tour.note(.voice)
         if let other = Self.active, other !== self { other.cancel() }
         Self.active = self
+        PersonaVoice.shared.stop()   // don't listen to ourselves
         session += 1
         let mySession = session
         note = nil
@@ -394,7 +396,7 @@ final class VoiceFollowUp: ObservableObject {
             phase = .preparing("Asking for microphone access…")
             guard await VoicePermissions.request() else {
                 phase = .idle
-                show(note: "Context Lens needs the Microphone permission. Allow it in System Settings › Privacy & Security.")
+                show(note: "Ahamingo needs the Microphone permission. Allow it in System Settings › Privacy & Security.")
                 return
             }
         }

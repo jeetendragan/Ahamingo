@@ -1,5 +1,5 @@
-// Drives Context Lens's debug hooks (see Sources/ContextLens/Debug.swift).
-// Enable once: defaults write com.jeet.ContextLens debugHooks -bool YES (then relaunch the app).
+// Drives Ahamingo's debug hooks (see Sources/ContextLens/Debug.swift).
+// Needs a test build: HOOKS=1 ./build.sh. Install the normal one (./build.sh) when done.
 // Usage: lens-debug <command...>   e.g. lens-debug locate com.apple.TextEdit Cognition
 //        lens-debug lookup 600 400        (waits up to LENS_TIMEOUT seconds, default 90)
 import Foundation

@@ -1,5 +1,5 @@
 #!/bin/bash
-# lens-test.sh <bundle-id> <text> [capture|lookup|select]  — locate text in an app and run Context Lens on it.
+# lens-test.sh <bundle-id> <text> [capture|lookup|select]  — locate text in an app and run Ahamingo on it.
 # "select" selects the text first (text views only), then runs a lookup.
 D="$(dirname "$0")/../build.noindex/lens-debug"
 B="$1"; T="$2"; M="${3:-lookup}"

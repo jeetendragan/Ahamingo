@@ -1,4 +1,4 @@
-// A bare window with a web page in it, plus a drawn pointer and key caps, for recording demos of Context Lens
+// A bare window with a web page in it, plus a drawn pointer and key caps, for recording demos of Ahamingo
 // without touching the real pointer or anyone's browser. Driven by distributed notifications:
 //   pointer <x> <y> <ms>   glide the drawn pointer there (top-left screen coordinates)
 //   hidepointer            hide it

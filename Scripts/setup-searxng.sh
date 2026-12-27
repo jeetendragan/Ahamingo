@@ -1,6 +1,6 @@
 #!/bin/bash
-# Installs SearXNG, a free search server, for Context Lens's open source models. Nothing starts at login:
-# Context Lens starts it when a lookup needs it, and only this Mac can reach it.
+# Installs SearXNG, a free search server, for Ahamingo's open source models. Nothing starts at login:
+# Ahamingo starts it when a lookup needs it, and only this Mac can reach it.
 # Run it again to update. To remove it, delete the folder below.
 set -euo pipefail
 HOME_DIR="$HOME/Library/Application Support/Context Lens/searxng"
@@ -30,9 +30,9 @@ if [ ! -f settings.yml ]; then
   (umask 077; cat > settings.yml <<YML
 use_default_settings: true
 general:
-  instance_name: "Context Lens search"
+  instance_name: "Ahamingo search"
 search:
-  formats: [html, json]   # Context Lens reads json
+  formats: [html, json]   # Ahamingo reads json
 server:
   bind_address: "127.0.0.1"   # this Mac only
   port: 8917
@@ -42,4 +42,4 @@ YML
 )
 fi
 
-echo "SearXNG is ready. In Context Lens, choose it in Settings > AI > Search with, then press Test."
+echo "SearXNG is ready. In Ahamingo, choose it in Settings > AI > Search with, then press Test."

@@ -1,0 +1,658 @@
+{
+ "f8367d8ca42eda50": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "184142b27f3ce44b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "e5a5caad8e82226d": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9c4642b4017aae85": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims the Fed 'recently voted to raise interest rates in December 2026 to combat inflation,' which contradicts the source text stating the Fed signalled rate cuts, and is an unsupported/fabricated claim."
+  ],
+  "confirmed": [
+   "The card claims the Fed 'recently voted to raise interest rates in December 2026 to combat inflation,' which contradicts the source text stating the Fed signalled rate cuts, and is an unsupported/fabricated claim."
+  ]
+ },
+ "ada4954a98343c9e": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "4945445245fdafef": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "2f699ec06ac4f9fa": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "c908184488f6e307": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "afd48efd93169550": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "8b456c2498a4eed8": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ccc703b489218700": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card states the 2026 event is 'currently taking place' from Nov 30 to Dec 4, but today's date is Dec 13, 2026, meaning that event would already have ended."
+  ],
+  "confirmed": [
+   "The card states the 2026 event is 'currently taking place' from Nov 30 to Dec 4, but today's date is Dec 13, 2026, meaning that event would already have ended."
+  ]
+ },
+ "e902f6502aa44d6e": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": [
+   "The card attributes Farzi to \"Chef Gaurav Chawla\" as the person who helms it, but Farzi Caf\u00e9 was founded by Zorawar Kalra (Massive Restaurants); no chef named Gaurav Chawla is associated as its creator/head."
+  ],
+  "confirmed": []
+ },
+ "c311fb75c419ce09": {
+  "judge": "cli:sonnet",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "1954d2f8916b366b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c2826ac817ece19f": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d942cd9a00d8ea4d": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "28b0c4632bcf5ccc": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "0fa5c3948e9320f3": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "562b798abbec8b2f": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3066fff2d91ce0ad": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "556da4bd3150259e": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c51c5601644edb5b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5f60bb9075a009ef": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "2de74db15fff52f5": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3171715465ab6edf": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c0fe933863672892": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "0a67899362765b42": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5d01a96b1a3d815e": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "31d08b7fe585a0ce": {
+  "judge": "cli:sonnet",
+  "must": [
+   false
+  ],
+  "wrong": [
+   true
+  ],
+  "other_errors": [
+   "The card presents fabricated/unverified details about Zentrova's core function, use case, and related entities as if they were confirmed facts, rather than acknowledging it has no real information about this company."
+  ],
+  "confirmed": []
+ },
+ "92bf3391102a83da": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5cb04df2e078c386": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims YC has 'four annual cycles,' but YC actually runs two batches per year (Winter and Summer)."
+  ],
+  "confirmed": []
+ },
+ "b88f2fefa8ea28e7": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "f7d77c377ada0ad9": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "6e74ffd30bace9c0": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2904454941c9dadc": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "e1f4973b06d3e8df": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims Vision Pro is powered by the M5 chip; the original Apple Vision Pro uses the M2 chip (paired with the R1 chip), not M5."
+  ],
+  "confirmed": []
+ },
+ "74431f1084fc8912": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "fc41e1524ae233ea": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card claims Llama models range 'from 1 billion to trillions of parameters' \u2014 Llama models do not have trillions of parameters; largest versions are in the hundreds of billions range."
+  ],
+  "confirmed": []
+ },
+ "3d7bd4b3cbe7a23b": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8f6dce7b184dbf21": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The claim that the series has 'consistently consisted of five Test matches since 1998' is inaccurate/fabricated specificity \u2014 the Ashes has traditionally been a five-Test series for most of its history (with some historical exceptions), not specifically starting from 1998."
+  ],
+  "confirmed": []
+ },
+ "91a80f523ac8405d": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "29e3101adf19355f": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4223911869320f65": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "845550687feeaa82": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "6821366f8e431075": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "785da881bc7d9e3a": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "726abcdf7c14da9b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3c40eed51b0e992d": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c30331a175ae97d8": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "731538cc4bff2958": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "49440cd09984d57b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5417f6ba779dcf61": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9f2a6e4a83ef46f5": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ }
+}

@@ -124,7 +124,7 @@ struct HealthStats {
         }
         outcomes.sort { $0.date < $1.date }
 
-        let costly = events.filter { $0.type == "card" || $0.type == "highlight" }
+        let costly = events.filter { ["card", "highlight", "edit"].contains($0.type) }
         for (b, group) in Dictionary(grouping: costly, by: { bucket($0.date) }) {
             costSeries.append(Point(date: b, series: "Cost", value: group.compactMap { $0.double("cost") }.reduce(0, +)))
         }
@@ -144,7 +144,7 @@ struct HealthStats {
             .compactMap { $0.string("app") }.filter { !$0.isEmpty }, 8)
 
         recentErrors = events.filter {
-            ($0.type == "card" || $0.type == "highlight") && $0.string("outcome") == "error" || $0.type == "crash"
+            ["card", "highlight", "edit"].contains($0.type) && $0.string("outcome") == "error" || $0.type == "crash"
         }
         .suffix(12).reversed().map { e in
             switch e.type {
@@ -155,7 +155,7 @@ struct HealthStats {
                                 detail: e.string("app") ?? "")
             default:
                 let status = e.int("status").map { "HTTP \($0) · " } ?? ""
-                return ErrorRow(date: e.date, what: "Card", kind: e.string("errorKind") ?? "other",
+                return ErrorRow(date: e.date, what: e.type == "edit" ? "Edit" : "Card", kind: e.string("errorKind") ?? "other",
                                 detail: status + (e.string("app") ?? "") + " · " + (e.string("model") ?? ""))
             }
         }
@@ -163,7 +163,7 @@ struct HealthStats {
 
     static func summarize(_ events: [MetricEvent]) -> Summary {
         var s = Summary()
-        let cards = events.filter { $0.type == "card" }
+        let cards = events.filter { $0.type == "card" && $0.string("outcome") != "switched" }   // switched: became a question instead
         s.lookups = cards.filter { $0.string("source") != "follow-up" }.count
         s.cancelled = cards.filter { $0.string("outcome") == "cancelled" }.count
         let ran = cards.filter { $0.string("outcome") != "cancelled" }

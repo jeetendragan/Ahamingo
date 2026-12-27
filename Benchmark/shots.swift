@@ -7,8 +7,11 @@ let W: CGFloat = 640, H: CGFloat = 320
 
 for c in set["lookups"]! where c["rows"] == nil {   // the several-terms cases go without
     let id = c["id"] as! String, text = c["sentence"] as! String
+    let file = dir.appendingPathComponent("shots/\(id).jpg")
+    if FileManager.default.fileExists(atPath: file.path) { continue }   // drawn already: keep it, so old answers stay comparable
     let word = (c["selection"] as? String) ?? (c["word"] as! String)
-    let dark = id == "pic-terminal" || id == "pic-chat", mono = id == "pic-terminal"
+    let app = c["app"] as? String
+    let mono = id == "pic-terminal" || app == "Terminal", dark = mono || id == "pic-chat" || app == "WhatsApp" || app == "Slack"
     let font = mono ? NSFont.monospacedSystemFont(ofSize: 15, weight: .regular) : NSFont.systemFont(ofSize: 18)
     let para = NSMutableParagraphStyle(); para.lineSpacing = 8; para.paragraphSpacing = 6
     let at = NSMutableAttributedString(string: text, attributes: [.font: font, .paragraphStyle: para, .foregroundColor: dark ? NSColor.white : NSColor.black])
@@ -41,5 +44,5 @@ for c in set["lookups"]! where c["rows"] == nil {   // the several-terms cases g
     }
     NSColor(red: 1, green: 0.15, blue: 0.15, alpha: 0.9).setStroke()
     let o = NSBezierPath(ovalIn: NSRect(x: ring.x - 20, y: ring.y - 20, width: 40, height: 40)); o.lineWidth = 2; o.stroke()
-    try rep.representation(using: .jpeg, properties: [.compressionFactor: 0.8])!.write(to: dir.appendingPathComponent("shots/\(id).jpg"))
+    try rep.representation(using: .jpeg, properties: [.compressionFactor: 0.8])!.write(to: file)
 }

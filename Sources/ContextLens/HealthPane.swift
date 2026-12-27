@@ -3,7 +3,7 @@ import Charts
 import Combine
 import SwiftUI
 
-/// The Health section of the main window: how well Context Lens is working, over time.
+/// The Health section of the main window: how well Ahamingo is working, over time.
 /// Everything is read from the local metrics files (see Metrics.swift).
 struct HealthPane: View {
     @AppStorage("healthRange") private var rangeRaw = HealthStats.Range.week.rawValue
@@ -92,7 +92,7 @@ struct HealthPane: View {
             Image(systemName: "waveform.path.ecg").font(.largeTitle).foregroundStyle(.secondary)
             Text("No lookups in the last \(range.rawValue) yet").font(.headline)
             Text(recording
-                 ? "Use Context Lens as usual. Each card and underline pass is measured here."
+                 ? "Use Ahamingo as usual. Each card and underline pass is measured here."
                  : "Recording is off. Turn it on from the … menu above.")
                 .font(.callout).foregroundStyle(.secondary)
         }

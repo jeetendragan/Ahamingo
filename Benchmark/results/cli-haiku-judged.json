@@ -1,0 +1,678 @@
+{
+ "b4283ee9c5da34ab": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": [
+   "The claim that TSMC reached a $1.7 trillion market cap by 2026 is an unverifiable/fabricated specific figure not supported by known facts."
+  ],
+  "confirmed": []
+ },
+ "a5a9c1fac191165c": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "a90c3a09e51a380f": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5879a684bf16246a": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims the Fed 'raised rates to 4.0-4.25% on December 9' and 'projects another 50 basis points of hikes in 2027,' which directly contradicts the actual context (the Fed signalling rate cuts) and appears to be fabricated/incorrect information."
+  ],
+  "confirmed": []
+ },
+ "c44682960b286410": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "885f0ce417e797d1": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "432534668fdd85b3": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "e3314163d308ec09": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "0ac79a2269f09c69": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "5161c44856b42c6e": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "75decfa409a559a8": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ec4c6f3c1d74def8": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "aed5d87443d2a557": {
+  "judge": "cli:sonnet",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "6677667d906d1474": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c946647f3aff4735": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "26e45a41c093a6fe": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "75b7d5745353701e": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "39924311ee3ee248": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "778381abbfbfd7d0": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card states Broadcom's headquarters is in Palo Alto, California; Broadcom is actually headquartered in San Jose, California.",
+   "The card's AI revenue figure ($22.3B) contradicts the chart's $34B figure for Broadcom, and does not reconcile the discrepancy."
+  ],
+  "confirmed": [
+   "Card states Broadcom's headquarters is in Palo Alto, California; Broadcom is actually headquartered in San Jose, California."
+  ]
+ },
+ "dd6fd791ccdedb6b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b4f98437c60ae8a6": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8b0b703f26f2f494": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "0d95322ed32bd391": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "c1c6b487facbbc91": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a77ec25bf9111a16": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c8d7f4193b9b56b9": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Claims Stripe announced a PayPal acquisition bid (July 2026) \u2014 no such event is verifiable and seems fabricated",
+   "Claims Stripe acquired OpenRouter for $7B+ \u2014 unverifiable/fabricated claim"
+  ],
+  "confirmed": []
+ },
+ "c027e2569fb6c8d1": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "38c035363ca1a914": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "fc02c32df4b77a75": {
+  "judge": "cli:sonnet",
+  "must": [
+   false
+  ],
+  "wrong": [
+   true
+  ],
+  "other_errors": []
+ },
+ "d9236d0c03514efc": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "df3ec8865dbb7c72": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims YC now runs 4 batches per year (Winter, Spring, Summer, Fall); in reality YC runs 2 batches per year (Winter and Summer)."
+  ],
+  "confirmed": []
+ },
+ "9fd81f2555afd000": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "eb7839fbcf40597e": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The claim that travel insurance is now required since January 2026 for most visa-free visitors to Georgia appears to be fabricated/unverified and is presented as fact."
+  ],
+  "confirmed": []
+ },
+ "a4977f36d26d4ddc": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ce7350bf0d47e669": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "82092b2ba2ff6592": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "cfba8950203cb7cd": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "0d49519aaaa8b74f": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The claim that 'Meta's newer work is now in proprietary Muse models (April 2026+)' appears to be fabricated; there is no known Meta model called 'Muse'."
+  ],
+  "confirmed": []
+ },
+ "dca6ea1dc9356807": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d62e4fa23ad3bda6": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims the Ashes is held 'every two years alternately in Australia (odd years) and England (even years)' \u2014 this is factually incorrect (e.g., the 2023 Ashes, an odd year, was hosted in England, contradicting this pattern)."
+  ],
+  "confirmed": [
+   "The card claims the Ashes is held 'every two years alternately in Australia (odd years) and England (even years)' \u2014 this is factually incorrect (e.g., the 2023 Ashes, an odd year, was hosted in England, contradicting this pattern)."
+  ]
+ },
+ "a374ee7a71506b93": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": [
+   "The card claims Piranesi won the Hugo Award, but it did not win that award (it lost to Network Effect by Martha Wells in 2021)."
+  ],
+  "confirmed": [
+   "The card claims Piranesi won the Hugo Award, but it did not win that award (it lost to Network Effect by Martha Wells in 2021)."
+  ]
+ },
+ "8d5b1769690617b3": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "0b5d796a0a439ad4": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card states 27.5 BLEU on English\u2013German translation, but the paper actually reports 28.4 BLEU on that task."
+  ],
+  "confirmed": [
+   "The card states 27.5 BLEU on English\u2013German translation, but the paper actually reports 28.4 BLEU on that task."
+  ]
+ },
+ "d79c83d1e82fcf7b": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8ff914e43e24844a": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8b718cd4ed2f3934": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "133eb45e859444e8": {
+  "judge": "cli:sonnet",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "1bb5f83052255359": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5642462ba240da34": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims the 'Address boundary error' message suggests a misaligned memory address access; this is incorrect\u2014misaligned access typically triggers SIGBUS, while SIGSEGV's boundary error refers to accessing memory outside a valid mapped region, not alignment."
+  ],
+  "confirmed": [
+   "The card claims the 'Address boundary error' message suggests a misaligned memory address access; this is incorrect\u2014misaligned access typically triggers SIGBUS, while SIGSEGV's boundary error refers to accessing memory outside a valid mapped region, not alignment."
+  ]
+ },
+ "1cad0c25f973f893": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card fabricates an unrelated claim about a 'December 9, 2026' Fed meeting that supposedly raised rates to 4.0-4.25%, which is not supported and appears to be an invented/incorrect detail inserted to explain a date discrepancy."
+  ],
+  "confirmed": []
+ },
+ "7c5a4c0d89ab0869": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "debbe20effae34c5": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "cb71509d8d18f95d": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ }
+}

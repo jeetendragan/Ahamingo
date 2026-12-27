@@ -1,6 +1,6 @@
 #!/bin/bash
-# take.sh <lookup|underline|followup|preview> <out.mp4>: records one demo of Context Lens over the sample article.
-# Needs debugHooks on, build.noindex/{Reader.app,lens-debug,stage-post} built, and nobody using the Mac.
+# take.sh <lookup|underline|followup|preview> <out.mp4>: records one demo of Ahamingo over the sample article.
+# Needs a test build (HOOKS=1 ./build.sh), build.noindex/{Reader.app,lens-debug,stage-post} built, and nobody using the Mac.
 cd "$(dirname "$0")/../.."
 L=build.noindex/lens-debug; P=build.noindex/stage-post; APP=com.jeet.LensStage
 DBG="$HOME/Library/Application Support/Context Lens/debug"

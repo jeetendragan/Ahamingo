@@ -114,3 +114,72 @@ struct ScreenOCR: @unchecked Sendable {
         return out
     }
 }
+
+// MARK: - The text under the pointer, when Accessibility has none
+
+extension ScreenOCR {
+    struct Hit {
+        let word: String?
+        /// The line the pointer is on.
+        let line: String
+        /// That line with its neighbours, top to bottom.
+        let nearby: String
+    }
+
+    /// For pages whose accessibility text has no positions (embedded frames in Chrome, canvases):
+    /// reads a strip around the pointer and returns the word and line under it.
+    static func text(at point: CGPoint) async -> Hit? {
+        let rect = CGRect(x: point.x - 320, y: point.y - 90, width: 640, height: 180)
+        guard let ocr = await read(rect) else { return nil }
+        return ocr.hit(at: point)
+    }
+
+    func hit(at point: CGPoint) -> Hit? {
+        // Lines with their screen boxes, top to bottom.
+        let boxed: [(Line, CGRect)] = lines.compactMap { line in
+            let s = line.candidate.string
+            guard let b = try? line.candidate.boundingBox(for: s.startIndex..<s.endIndex) else { return nil }
+            return (line, screenRect(b.boundingBox))
+        }.sorted { $0.1.minY < $1.1.minY }
+        // The line under the pointer, else the nearest one within a line's height or so.
+        let scored = boxed.enumerated().map { i, lb -> (Int, CGFloat) in
+            let r = lb.1
+            let dy = point.y < r.minY ? r.minY - point.y : point.y > r.maxY ? point.y - r.maxY : 0
+            let dx = point.x < r.minX ? r.minX - point.x : point.x > r.maxX ? point.x - r.maxX : 0
+            return (i, dy * 3 + dx)
+        }
+        guard let (i, score) = scored.min(by: { $0.1 < $1.1 }), score < 60 else { return nil }
+        let (line, box) = boxed[i]
+        let nearby = boxed[max(0, i - 2)...min(boxed.count - 1, i + 2)].map(\.0.text).joined(separator: "\n")
+
+        // The word: the whitespace-delimited token whose box holds the pointer's x.
+        var word: String?
+        if box.insetBy(dx: -4, dy: -6).contains(point) {
+            let s = line.candidate.string
+            var best: (String, CGFloat)?
+            var idx = s.startIndex
+            while idx < s.endIndex {
+                while idx < s.endIndex, s[idx].isWhitespace { idx = s.index(after: idx) }
+                var end = idx
+                while end < s.endIndex, !s[end].isWhitespace { end = s.index(after: end) }
+                if idx < end, let b = try? line.candidate.boundingBox(for: idx..<end) {
+                    let r = screenRect(b.boundingBox)
+                    let d = point.x < r.minX ? r.minX - point.x : point.x > r.maxX ? point.x - r.maxX : 0
+                    if best == nil || d < best!.1 { best = (String(s[idx..<end]), d) }
+                }
+                idx = end
+            }
+            if let (w, d) = best, d < 8 {
+                let trimmed = w.trimmingCharacters(in: .punctuationCharacters.union(.symbols))
+                if !trimmed.isEmpty { word = trimmed }
+            }
+        }
+        return Hit(word: word, line: line.text, nearby: nearby)
+    }
+
+    /// A Vision box (normalized, bottom-left origin) on screen (top-left coordinates).
+    private func screenRect(_ n: CGRect) -> CGRect {
+        CGRect(x: area.minX + n.minX * area.width, y: area.minY + (1 - n.maxY) * area.height,
+               width: n.width * area.width, height: n.height * area.height)
+    }
+}

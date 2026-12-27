@@ -1,98 +1,81 @@
 <img src="images/icon.png" width="84" alt="">
 
-# Context Lens
+# Ahamingo
 
-Point at any name, company or term on your Mac, press **⌥\`**, and a card tells you what it is. It reads the page around your pointer to get the right one, searches the web, and lists its sources.
+**Point at it. Know what it is.**
 
-![Pointing at a name in an article opens a card about that person](images/lookup.jpg)
+Ahamingo is a menu bar app for the Mac. Point at a name, company, word or sentence in any app, or select it, and press **⌘1**. A small menu offers what you're likely to want, such as explaining it, asking about it or fixing it. The answer opens in a card beside what you're reading, with its sources.
 
-## Why Context Lens
+<img src="images/card.png" width="420" alt="A card about a person, with key facts, sources and suggested follow-up questions">
 
-Reading the news, an article or an AI chat, you keep hitting words and sentences you don't quite get. Looking them up means a new tab, a search, or another question to the chatbot, and each one breaks your focus.
-
-Context Lens keeps you where you are. Select the part you don't understand and press **⌥\`**, and a card explains it in context, right there. You don't have to type a question.
-
-When a card searches the web, it cites its sources, and each one opens in a pop-up beside it. Select something in a card or a source to go a level deeper, as many times as you like, and ask follow-ups on any card. Esc closes the pop-ups one at a time, newest first.
-
-The pop-ups stay with the window or tab you opened them from. Switch to another tab, window or app and they disappear; switch back and they're where you left them.
-
-It's built for curious, lazy nerds who love a good rabbit hole.
-
-Context Lens runs on the Claude API today. It can also use [an open source model](#using-an-open-source-model) on your own Mac, which is still being tested.
+_A sample card._
 
 ## What it does
 
-- **Tap ⌥\`** to look up the word under your pointer, or whatever you've selected. It works in most apps, PDFs included. On a link, with nothing selected, it opens the link in your browser.
-- **Hold ⌥\`** to underline the people, companies, acronyms and jargon in the front window. Hover over one for its card.
-- **Ask a follow-up** in the card, typed or spoken. Speech is turned into text on your Mac.
-- **Preview sources** beside the card by hovering over them.
-- **Stack cards** by looking up a word inside a card. Esc closes the top one, and dragging a card keeps it open.
+- **Explain** the word under your pointer or the text you selected, using the page around it to get the right meaning.
+- **Ask** your own question about what's on screen, typed or spoken.
+- **Fix text in place.** Select something you wrote and fix the spelling, tighten it, or say how to change it. You see the change before Return puts it in, and ⌘Z takes it back.
+- **Open sources** in a preview beside the card. A linked source scrolls to the passage behind the claim, and cookie pop-ups are answered with the fewest cookies the site allows.
+- **Go deeper.** Select words inside a card and press ⌘1 again. Esc closes the top card.
+- **Save to Notes**, do quick sums, and reopen previous chats.
+
+Nothing runs until you pick it. Cards stay with the window or tab you opened them in, and hide while you're elsewhere.
+
+⌘1 is also "first tab" in most browsers. Change the shortcut in **Settings › General** if you use that.
+
+## What you need
+
+- macOS 14 or later. It has been tested on macOS 27 with Apple silicon; older versions and Intel Macs are untested.
+- For the free model, memory and disk space:
+
+| Your Mac's memory | Model it picks | Download |
+|---|---|---|
+| 32 GB or more | gemma4:26b | about 19 GB |
+| 16 GB up to 32 GB | gemma4:e4b | about 6.6 GB |
+| Less than 16 GB | gemma4:e2b | about 4.6 GB |
+
+Leave a few GB free on top of that. The [benchmark](Benchmark/) covers the 26b model; the two smaller ones haven't been measured yet and will make more mistakes.
+
+You can use Claude instead of a model on your Mac, with your own [Claude API key](https://platform.claude.com/settings/keys). You pay Anthropic for what you use.
 
 ## Install
 
-You need macOS 14 or later, Apple's Command Line Tools 26 or later (`xcode-select --install`), and a [Claude API key](https://platform.claude.com/settings/keys). You pay Anthropic for what you use.
+For now you build it yourself, with Apple's Command Line Tools 26 or later (`xcode-select --install`):
 
 ```bash
-git clone https://github.com/jeetendragan/ContextLens.git
-cd ContextLens
-./build.sh && open "/Applications/Context Lens.app"
+git clone https://github.com/jeetendragan/Ahamingo.git
+cd Ahamingo
+./build.sh && open "/Applications/Ahamingo.app"
 ```
 
-Then:
+The welcome tour then sets everything up:
 
-1. Paste your API key into the window that opens.
-2. Allow **Accessibility** when macOS asks. Context Lens needs it to read the text under your pointer.
-3. Optionally allow **Screen Recording**, which helps with PDFs, images and Chrome, and **Microphone**, for spoken follow-ups.
+1. **Accessibility** lets Ahamingo read the text under your pointer. It's required.
+2. **Screen Recording** helps with PDFs, images and Chrome. It's optional, and so is **Microphone**, for spoken questions.
+3. **The free model** downloads in the background with [Ollama](https://ollama.com), which runs it, and [SearXNG](https://docs.searxng.org), which searches the web for it.
 
-To remove it, quit the app, then delete `/Applications/Context Lens.app` and `~/Library/Application Support/Context Lens`.
+To remove Ahamingo, quit it, then delete `/Applications/Ahamingo.app` and `~/Library/Application Support/Context Lens` (the app's earlier name). Models are in `~/.ollama`.
 
 ### Keeping permissions across rebuilds
 
 Without a signing certificate, macOS treats every build as a new app and asks for permissions again. To avoid that, create a self-signed code-signing certificate named `Context Lens Dev` in Keychain Access (Certificate Assistant › Create a Certificate). `build.sh` uses it automatically.
 
-## Using an open source model
-
-Context Lens can run on a model on your own Mac instead of Claude, with no API key. Install [Ollama](https://ollama.com/download), then in **Settings › AI** choose "Open source model on this Mac" and download one.
-
-### Give it web search
-
-Open source models can't search the web by themselves, so Context Lens searches for them. Choose how in **Settings › AI › Search with**, then press **Test**:
-
-| Search | Setup | Cost |
-|---|---|---|
-| Wikipedia | None | Free |
-| [SearXNG](https://docs.searxng.org) | Run `Scripts/setup-searxng.sh` once | Free |
-| [Tavily](https://tavily.com) | None for light use, or a key | Free for light use |
-| [Brave](https://brave.com/search/api/) | A key | See their pricing |
-| [Exa](https://exa.ai) | A key | See their pricing |
-| Any other search API | See below | Up to you |
-
-For any other API, choose **Another search API** and copy its address from its documentation, with `{query}` where the search words go:
-
-```
-https://api.example.com/search?q={query}
-```
-
-If it needs a key, enter the name of the key header and the key. If it needs a POST, paste the JSON to send, such as `{"query": "{query}"}`. Context Lens finds the titles and links in the answer by itself. If a search fails, it uses Wikipedia.
-
-SearXNG runs on your Mac while Context Lens needs it, and nothing starts at login. Your search words still go to the search engines it asks.
-
 ## Privacy
 
-Context Lens reads the screen only when you press the shortcut. It has no server and no account.
+Ahamingo reads the screen only when you use a shortcut or its menu commands. It has no server and no account.
 
 | | |
 |---|---|
-| **Sent to Anthropic** | The text around your pointer, the app and window name, the page address, and a small screenshot around the pointer (you can turn this off). Holding the key sends the front window's visible text. |
-| **Kept on your Mac** | Your API key, in a file only your account can read, and the usage stats shown in App Health. |
-| **Never read** | The contents of password fields. |
+| **With a model on your Mac** | What you look at stays on your Mac. The words it searches for go to search engines, and it may open result pages to read them. |
+| **With Claude** | The text around your pointer, the app and window name, the page address and a small picture around the pointer go to Anthropic. You can turn the picture off. |
+| **For photos and maps** | The name of a person or place a card is about goes to Wikipedia or Apple Maps. |
+| **Kept on your Mac** | Previous chats, usage stats and your keys. Delete chats and stats, or stop keeping them, in **Settings › Privacy**. |
+| **Never read** | Password fields. |
 
 ## How it works
 
-A global hotkey triggers a read of the screen through the macOS Accessibility API, with on-screen text recognition as a fallback for underlines. That context goes to Claude (Haiku 5.5 unless you pick another model) with web search, and the answer streams into a floating SwiftUI panel. It's a plain Swift package with no dependencies.
-
-[CLAUDE.md](CLAUDE.md) has the architecture notes and the test hooks, and [Benchmark](Benchmark/) compares how well different models do.
+A global shortcut reads the screen through the macOS Accessibility API, with on-screen text recognition as a fallback. It's a plain Swift package with no package dependencies. [CLAUDE.md](CLAUDE.md) has notes for working on the code.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The cookie pop-up rules in `Resources/Autoconsent` are DuckDuckGo's, under the [Mozilla Public License 2.0](Resources/Autoconsent/LICENSE).

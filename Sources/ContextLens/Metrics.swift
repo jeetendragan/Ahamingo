@@ -8,13 +8,16 @@ import Foundation
 /// - launch: app started (`version`, `model`, `hotkey` registered, `uncleanExit` if the last run didn't quit cleanly)
 /// - crash: the previous run ended without quitting (crash, force quit, or kill), with its start time
 /// - capture: a tap of the shortcut read the screen (`app`, `outcome` card|link|empty|no-ax|card-noword, `ms`, `how`)
-/// - card: one answer finished (`outcome` ok|error|refusal|max_tokens|pause_turn|empty|cancelled, `errorKind`,
+/// - card: one answer finished (`outcome` ok|error|refusal|max_tokens|pause_turn|empty|cancelled|switched, `errorKind`,
 ///   `status`, `model`, `source` tap|underline|stacked|page|follow-up, `kind` entity type from the card,
 ///   `firstSearchMs`, `firstTextMs`, `totalMs`, `searches`, tokens, `cost`, `sources`, `chars`)
 /// - card_closed: a card went away (`lifetimeMs`, `followUps`, `pinned`, `previews`, `answered`)
 /// - highlight: one hold-to-underline pass (`outcome`, `readMs`, `firstTermMs`, `totalMs`, `marks`, `unplaced`,
 ///   `cached`, `ai`, `ocrPlaced`, tokens, `cost`)
 /// - term_open: an underlined term opened a card (`kind`, `via` hover|click)
+/// - edit: one edit of selected text (`outcome` ok|unchanged|error|refusal|max_tokens|empty|cancelled, `preset` id or custom|refine,
+///   `model`, `app`, `firstTextMs`, `totalMs`, `chars`, tokens, `cost`)
+/// - edit_closed: the edit bar went away (`outcome` replaced|copied|cancelled|failed, `app`, `how`)
 /// - preview: a page preview opened (`from` card|pointer)
 final class Metrics: @unchecked Sendable {
     static let shared = Metrics()
@@ -25,8 +28,7 @@ final class Metrics: @unchecked Sendable {
     private var runningFile: URL { directory.appendingPathComponent("running.json") }
 
     private init() {
-        let base = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
-        directory = base.appendingPathComponent("Context Lens/metrics", isDirectory: true)
+        directory = TestRun.folder.appendingPathComponent("metrics", isDirectory: true)
         try? FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
     }
 
@@ -39,6 +41,10 @@ final class Metrics: @unchecked Sendable {
     nonisolated(unsafe) static var paused = false
 
     func record(_ type: String, _ fields: [String: Any] = [:]) {
+        // The interaction log (if it's on) has its own, fuller lines for the ones left out here.
+        if !["card", "card_closed", "edit", "edit_closed", "smart", "preview"].contains(type) {
+            InteractionLog.shared.write("event", fields.merging(["event": type]) { _, new in new })
+        }
         guard enabled, !Self.paused else { return }
         var obj = fields
         obj["type"] = type

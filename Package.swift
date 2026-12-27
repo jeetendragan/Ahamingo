@@ -8,6 +8,11 @@ let package = Package(
         .executableTarget(
             name: "ContextLens",
             path: "Sources/ContextLens"
-        )
+        ),
+        .testTarget(
+            name: "ContextLensTests",
+            dependencies: ["ContextLens"],
+            path: "Tests/ContextLensTests"
+        ),
     ]
 )
