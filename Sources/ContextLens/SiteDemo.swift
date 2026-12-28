@@ -31,6 +31,8 @@ enum SiteDemo {
 
     private struct Scene: View {
         @ObservedObject var stage: Stage
+        /// Offscreen there's no blur, so glass gets a plain ground: what the blur makes of a white page.
+        private static let frosted = Color(white: 0.965)
         private static let previewSize = CGSize(width: 440, height: 560)
 
         var body: some View {
@@ -47,7 +49,9 @@ enum SiteDemo {
                 }
                 if let vm = stage.card {
                     LensView(vm: vm, onClose: {})
-                        .frame(width: 420, height: 540).modifier(CardChrome())
+                        .frame(width: 420, height: 540)
+                        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Self.frosted))
+                        .modifier(CardChrome())
                         .offset(x: stage.cardAt.x, y: stage.cardAt.y)
                         .id(ObjectIdentifier(vm))
                 }
@@ -69,6 +73,9 @@ enum SiteDemo {
                 }
                 if let m = stage.menu {
                     SmartMenuView(vm: m, onClose: {}, onHeight: { _ in }, onHistory: {})
+                        .fixedSize(horizontal: false, vertical: true)
+                        .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Self.frosted))
+                        .modifier(CardChrome())
                         .offset(x: stage.menuAt.x, y: stage.menuAt.y)
                         .id(ObjectIdentifier(m))
                 }
@@ -345,7 +352,7 @@ enum SiteDemo {
         stage.preview = web
         await cam.roll(1.6)
         await cam.move(to: CGPoint(x: 560, y: 420))
-        let far = min(620, web.image.size.height - 540), t0 = Date()
+        let far = min(230, web.image.size.height - 540), t0 = Date()
         while stage.scroll < far {
             let t = min(1, Date().timeIntervalSince(t0) / 2.6)
             stage.scroll = far * t * t * (3 - 2 * t)
