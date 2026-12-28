@@ -13,6 +13,7 @@ struct ContextLensMain {
         FocusCheck.runIfAsked()
         CookieCheck.runIfAsked()
         AskDemo.runIfAsked()
+        SiteDemo.runIfAsked()
         EditDemo.runIfAsked()
         KeyCheck.runIfAsked()
         let app = NSApplication.shared
