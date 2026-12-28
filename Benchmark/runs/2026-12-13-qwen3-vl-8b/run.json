@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-13",
+ "app": "before 1.0",
+ "model": "qwen3-vl:8b",
+ "search": "Web (SearXNG)",
+ "judge": "cli:sonnet",
+ "scores": {
+  "answers": 53,
+  "cases": 53,
+  "right": 87,
+  "facts": 79,
+  "false": 14,
+  "foundNothing": 0,
+  "seconds": 9.2
+ },
+ "leftOut": {},
+ "notes": [
+  "First answer of each case. Recorded afterwards from Benchmark/results."
+ ]
+}

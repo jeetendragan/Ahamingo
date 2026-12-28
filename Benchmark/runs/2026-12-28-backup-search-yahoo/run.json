@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-28",
+ "app": "1.0.1",
+ "model": "gemma4:26b",
+ "search": "Yahoo only",
+ "judge": "gemma4:26b",
+ "scores": {
+  "answers": 147,
+  "cases": 49,
+  "right": 95,
+  "facts": 79,
+  "false": 6,
+  "foundNothing": 0,
+  "seconds": 6.4
+ },
+ "leftOut": {
+  "unknown-slack": "The made-up name Zentrova now belongs to real companies, so 'it couldn't find it' is no longer the right answer.",
+  "pic-chart": "Its search was never collected from Yahoo.",
+  "shimokita-notes": "Its search was never collected from Yahoo."
+ },
+ "notes": [
+  "Fixed search words for every case, so this run and the other backup-search run of 2026-12-28 differ only in what the search returned. Working out the search words isn't in the time.",
+  "Graded by the same local model that wrote the answers.",
+  "The false details were counted by reading claims with numbers, dates and awards, so there may be more.",
+  "The searches were made slowly overnight and saved. The measured 0.8 s a search takes is added to the time.",
+  "False details: an outdated Fed interest rate (3 answers) and a made-up Yelp score (3 answers)."
+ ]
+}

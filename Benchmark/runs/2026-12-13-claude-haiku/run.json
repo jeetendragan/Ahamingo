@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-13",
+ "app": "before 1.0",
+ "model": "Claude Haiku",
+ "search": "Claude's own",
+ "judge": "cli:sonnet",
+ "scores": {
+  "answers": 53,
+  "cases": 53,
+  "right": 89,
+  "facts": 86,
+  "false": 5,
+  "foundNothing": null,
+  "seconds": 17.7
+ },
+ "leftOut": {},
+ "notes": [
+  "First answer of each case. Recorded afterwards from Benchmark/results.",
+  "Asked through the claude command line tool, and its start-up is part of the time, so the time can't be compared."
+ ]
+}

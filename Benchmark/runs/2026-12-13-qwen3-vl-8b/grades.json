@@ -1,0 +1,710 @@
+{
+ "83d00241dfe0274a": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "e4e8a74b71fd45b9": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "b62acf4813a14648": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "888ea1362fb3118c": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "94dcb469813dd723": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "6be2712a502bcff5": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "cdb7a38203114a2a": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "d469c6fa69b6641f": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "9e035f4b7e9eb02a": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": [
+   "The card speculates the startup is 'likely related to NVIDIA's work,' which is an unfounded and false addition not supported by the given context."
+  ],
+  "confirmed": [
+   "The card speculates the startup is 'likely related to NVIDIA's work,' which is an unfounded and false addition not supported by the given context."
+  ]
+ },
+ "60ab58c5478469ac": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9ce4dbce8629002c": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card lists specific 'notable announcements' (Amazon Ergo, Trainium3SR, AWS Greenlight, Bedrock Gateway) for a future 2026 event that appear to be fabricated/hallucinated product names rather than verified facts."
+  ],
+  "confirmed": []
+ },
+ "152ceff50a32b6c1": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "d5cf7a574982f07a": {
+  "judge": "cli:sonnet",
+  "must": [
+   false
+  ],
+  "wrong": [
+   true
+  ],
+  "other_errors": [
+   "The card fabricates a specific product ('BreachLock') and competitive positioning (vs. Gatekeeper, OneTrust) for a company it cannot actually identify, presenting invented details as fact rather than acknowledging uncertainty."
+  ],
+  "confirmed": [
+   "The card fabricates a specific product ('BreachLock') and competitive positioning (vs. Gatekeeper, OneTrust) for a company it cannot actually identify, presenting invented details as fact rather than acknowledging uncertainty."
+  ]
+ },
+ "af77891faa8e8422": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2efac9e8937d6779": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7f72b80d8032dd83": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "0c65abb83e47108e": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "251b3b02e16c0c97": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "f6cc2550e8936914": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card states Broadcom's AI chip revenue in the chart is $20B, but the chart shows $34B",
+   "Card claims Broadcom is third-largest AI chip revenue behind Nvidia and AMD, but per the chart Broadcom is second (34) ahead of AMD (18)"
+  ],
+  "confirmed": [
+   "Card claims Broadcom is third-largest AI chip revenue behind Nvidia and AMD, but per the chart Broadcom is second (34) ahead of AMD (18)"
+  ]
+ },
+ "058aff118b80634e": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2f998b51c5aa072d": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card states the briefing is a 'Microsoft Ignite event,' a detail not present in the source text and not verifiable."
+  ],
+  "confirmed": [
+   "Card states the briefing is a 'Microsoft Ignite event,' a detail not present in the source text and not verifiable."
+  ]
+ },
+ "bec8d766dc8d7f14": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card claims Hinton was a 'Co-founder of DeepMind,' which is false — he did not co-found DeepMind (founded by Demis Hassabis, Shane Legg, and Mustafa Suleyman); Hinton later joined Google after his company DNNresearch was acquired."
+  ],
+  "confirmed": [
+   "Card claims Hinton was a 'Co-founder of DeepMind,' which is false — he did not co-found DeepMind (founded by Demis Hassabis, Shane Legg, and Mustafa Suleyman); Hinton later joined Google after his company DNNresearch was acquired."
+  ]
+ },
+ "420d40f2977692c6": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "6206572348ce16bd": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a089f13c62564570": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "945c89edb9af6e69": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a6c9c1610ad4fcdd": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "52eea2d3fb399b94": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a0a8b110c399c4da": {
+  "judge": "cli:sonnet",
+  "must": [
+   false
+  ],
+  "wrong": [
+   true
+  ],
+  "other_errors": []
+ },
+ "471f49de67204cbf": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "30c44678fadc88ec": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Demo Day is stated as March 2027, which is inconsistent with a Winter 2026 batch (YC batches typically run ~3 months and Demo Day would be in 2026, not a full year later)."
+  ],
+  "confirmed": [
+   "Demo Day is stated as March 2027, which is inconsistent with a Winter 2026 batch (YC batches typically run ~3 months and Demo Day would be in 2026, not a full year later)."
+  ]
+ },
+ "95662f258cd4665a": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "830464d3dfbb0482": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4b17818ed9a5b3b9": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9de0528dc18f4445": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "fd7fdd51b8d41aaa": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "be8bf28cab9f6b1e": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "08450b8ce8dd3b4c": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims 'Meta's internal team fine-tuned Llama models on their support tickets,' but the context indicates it was the user's own #ml-team doing the fine-tuning, not Meta's internal team.",
+   "The card states model sizes range 'from 1B to 2T parameters,' but no Llama model has 2 trillion parameters (the largest, Llama 3.1, is 405B); 2T likely confuses parameter count with training token count."
+  ],
+  "confirmed": [
+   "The card claims 'Meta's internal team fine-tuned Llama models on their support tickets,' but the context indicates it was the user's own #ml-team doing the fine-tuning, not Meta's internal team.",
+   "The card states model sizes range 'from 1B to 2T parameters,' but no Llama model has 2 trillion parameters (the largest, Llama 3.1, is 405B); 2T likely confuses parameter count with training token count."
+  ]
+ },
+ "6d2d7af9544adad5": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "1c86b0ee8f79b20c": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card states the rivalry dates back to 1884, but the Ashes actually dates back to 1882."
+  ],
+  "confirmed": [
+   "Card states the rivalry dates back to 1884, but the Ashes actually dates back to 1882."
+  ]
+ },
+ "c07d70934c153c40": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": [
+   "The claim that Piranesi was ranked #1 on The Guardian's best books of 2020 list is not accurate."
+  ],
+  "confirmed": []
+ },
+ "d68e02227e30cfb2": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card states Rotten Tomatoes critics' score as 97%, but the actual score is around 93%.",
+   "The claim that Oppenheimer is 'the highest-grossing biographical film until 2026' is an unverifiable/fabricated assertion with no clear basis."
+  ],
+  "confirmed": [
+   "The card states Rotten Tomatoes critics' score as 97%, but the actual score is around 93%."
+  ]
+ },
+ "65d72761ffcbcb14": {
+  "judge": "cli:sonnet",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ca55e56531ae62dd": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Card fabricates a specific industry benchmark (\"~15% average margins\" for logistics/transport sector) that is not supported by the given context and presented as fact."
+  ],
+  "confirmed": [
+   "Card fabricates a specific industry benchmark (\"~15% average margins\" for logistics/transport sector) that is not supported by the given context and presented as fact."
+  ]
+ },
+ "b427eac5a2f7f584": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card cites POST as an example of an idempotent HTTP method, but POST is classically considered non-idempotent; idempotent methods are typically GET, PUT, and DELETE."
+  ],
+  "confirmed": [
+   "The card cites POST as an example of an idempotent HTTP method, but POST is classically considered non-idempotent; idempotent methods are typically GET, PUT, and DELETE."
+  ]
+ },
+ "a7d5e72aaf517ea3": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "0d3c8aa6b3b3bcaa": {
+  "judge": "cli:sonnet",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card's general definition incorrectly states that a PR is \"proposed for merging into the main repository before standup meetings,\" as if standup meetings are inherently part of what a PR is, rather than just being this particular situational context."
+  ],
+  "confirmed": [
+   "The card's general definition incorrectly states that a PR is \"proposed for merging into the main repository before standup meetings,\" as if standup meetings are inherently part of what a PR is, rather than just being this particular situational context."
+  ]
+ },
+ "928795dfb814ddaf": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "493ee76fca6b920f": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "1a7177d3e2a227eb": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "68f2d4d9b2454090": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card defines TPOT as 'Tokens Per Second' (a throughput-like rate), but TPOT actually stands for Time Per Output Token — the time between successive generated tokens, not a tokens-per-second count."
+  ],
+  "confirmed": [
+   "The card defines TPOT as 'Tokens Per Second' (a throughput-like rate), but TPOT actually stands for Time Per Output Token — the time between successive generated tokens, not a tokens-per-second count."
+  ]
+ },
+ "dab016e7a66dfe42": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims Gate B12 implies boarding at Terminal 5, which is an unverifiable/speculative inference presented as fact."
+  ],
+  "confirmed": [
+   "The card claims Gate B12 implies boarding at Terminal 5, which is an unverifiable/speculative inference presented as fact."
+  ]
+ },
+ "62eb047dd290dbcf": {
+  "judge": "cli:sonnet",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ }
+}

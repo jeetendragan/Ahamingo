@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-27",
+ "app": "1.0.1",
+ "model": "gemma4:26b",
+ "search": "Wikipedia only",
+ "judge": "gemma4:26b",
+ "scores": {
+  "answers": 147,
+  "cases": 49,
+  "right": 94,
+  "facts": 82,
+  "false": 4,
+  "foundNothing": 8,
+  "seconds": 6.6
+ },
+ "leftOut": {
+  "unknown-slack": "The made-up name Zentrova now belongs to real companies, so 'it couldn't find it' is no longer the right answer.",
+  "pic-chart": "Its search was never collected from Yahoo.",
+  "shimokita-notes": "Its search was never collected from Yahoo."
+ },
+ "notes": [
+  "Fixed search words for every case, so this run and the other backup-search run of 2026-12-28 differ only in what the search returned. Working out the search words isn't in the time.",
+  "Graded by the same local model that wrote the answers.",
+  "The false details were counted by reading claims with numbers, dates and awards, so there may be more.",
+  "False details: a made-up address and ratings for a restaurant it found nothing about (2 answers), and book ratings from nowhere (2 answers)."
+ ]
+}

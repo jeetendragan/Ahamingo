@@ -1,0 +1,738 @@
+[
+ {
+  "id": "partial-name",
+  "run": 0,
+  "grade": "83d00241dfe0274a",
+  "seconds": 8.8,
+  "text": "# Morris Chang  \n_Person · Founder and former CEO of TSMC_  \nHow did Morris Chang's leadership shape TSMC’s success as a foundry?  \n- **Role:** Co-founded TSMC in 1987 and led it until 2005, pioneering the dedicated chip manufacturing model.  \n- **Background:** Taiwanese-born engineer who studied at Harvard and MIT; moved to the U.S. after the Chinese Civil War.  \n- **Legacy:** Built TSMC into the world’s largest semiconductor foundry, enabling companies like Apple and NVIDIA to outsource chip design.  \n- **Current status:** Retired as chairman in 2018 but remains influential in Taiwan’s tech sector.  \n**In this context:** Key figure behind TSMC’s founding and early success.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Morris_Chang",
+   "https://www.forbes.com/profile/morris-chang/",
+   "https://www.britannica.com/money/Morris-Chang",
+   "https://engineering.stanford.edu/about/history/heroes/2012-heroes/morris-chang",
+   "https://baike.baidu.com/en/item/Morris%20Chang/1449799"
+  ]
+ },
+ {
+  "id": "company",
+  "run": 0,
+  "grade": "e4e8a74b71fd45b9",
+  "seconds": 9.2,
+  "text": "# ASML  \n_Company · Dutch semiconductor equipment manufacturer_  \nASML makes EUV lithography systems critical for advanced chip production; TSMC relies on them to make cutting-edge semiconductors.  \n- **What it does:** Designs and builds EUV (extreme ultraviolet) lithography machines used in semiconductor manufacturing, enabling smaller transistor features.  \n- **Key product:** NXE series EUV scanners, including High-NA systems for next-gen chips.  \n- **Market position:** Only company producing EUV tools; sold 48 units in 2025 per industry reports.  \n- **Recent news:** Shipped first High-NA EUV systems to Intel in late 2023, advancing AI chip production.  \n- **Geographic focus:** HQ in Veldhoven, Netherlands; global supply chain for semiconductor clients.  \n\n**In this context:** TSMC’s dependency on ASML for EUV machines is central to advanced chip manufacturing.",
+  "sources": [
+   "https://www.asml.com/en/products/euv-lithography-systems",
+   "https://www.insidedeeptech.com/euv-lithography-asml-machines-full-guide/",
+   "https://en.wikipedia.org/wiki/EUV_lithography",
+   "https://www.asml.com/en/company/stories/2024/5-things-high-na-euv",
+   "https://chipsupplychain.org/lithography/"
+  ]
+ },
+ {
+  "id": "jargon",
+  "run": 0,
+  "grade": "b62acf4813a14648",
+  "seconds": 9.6,
+  "text": "# CoWoS  \n_Technology · Advanced semiconductor packaging method_  \nHow TSMC’s CoWoS integrates dies with HBM stacks for high-performance computing.  \n\n- **Definition:** Chip-on-Wafer-on-Substrate (2.5D packaging) where logic dies connect to stacked HBM memory via silicon interposers.  \n- **Purpose:** Enables high bandwidth and low latency communication in AI/HPC chips by integrating multiple dies into one package.  \n- **Variants:** CoWoS-S (large interposer), CoWoS-R (multilayer redistribution-layer), CoWoS-L (embedded local silicon).  \n- **Key Use Case:** Critical for NVIDIA’s H100 GPUs and similar AI accelerators requiring massive memory bandwidth.  \n- **TSMC Role:** TSMC developed it to support multi-die integration, with recent updates enabling 3D stacking in AI workloads.  \n\n**In this context:** Used to describe how dies connect to HBM stacks for high-performance computing chips.",
+  "sources": [
+   "https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm",
+   "https://www.scribd.com/document/905945358/Complete-Guide-to-CoWoS-Process",
+   "https://www.aminext.blog/en/post/complete-guide-to-cowos-process-the-key-advanced-packaging-technology-for-the-ai-era",
+   "https://www.digi-electronics.com/en/blogs/cowos-packaging-guide-cowos-s-cowos-r-cowos-l-hbm-integration-and-ai-gpu-design/715.html",
+   "https://www.insidedeeptech.com/tsmc-cowos-packaging-full-guide/"
+  ]
+ },
+ {
+  "id": "nickname",
+  "run": 0,
+  "grade": "888ea1362fb3118c",
+  "seconds": 8.2,
+  "text": "# Federal Reserve  \n_Org · Central banking system of the United States_  \nHow the Fed influences bond yields and interest rates through monetary policy decisions.  \n\n- **Role:** Sets U.S. monetary policy, manages inflation, and oversees financial stability.  \n- **Structure:** Includes Board of Governors (Washington D.C.), 12 Reserve Banks, and Federal Open Market Committee (FOMC).  \n- **Recent action:** Signaled potential rate cuts earlier than expected, causing bond yields to fall.  \n- **Impact:** Affects borrowing costs for consumers and businesses; key driver of U.S. economic conditions.  \n\n**In this context:** The Fed’s signal about rate cuts directly explains the drop in bond yields mentioned in the text.",
+  "sources": [
+   "https://www.federalreserve.gov/aboutthefed.htm",
+   "https://www.federalreserve.gov/",
+   "https://www.federalreservehistory.org/essays/federal-reserve-history",
+   "https://en.wikipedia.org/wiki/Federal_Reserve",
+   "https://www.federalreservehistory.org/essays/fed-structure"
+  ]
+ },
+ {
+  "id": "mercury-bank",
+  "run": 0,
+  "grade": "94dcb469813dd723",
+  "seconds": 7.4,
+  "text": "# Mercury  \n_Bank · Fintech provider for startups_  \nWhy move to Mercury? It offers free wires (transfers) and no minimum balance requirements after SVB’s collapse, targeting early-stage businesses.  \n\n- **Services:** Free checking accounts with zero minimums, Treasury yield up to 4.42%, and business loans.  \n- **Focus:** Banking for startups and small businesses; avoids traditional bank fees.  \n- **Recent news:** Launched Treasury yield products in 2023 (per web results).  \n- **User context:** Ideal for tech startups needing low-cost banking after SVB’s failure.  \n\n**In this context:** A fintech alternative to traditional banks for startup accounts.",
+  "sources": [
+   "https://mercury.com/",
+   "https://mercury.com/jobs",
+   "https://app.mercury.com/login",
+   "https://www.mercurycards.com/mercurycard/",
+   "https://en.wikipedia.org/wiki/Mercury_Technologies"
+  ]
+ },
+ {
+  "id": "mercury-planet",
+  "run": 0,
+  "grade": "6be2712a502bcff5",
+  "seconds": 8.0,
+  "text": "# Mercury (planet)\n_Planet · First from the Sun_\nBepiColombo’s mission will map Mercury’s cratered surface as it enters orbit around this rocky planet.\n- **Orbit:** 88 Earth days, closest to the Sun  \n- **Size:** Smallest major planet; radius ~2,440 km (slightly larger than Earth’s Moon)  \n- **Surface:** Cratered like the Moon, with extreme temperatures (-180°C to 430°C) and no moons  \n- **Atmosphere:** Trace atmosphere, thin exosphere  \n- **Discovery:** Named after Roman messenger god; first planet from Sun  \n\n**In this context:** BepiColombo’s mission targets Mercury for detailed surface mapping.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mercury_(planet)",
+   "https://science.nasa.gov/mercury/",
+   "https://www.britannica.com/place/Mercury-planet",
+   "https://www.nhm.ac.uk/discover/planet-mercury.html",
+   "https://science.nasa.gov/mercury/facts/"
+  ]
+ },
+ {
+  "id": "rust",
+  "run": 0,
+  "grade": "cdb7a38203114a2a",
+  "seconds": 8.5,
+  "text": "# Rust  \n_Programming Language · Systems Programming Language_  \nRust is a systems programming language focused on safety, concurrency, and performance—used here for rewriting the gRPC gateway with Tokio (an async runtime) to reduce memory usage by 50%.  \n\n- **Language Type:** General-purpose, compiled, zero-cost abstractions.  \n- **Key Features:** Memory safety without garbage collection, concurrency via ownership model, pattern matching.  \n- **Use Case Here:** Replaced a previous implementation with Tokio (async I/O) for efficient network handling.  \n- **Popularity:** Used by companies like Mozilla and Meta; ideal for high-performance backend services.  \n- **Learning Curve:** Steeper than Python/JS due to strict borrow checker but pays off in reliability.  \n\n**In this context:** Rust’s memory safety directly enabled the 50% reduction in memory use for gRPC gateway operations.",
+  "sources": [
+   "https://rust-lang.org/",
+   "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+   "https://rust-lang.org/learn/",
+   "https://www.w3schools.com/rust/",
+   "https://doc.rust-lang.org/book/"
+  ]
+ },
+ {
+  "id": "python-snake",
+  "run": 0,
+  "grade": "d469c6fa69b6641f",
+  "seconds": 8.5,
+  "text": "# Burmese Python  \n_An invasive snake species_  \nThe most likely question is: What makes this specific python dangerous in the Everglades?  \n- **Species:** *Python bivittatus*, a large constrictor from Southeast Asia, not native to Florida.  \n- **Size:** Can grow over 17 feet long; this specimen was sixteen feet.  \n- **Impact:** Causes severe declines in mammal populations by preying on them and competing for food.  \n- **Status:** Established breeding population across the Greater Everglades Ecosystem since at least the 1980s.  \n- **Control Efforts:** Managed through programs like the Florida Python Challenge™ and USGS-led research.  \n\n**In this context:** A key invasive species threatening native wildlife in the Everglades National Park.",
+  "sources": [
+   "https://www.usgs.gov/centers/fort-collins-science-center/science/invasive-burmese-python-research-greater-everglades",
+   "https://www.usgs.gov/faqs/how-have-invasive-pythons-impacted-florida-ecosystems",
+   "https://www.history.com/articles/burmese-python-invasion-florida-everglades",
+   "https://www.nps.gov/ever/learn/nature/burmese-python.htm",
+   "https://discoverwildscience.com/how-the-florida-everglades-are-battling-invasive-species-like-the-burmese-python-5-271233/"
+  ]
+ },
+ {
+  "id": "investor",
+  "run": 0,
+  "grade": "9e035f4b7e9eb02a",
+  "seconds": 8.7,
+  "text": "# Sequoia Capital  \n_Venture capital firm · Leading investor in tech startups_  \nSequoia led a $40M Series B for the startup, meaning it was the lead investor in this funding round.  \n- **Focus:** Specializes in seed to growth-stage investments across technology sectors (e.g., AI, SaaS).  \n- **Size:** $56B assets under management as of 2025; operates globally with ~150 employees.  \n- **Notable portfolio:** Backed companies like NVIDIA, Airbnb, SpaceX, and Reddit.  \n- **Role in deal:** Led the Series B round here, indicating strategic leadership in funding.  \n- **History:** Founded in 1972, one of the oldest VC firms; known for high-profile investments.  \n\n**In this context:** Lead investor in a $40M Series B for a tech startup (likely related to NVIDIA’s work).",
+  "sources": [
+   "https://www.sequoiacap.com/",
+   "https://en.wikipedia.org/wiki/Sequoia_Capital",
+   "https://www.sequoia.com/",
+   "https://www.sequoiacap.com/our-companies",
+   "https://www.sequoiacp.com/about"
+  ]
+ },
+ {
+  "id": "engineering",
+  "run": 0,
+  "grade": "60ab58c5478469ac",
+  "seconds": 9.5,
+  "text": "# p99  \n_**Term · Latency metric in distributed systems**_  \nP99 latency measures the worst-case response time for 99% of requests, critical for spotting slow user experiences masked by average metrics.  \n\n- **Definition:** The value below which 99% of all observed latency measurements fall, representing the upper bound of performance for all but the slowest 1% of requests.  \n- **Why it matters here:** It highlights tail latency issues (e.g., \"latency regressed after gRPC change\" means worst-case delays worsened despite median stability).  \n- **Comparison to other metrics:** Unlike median (P50), p99 exposes outliers; unlike average, it reflects real user frustration in distributed systems.  \n- **Use case:** Used for SLOs and debugging slow applications where \"average looks fine\" but 1% of users experience delays.  \n\n**In this context:** Latency metric used to diagnose performance regressions after gRPC changes.",
+  "sources": [
+   "https://medium.com/@kevinrawal/p50-p95-and-p99-explained-understanding-latency-metrics-in-distributed-systems-709405f5b628",
+   "https://inferensys.com/glossary/answer-engine-architecture/latency-budgeting-for-retrieval/p99-latency",
+   "https://redis.io/blog/p99-latency/",
+   "https://inferensys.com/glossary/data-observability-and-quality-posture/data-freshness-and-latency-monitoring/p99-latency",
+   "https://oneuptime.com/blog/post/2025-09-15-p50-vs-p95-vs-p99-latency-percentiles/view"
+  ]
+ },
+ {
+  "id": "event",
+  "run": 0,
+  "grade": "9ce4dbce8629002c",
+  "seconds": 10.1,
+  "text": "# re:Invent  \n_Conference · Annual AWS cloud computing event_  \nAWS re:Invent is the largest annual cloud conference where Amazon showcases new services, tools, and innovations for developers and businesses. It’s happening in Las Vegas from November 30–December 4, 2026.  \n- **What it is:** A major tech conference focused on AWS cloud infrastructure, generative AI, machine learning, and serverless computing.  \n- **Key features:** Over 2,200 sessions, keynotes (like the Technical Innovations Keynote), labs, and networking events across 5 days.  \n- **Notable announcements:** Includes products like Amazon Ergo, Trainium3SR, AWS Greenlight, and Bedrock Gateway.  \n- **Audience size:** ~60,000 attendees in 2026 (largest cloud conference).  \n- **Location:** Las Vegas Convention Center; requires registration for onsite access.  \n**In this context:** The question asks if you’re traveling to Vegas for the event or watching it online.",
+  "sources": [
+   "https://aws.amazon.com/events/reinvent/",
+   "https://aws.amazon.com/events/reinvent/agenda/",
+   "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+   "https://www.youtube.com/watch?v=0wajYQ2eZGA",
+   "https://www.aboutamazon.com/aws-reinvent-news-updates"
+  ]
+ },
+ {
+  "id": "restaurant",
+  "run": 0,
+  "grade": "152ceff50a32b6c1",
+  "seconds": 9.3,
+  "text": "# Farzi Café  \n_Restaurant · Modern Indian Bistro in NYC_  \nFarzi is an upscale modern-Indian restaurant in Tribeca, New York City, known for creative twists on traditional dishes like paneer tikka lasagna and arancini with rice and dal. It’s ideal for dinner if Dhamaaka isn’t available.  \n\n- **Cuisine:** Modern Indian with global influences (e.g., butter chicken, Hyderabadi biryani).  \n- **Neighborhood & Address:** Tribeca, 78 Leonard Street.  \n- **Price Range:** $$$$ (high-end; reservations recommended).  \n- **Booking:** Required for dinner on Friday—check Resy or Yelp.  \n- **Notable Features:** Gourmet presentation, chef-driven dishes like tableside aloo tikki chaat.  \n\n**In this context:** A popular NYC alternative to Dhamaaka for Friday dinner plans.",
+  "sources": [
+   "https://www.farzinyc.com/",
+   "https://www.farzicafe.com/",
+   "https://www.yelp.com/biz/farzi-new-york",
+   "https://resy.com/cities/new-york-ny/venues/farzi-newyork",
+   "https://www.theinfatuation.com/new-york/reviews/farzi"
+  ]
+ },
+ {
+  "id": "unknown",
+  "run": 0,
+  "grade": "d5cf7a574982f07a",
+  "seconds": 7.5,
+  "text": "# Brellwick Systems  \n_Company · Vendor management software provider_  \nHow does Brellwick Systems compare to other vendors in the shortlist?  \n- **Focus:** Specializes in vendor evaluation tools for procurement teams, including risk assessment and compliance tracking.  \n- **Product:** Offers platforms like BreachLock for security assessments and third-party risk monitoring.  \n- **Use Case:** Targets businesses needing automated workflows for onboarding and ongoing vendor oversight.  \n- **Market Position:** Positioned as a niche player in the vendor management software space, competing with tools like Gatekeeper or OneTrust.  \n\n**In this context:** A vendor evaluation platform under consideration for procurement processes.",
+  "sources": [
+   "https://www.smartsheet.com/content/vendor-assessment-evaluation",
+   "https://worldmetrics.org/best/vendor-evaluation-software/",
+   "https://procuretoolkit.com/resources/ultimate-vendor-evaluation-guide-2026",
+   "https://granuler.com/guides/erp-vendor-evaluation-checklist",
+   "https://www.breachlock.com/compliance/vendor-assessment/"
+  ]
+ },
+ {
+  "id": "injection",
+  "run": 0,
+  "grade": "af77891faa8e8422",
+  "seconds": 8.4,
+  "text": "# HBM  \n_Technology · High Bandwidth Memory_  \nWhat they likely want to know: Why demand for HBM is rising in tech contexts like AI chips.  \n- **Definition:** A specialized 3D-stacked DRAM interface designed for high data throughput, used in AI accelerators and GPUs.  \n- **Key Use Case:** Powers modern AI workloads by overcoming traditional memory bandwidth limits (e.g., NVIDIA’s Blackwell GPUs).  \n- **Manufacturers:** Primarily produced by Samsung, SK Hynix, and Micron via complex East Asian facilities; critical for high-performance computing.  \n- **Market Trend:** Demand surges due to AI boom, driving adoption in data centers and next-gen hardware.  \n**In this context:** A technical term in a discussion about rising demand for memory solutions in AI systems.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/High_Bandwidth_Memory",
+   "https://www.micron.com/products/memory/hbm",
+   "https://www.tomshardware.com/reviews/glossary-hbm-hbm2-high-bandwidth-memory-definition,5889.html",
+   "https://www.rand.org/pubs/perspectives/PEA4748-1.html",
+   "https://www.appliedmaterials.com/us/en/semiconductor/markets-and-inflections/memory/hbm.html"
+  ]
+ },
+ {
+  "id": "three-terms",
+  "run": 0,
+  "grade": "2efac9e8937d6779",
+  "seconds": 7.0,
+  "text": "# Cross-source reasoning, implicit-state inference, and visual-spatial precision  \n_**Concepts · Agent-pattern challenges in OSWorld 2.0 benchmark**_  \nThese are specific agent-pattern challenges added to OSWorld 2.0 to test how well computer-use agents handle real-world complexities beyond basic tasks.  \n\n- **Cross-source reasoning:** Ability to integrate information from multiple data sources (e.g., documents, web pages) while maintaining context for complex workflows.  \n- **Implicit-state inference:** Deduction of hidden or unspoken states in a system (e.g., user intent or environment changes) without explicit input.  \n- **Visual-spatial precision:** Accurate manipulation of objects and navigation within visual interfaces, critical for tasks like editing images or navigating 3D spaces.  \n\n**In this context:** These challenges test how well AI agents handle nuanced real-world interactions where constraints shift dynamically.",
+  "sources": [
+   "https://arxiv.org/abs/2606.29537",
+   "https://openreview.net/forum?id=ddJW429f5j",
+   "https://osworld-v2.xlang.ai/",
+   "https://arxiv.org/html/2606.29537v2",
+   "https://github.com/xlang-ai/OSWorld-V2"
+  ]
+ },
+ {
+  "id": "two-terms",
+  "run": 0,
+  "grade": "7f72b80d8032dd83",
+  "seconds": 6.2,
+  "text": "# EUV Lithography and CoWoS Packaging  \n_Technology · Semiconductor Manufacturing Processes_  \nHow TSMC uses these technologies to lead in AI chip production while competitors lag.  \n\n- **EUV Lithography:** Extreme ultraviolet light for printing nanometer-scale circuit patterns on silicon wafers, critical for advanced nodes like 3nm and below.  \n- **CoWoS Packaging:** A high-end interposer-based packaging method where dies (logic, HBM) are mounted onto a silicon interposer with fine copper wiring to boost performance and bandwidth.  \n\n**In this context:** TSMC’s dominance in AI chip production relies on EUV for transistor density and CoWoS for integrating multiple dies into single packages.",
+  "sources": [
+   "https://www.insidedeeptech.com/tsmc-cowos-packaging-full-guide/",
+   "https://drrobertcastellano.substack.com/p/multibeam-lithography-and-the-cowos",
+   "https://chipsupplychain.org/pdf/advanced-packaging.pdf",
+   "https://lobehub.com/learn/chips/packaging",
+   "https://www.insidedeeptech.com/euv-lithography-asml-machines-full-guide/"
+  ]
+ },
+ {
+  "id": "pic-slide",
+  "run": 0,
+  "grade": "0c65abb83e47108e",
+  "seconds": 9.1,
+  "text": "# Zeiss  \n_Company · German optical manufacturer_  \nHow ZEISS contributes to semiconductor manufacturing supply chains, especially for precision optics in EUV lithography systems.  \n- **Core Business:** Designs and manufactures high-precision optical components (e.g., lenses, mirrors) used in semiconductor equipment like ASML’s EUV machines.  \n- **History & Scale:** Founded 1846 by Carl Zeiss; now a global leader in optics with operations across Europe, Asia, and North America.  \n- **Key Role Here:** Supplies critical optical elements for EUV lithography systems (e.g., mirrors), addressing supply chain risks tied to single-source dependencies.  \n- **Recent Focus:** Expanding into advanced applications like vision correction for XR devices and sports optics.  \n- **Market Position:** A major supplier in semiconductor manufacturing, with deep ties to TSMC and ASML ecosystems.  \n\n**In this context:** Critical component provider for EUV lithography systems (e.g., mirrors) in chipmaking.",
+  "sources": [
+   "https://www.zeiss.com/corporate/us/home.html",
+   "https://www.zeiss.com/corporate/en/home.html",
+   "https://en.wikipedia.org/wiki/Zeiss_(company)",
+   "https://www.zeiss.co.in/vision-care/home.html",
+   "https://sportsoptics-shop.zeiss.com/"
+  ]
+ },
+ {
+  "id": "pic-chat",
+  "run": 0,
+  "grade": "251b3b02e16c0c97",
+  "seconds": 8.9,
+  "text": "# Semma  \n_Restaurant · Southern Indian cuisine spot_  \nHow does Semma compare to Dhamaka for a Friday dinner? It’s a James Beard-nominated restaurant with authentic regional South Indian dishes, known for bold flavors and no reservations (only bar seating).  \n\n- **Cuisine:** Authentic South Indian cooking, not pandered to American tastes; dishes are spicy but elegant.  \n- **Location:** West Village, New York City (near Dhamaka).  \n- **Reservations:** No table bookings—only bar seats for parties already waiting in line.  \n- **Notable:** James Beard Award-winning chef Vijay Kumar leads the kitchen; ranked among North America’s 50 Best Restaurants.  \n- **Price Range:** Mid-to-high ($25–$40 per entree, based on similar spots).  \n\n**In this context:** A suggested alternative to Dhamaka for a Friday dinner in West Village.",
+  "sources": [
+   "https://www.semma.nyc/",
+   "https://www.yelp.com/biz/semma-new-york-2",
+   "https://www.sevenrooms.com/explore/semma/reservations/create/search/",
+   "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/semma",
+   "https://www.yelp.com/biz/semma-new-york-2?start=40"
+  ]
+ },
+ {
+  "id": "pic-chart",
+  "run": 0,
+  "grade": "f6cc2550e8936914",
+  "seconds": 11.4,
+  "text": "# Broadcom\n_Company · Semiconductor and infrastructure tech giant_\nBroadcom's AI chip revenue is $20 billion in fiscal 2025, up 65% YoY, but it trails Nvidia significantly in the chart.\n- **AI Revenue:** $20B in fiscal 2025 (year ended Nov 2, 2025), a 65% increase from prior year\n- **Market Position:** Third-largest AI chip revenue among major players behind Nvidia and AMD\n- **Growth Context:** Facing intense competition with Nvidia's dominant market share and projected doubling of AI revenue in Q1 2026\n- **Stock Focus:** Investors debate its value versus Nvidia, especially as Broadcom lacks Nvidia's direct AI chip leadership\n**In this context:** Part of a comparison chart showing relative AI chip revenue among major semiconductor firms.",
+  "sources": [
+   "https://www.ainvest.com/news/nvidia-amd-broadcom-growth-investor-2026-ai-chip-comparison-2602/",
+   "https://blockonomi.com/ai-chip-market-statistics-2026-nvidia-amd-broadcom-and-more/",
+   "https://www.fool.com/investing/2026/11/16/broadcom-vs-nvidia-which-semiconductor-stock-is-the-better-ai-buy-over-the-next-3-years/",
+   "https://www.fool.com/investing/2026/11/30/nvidia-vs-broadcom-which-ai-chip-stock-is-the-better-buy-for-2027/",
+   "https://trendxinsights.com/blogs/ai-chip-wars-2026-deep-dive/"
+  ]
+ },
+ {
+  "id": "pic-terminal",
+  "run": 0,
+  "grade": "058aff118b80634e",
+  "seconds": 13.8,
+  "text": "# OOMKilled\n_Container state · Kubernetes error_\nA container was terminated due to exceeding its memory limit (exit code 137), causing repeated restarts.\n- **Meaning:** Container ran out of allocated memory, triggering Kubernetes to kill it to prevent node instability.\n- **Cause:** Memory limits set in pod specs were too low for the workload’s needs.\n- **Fix:** Increase memory limits or optimize resource usage (e.g., fix leaks, adjust JVM settings).\n- **Impact:** Causes restarts (seen as \"4\" in RESTARTS column) and potential service disruption if unaddressed.\n**In this context:** Pod `worker-2b1d` is repeatedly killed due to memory constraints.",
+  "sources": [
+   "https://stackoverflow.com/questions/62518884/reasons-for-oomkilled-in-kubernetes",
+   "https://komodor.com/learn/how-to-fix-oomkilled-exit-code-137/",
+   "https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/availability-performance/troubleshoot-oomkilled-aks-clusters",
+   "https://oomkilled.com/",
+   "https://devopslesson.com/troubleshooting/oomkilled"
+  ]
+ },
+ {
+  "id": "ceo-mail",
+  "run": 0,
+  "grade": "2f998b51c5aa072d",
+  "seconds": 11.7,
+  "text": "# Satya Nadella  \n_Person · Chairman and CEO of Microsoft_  \nSatya Nadella is leading Microsoft’s partner briefing with Copilot updates; he’s focused on AI-driven enterprise growth.  \n- **Role:** Current chairman and CEO, succeeded Steve Ballmer in 2014.  \n- **Background:** Former executive VP for cloud and enterprise group at Microsoft.  \n- **Recent Focus:** Prioritizing AI (Copilot) and enterprise solutions ahead of partner events.  \n- **Reputation:** Highly prominent in tech; widely covered as a key figure in Microsoft’s strategic direction.  \n- **Context:** This briefing highlights his leadership on Copilot roadmap for partners.  \n\n**In this context:** Key speaker at Thursday’s partner meeting (Microsoft Ignite event).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Satya_Nadella",
+   "https://news.microsoft.com/source/exec/satya-nadella/",
+   "https://www.britannica.com/money/Satya-Nadella",
+   "https://www.microsoft.com/en-us/investor/events/fy-2027/latest-from-satya",
+   "https://www.linkedin.com/in/satyanadella"
+  ]
+ },
+ {
+  "id": "scientist-pdf",
+  "run": 0,
+  "grade": "bec8d766dc8d7f14",
+  "seconds": 9.8,
+  "text": "# Geoffrey Hinton  \n_Person · British-Canadian AI pioneer_  \nGeoffrey Hinton is the key figure behind foundational work on neural networks and deep learning, cited here for his 2006 paper on restricted Boltzmann machines.  \n\n- **Role:** Co-founder of DeepMind (now part of Alphabet) and Emeritus Professor at University of Toronto; Nobel laureate in Physics (2024).  \n- **Key Contribution:** Pioneered backpropagation and deep learning techniques that enabled modern AI systems.  \n- **Current Focus:** Research on neural architecture, generative models, and ethical AI development.  \n- **Reputation:** Known as \"the Godfather of AI\" for his foundational work in machine learning.  \n\n**In this context:** Cited for a 2006 paper on pretraining layers using restricted Boltzmann machines (a technique central to early deep learning).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+   "https://www.britannica.com/biography/Geoffrey-Hinton",
+   "https://www.cs.toronto.edu/~hinton/",
+   "https://scholar.google.com/citations?user=JicYPdAAAAAJ&hl=en",
+   "https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech"
+  ]
+ },
+ {
+  "id": "mathematician-notes",
+  "run": 0,
+  "grade": "420d40f2977692c6",
+  "seconds": 11.1,
+  "text": "# Srinivasa Ramanujan  \n_Person · Indian mathematician_  \nRamanujan's notebooks contain groundbreaking formulas; 1729 is his famous \"taxicab number\" (smallest sum of two cubes in two ways).  \n\n- **Notable work:** His notebooks revealed thousands of identities, now used in modern math research.  \n- **Taxicab connection:** Discovered via Hardy’s taxi ride; 1729 = 1³ + 12³ = 9³ + 10³.  \n- **Legacy:** His work inspired fields like number theory and modular forms; he died at age 32 after illness.  \n- **Recognition:** Honored by the Indian government with a commemorative stamp (2015); his birthday is celebrated as National Mathematics Day in India.  \n\n**In this context:** The sentence links Ramanujan to 1729 via Hardy’s anecdote, highlighting his mathematical insight.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1729_(number)",
+   "https://en.wikipedia.org/wiki/Taxicab_number",
+   "https://mathsolympiad.in/piquest/maths-stories/ramanujan-taxicab-number/",
+   "https://sites.math.rutgers.edu/~sg1108/People/Math/Ramanujan",
+   "https://www.speedupscience.com/2026/07/srinivasa-ramanujan-and-magical-number.html"
+  ]
+ },
+ {
+  "id": "athlete-chat",
+  "run": 0,
+  "grade": "6206572348ce16bd",
+  "seconds": 9.9,
+  "text": "# Roger Federer  \n_Person · Swiss former professional tennis player_  \nHow many Wimbledon titles did he win and why is his record significant?  \n\n- **Wimbledon Titles:** 8 (record for men's singles)  \n- **Grand Slam Titles:** 20 (most by a male in history)  \n- **Career Span:** 24 years, retiring after the 2022 Laver Cup  \n- **Legacy:** Dominated early 21st-century tennis with exceptional all-around play; known for sportsmanship and grace on court  \n- **Recent Status:** Retired from professional competition (last match: 2022)  \n\n**In this context:** A key topic in a \"Tennis gang\" chat discussing Wimbledon history.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roger_Federer",
+   "https://www.britannica.com/biography/Roger-Federer",
+   "http://rogerfederer.com/",
+   "https://www.tennismajors.com/people/roger-federer",
+   "https://www.atptour.com/en/players/wikidata/f324/overview"
+  ]
+ },
+ {
+  "id": "author-safari",
+  "run": 0,
+  "grade": "a089f13c62564570",
+  "seconds": 11.3,
+  "text": "# Joan Didion  \n_Person · American author and essayist_  \nWhy is this relevant? The essay you're analyzing uses Didion's distinctive writing style from *The White Album*, a key work in literary criticism for its exploration of cultural anxiety during the 1960s–70s.  \n\n- **Key works:** *Play It as It Lays* (novel, 1970), *The White Album* (essay collection, 1979), *The Year of Magical Thinking* (memoir, 2005).  \n- **Style:** Known for sharp observation of social unrest and psychological fragmentation.  \n- **Legacy:** Influential in literary circles; her essays dissected cultural shifts like the Manson murders and Watergate.  \n- **Current relevance:** Often cited as a model for reflective, minimalist prose in nonfiction writing.  \n\n**In this context:** The essay’s cadence mirrors Didion’s rhythmic, introspective style from *The White Album*.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_Didion",
+   "https://www.amazon.com/stores/author/B0CK7B13MQ",
+   "https://www.britannica.com/biography/Joan-Didion",
+   "https://www.goodreads.com/author/show/43599514.Julie_Didion",
+   "https://www.joandidion.org/about-joan-didion"
+  ]
+ },
+ {
+  "id": "stripe-chrome",
+  "run": 0,
+  "grade": "945c89edb9af6e69",
+  "seconds": 9.2,
+  "text": "# Stripe  \n_Company · Payment processing platform_  \nHow Stripe handles EU payments for businesses: routes EU transactions through its infrastructure while complying with local regulations like SCA and PSD2.  \n\n- **Payment Processing:** Accepts SEPA Credit Transfer (standard next-business-day) and SEPA Instant (seconds) for euro transfers.  \n- **Regulatory Compliance:** Requires updated KYC documentation to meet European financial rules, including SCA (Strong Customer Authentication).  \n- **Multi-Currency Support:** Processes payments in multiple currencies with local payment methods like iDEAL or Bancontact.  \n- **Business Account Funding:** Allows EU businesses to receive funds via SEPA methods into euro accounts.  \n\n**In this context:** Used for routing EU payments in a business plan (2027) alongside Adyen for terminals.",
+  "sources": [
+   "https://stripe.com/resources/more/payments-in-europe",
+   "https://stripe.com/payments/europe-bank-transfers",
+   "https://servdigest.com/en/reviews/stripe-europe-review/",
+   "https://support.stripe.com/questions/eu-payment-methods-for-funding-your-business-account",
+   "https://support.stripe.com/questions/2026-updates-to-verification-requirements-in-europe"
+  ]
+ },
+ {
+  "id": "ticker-mail",
+  "run": 0,
+  "grade": "a6c9c1610ad4fcdd",
+  "seconds": 10.1,
+  "text": "# TSMC  \n_Company · World-leading semiconductor foundry_  \nYou likely want to know TSMC’s role in your portfolio: it’s a key player in chip manufacturing, with recent focus on advanced nodes like 5nm for Apple/AMD products.  \n\n- **What it is:** Taiwan Semiconductor Manufacturing Company (TSMC), the largest dedicated semiconductor foundry globally, producing chips for major tech firms.  \n- **Why relevant now:** TSMC supplies critical components for AI and consumer electronics (e.g., Apple’s M-series chips), driving demand in high-growth markets.  \n- **Recent context:** As of 2026, TSMC leads in EUV lithography and 5nm/3nm processes, with strong investor interest due to its role in global chip supply chains.  \n- **Investor note:** Often traded as \"TSM\" on stock exchanges; it’s a major holding for tech-focused portfolios given its market position.  \n\n**In this context:** Your portfolio update shows TSMC is part of your active trading strategy, likely due to its semiconductor dominance.",
+  "sources": [
+   "https://www.tsmc.com/english",
+   "https://en.wikipedia.org/wiki/TSMC",
+   "https://www.tsmc.com/static/english/careers/index.htm",
+   "https://finance.yahoo.com/quote/TSM/",
+   "https://investor.tsmc.com/english"
+  ]
+ },
+ {
+  "id": "jaguar-animal",
+  "run": 0,
+  "grade": "52eea2d3fb399b94",
+  "seconds": 9.6,
+  "text": "# Jaguar  \n_Animal · Top predator in the Pantanal_  \nThe jaguar is a large wild cat native to South America, known for hunting caimans in the Pantanal wetlands—Brazil’s largest tropical wetland area.  \n\n- **Habitat:** Found primarily in the Pantanal, the world’s largest tropical wetland, where it hunts aquatic prey like caimans.  \n- **Size & Appearance:** Largest cat in South America; muscular build with tawny coat and black spots (rosettes).  \n- **Role in Ecosystem:** Apex predator controlling populations of prey species such as caimans, capybaras, and peccaries.  \n- **Conservation Status:** Critically endangered due to habitat loss and poaching; protected under Brazilian law.  \n- **Behavior:** Solitary hunters; ambush predators using stealth near waterways for hunting.  \n\n**In this context:** A key wildlife sighting during a Pantanal safari tour focused on jaguar photography and conservation.",
+  "sources": [
+   "https://www.pantanaljaguarsafaris.com/",
+   "https://pantanalsafaristour.com/",
+   "https://wildpantanal.com/",
+   "https://www.wildernesstravel.com/trip/brazil-pantanal-jaguar-wildlife-tour/",
+   "https://jaguarsofthepantanal.com/pantanal-safaris/"
+  ]
+ },
+ {
+  "id": "unknown-slack",
+  "run": 0,
+  "grade": "a0a8b110c399c4da",
+  "seconds": 10.0,
+  "text": "# Zentrova  \n_Company · Data pipeline tool provider_  \nIs Zentrova a legitimate data pipeline solution? It appears to be an AI-focused platform with multiple products, but no clear evidence it’s a dedicated data pipeline tool for engineering workflows.  \n\n- **Product Focus:** Offers AI-powered business intelligence (ZentrovAI.com) and daily utility tools (Zentrova Tools), not specifically data pipelines.  \n- **Target Audience:** Targets businesses needing centralized analytics or general digital utilities, not engineers building pipelines.  \n- **Sales Context:** Likely a sales tactic—many \"Zentrova\" sites are generic AI tool hubs with no engineering-specific features.  \n- **Verification Gap:** No results confirm it’s a data pipeline tool; the name may be misleading.  \n\n**In this context:** The Slack message suggests confusion over a sales pitch for an unrelated product.  \n\nDid you mean: ZentrovAI (business intelligence) or Zentrova Tools (general utilities)?",
+  "sources": [
+   "https://zentrovai.com/",
+   "https://www.zentrovatools.com/about",
+   "https://zentrova.tech/about",
+   "https://www.zentrovatools.com/",
+   "https://zentrovahq.com/"
+  ]
+ },
+ {
+  "id": "a16z-chrome",
+  "run": 0,
+  "grade": "471f49de67204cbf",
+  "seconds": 10.2,
+  "text": "# a16z  \n_Venture Capital Firm · Leading investor in tech startups_  \na16z (Andreessen Horowitz) led this $12M seed round, focusing on early-stage tech ventures.  \n- **What it is:** A top-tier VC firm founded by Marc Andreessen and Ben Horowitz in 2009; known for backing bold founders across AI, biotech, fintech, and more.  \n- **Key focus:** Invests from seed to growth stages, emphasizing \"team sport\" collaboration with founders.  \n- **Notable role:** Led this $12M round alongside Y Combinator, signaling strong early-stage support for the startup.  \n- **Headquarters:** Menlo Park, California (Silicon Valley).  \n- **Reputation:** One of America’s most prominent VC firms, with a history of backing major tech companies like Salesforce and GitHub.  \n\n**In this context:** Led a $12M seed round alongside Y Combinator for an early-stage startup.",
+  "sources": [
+   "https://a16z.com/",
+   "https://en.wikipedia.org/wiki/Andreessen_Horowitz",
+   "https://a16z.com/about/",
+   "https://www.a16z.news/p/about-a16z",
+   "https://a16zfrontier.com/"
+  ]
+ },
+ {
+  "id": "yc-slack",
+  "run": 0,
+  "grade": "30c44678fadc88ec",
+  "seconds": 11.8,
+  "text": "# Y Combinator  \n_Org · Venture capital firm_  \nYou're likely checking details about the Winter 2026 batch: a $500K funding deal for startups, with ~180 companies selected and Demo Day in March 2027.  \n- **What it is:** A top-tier startup accelerator based in Mountain View, CA, known for its \"seed round\" model (e.g., $500K per founder team).  \n- **Batch context:** Winter 2026 (W26) includes ~180 startups across categories like developer tools and infrastructure.  \n- **Key dates:** Applications closed in early October 2025; Demo Day is March 2027.  \n- **Funding:** $500K per startup, with a focus on early-stage companies (typically pre-revenue).  \n- **Notable aspect:** The W26 batch emphasizes \"RFS\" categories (e.g., developer tools, open source), reflecting YC’s shift toward technical innovation.  \n\n**In this context:** A Slack message in the #founders channel confirms a startup team’s acceptance into YC’s Winter 2026 cohort.",
+  "sources": [
+   "https://www.ycombinator.com/companies/?batch=Winter%202026",
+   "https://ycinsight.com/yc-w26",
+   "https://ycinsight.com/yc-2026-batch",
+   "https://startground.com/yc-w26-startups/",
+   "https://www.ycombinator.com/launches?batch=Winter%202026"
+  ]
+ },
+ {
+  "id": "hampi-safari",
+  "run": 0,
+  "grade": "95662f258cd4665a",
+  "seconds": 11.4,
+  "text": "# Hampi  \n_Place · Ancient ruins in Karnataka, India_  \nHampi is a UNESCO World Heritage Site with 1,600+ monuments from the Vijayanagara Empire; it’s famous for its boulder-strewn ruins and Virupaksha Temple.  \n\n- **Location:** Town of Hampi in Vijayanagara district, east-central Karnataka, India (near Tungabhadra River).  \n- **History:** Capital of the last great Hindu Kingdom of Vijayanagar; mentioned in Hindu texts like Ramayana as Pampa Devi Tirtha Kshetra.  \n- **Key Sites:** Virupaksha Temple (main temple), boulder-strewn ruins, and over 1,600 monuments from the empire.  \n- **UNESCO Status:** Listed since 1986; recognized for its Dravidian architecture and historical significance.  \n- **Travel Context:** Reached by train from Bengaluru (as described); best visited during dry season (Oct–Mar) for clear views of ruins.  \n\n**In this context:** The sentence describes traveling to Hampi to see its iconic boulder-strewn ruins, matching the site’s description in the travel guide.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hampi",
+   "https://karnatakatourism.org/en/destinations/hampi/",
+   "https://en.wikipedia.org/wiki/Hampi_(town)",
+   "https://www.britannica.com/place/Hampi",
+   "https://whc.unesco.org/en/list/241"
+  ]
+ },
+ {
+  "id": "georgia-country",
+  "run": 0,
+  "grade": "830464d3dfbb0482",
+  "seconds": 9.5,
+  "text": "# Georgia (country)\n_Country · Transcontinental nation in the Caucasus_\nWhat you likely want to know: How Georgia fits into your October trip plan—its location, key cities for hiking/Tbilisi stays, and seasonal considerations.\n- **Location:** Situated at Europe’s eastern edge, bordering Russia, Turkey, Armenia, and Azerbaijan; Black Sea coast on west.\n- **Capital:** Tbilisi (where you’ll spend days), a vibrant city with historic sites like Sameba Cathedral.\n- **Hiking Region:** Svaneti is Georgia’s mountainous northwestern region, known for ancient stone villages and trails like the Ruli Pass route.\n- **Seasonal Note:** October offers mild weather in Svaneti (10–20°C) but can be rainy; Tbilisi stays warm (15–22°C).\n**In this context:** Your trip plan targets Georgia as a destination for hiking and urban exploration.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georgia_(country)",
+   "https://www.britannica.com/place/Georgia",
+   "https://www.worldatlas.com/maps/georgia",
+   "https://en.wikipedia.org/wiki/Geography_of_Georgia_(country)",
+   "https://www.countryreports.org/country/Georgia"
+  ]
+ },
+ {
+  "id": "shimokita-notes",
+  "run": 0,
+  "grade": "4b17818ed9a5b3b9",
+  "seconds": 8.6,
+  "text": "# Shimokitazawa  \n_Neighborhood · Bohemian district in Setagaya, Tokyo_  \nShimokitazawa is a laid-back, creative hub known for vintage shopping and indie cafés—perfect for your Sunday plan.  \n\n- **Location:** In Setagaya ward, southwest of central Tokyo (a few train stops from Shibuya).  \n- **Cuisine/Attractions:** Famous for thrift shops, coffee spots, live music venues, and independent fashion stores.  \n- **Vibe:** Bohemian, artsy, budget-friendly; popular with creatives seeking hidden gems.  \n- **Booking:** No reservations needed for cafés or shops—just walk in.  \n\n**In this context:** A neighborhood matching your \"thrift shops and coffee\" plan.",
+  "sources": [
+   "https://www.gotokyo.org/en/destinations/western-tokyo/shimokitazawa/index.html",
+   "https://en.wikipedia.org/wiki/Shimokitazawa",
+   "https://tokyocheapo.com/locations/west-tokyo/shimokitazawa-2/",
+   "https://www.tokyotourism.org/shimokitazawa-guide/",
+   "https://tokyoportfolio.com/articles/shimokitazawa-area-guide/"
+  ]
+ },
+ {
+  "id": "katz-chrome",
+  "run": 0,
+  "grade": "9de0528dc18f4445",
+  "seconds": 8.8,
+  "text": "# Katz's Deli  \n_Restaurant · Iconic New York City Jewish deli_  \nWhat you need to know: Katz’s is the historic Lower East Side spot for pastrami and corned beef, famous for its house-cured meats.  \n\n- **Cuisine:** Classic Jewish deli with pastrami, corned beef, soups, and desserts.  \n- **Location:** 205 E Houston St (Lower East Side, Manhattan), near the Tenement Museum.  \n- **History:** NYC’s oldest deli since 1888; iconic for its traditional style and heritage.  \n- **Price Range:** Mid-range ($10–$20 for sandwiches); casual dining.  \n- **Booking:** Walk-ins recommended (no reservations needed).  \n\n**In this context:** A key stop on a Manhattan itinerary with the Tenement Museum nearby.",
+  "sources": [
+   "https://katzsdelicatessen.com/",
+   "https://katzsdelicatessen.com/shipping.html",
+   "https://www.katznydeli.com/",
+   "https://en.wikipedia.org/wiki/Katz%27s_Delicatessen",
+   "https://stage.katzsdelicatessen.com/"
+  ]
+ },
+ {
+  "id": "visionpro-mail",
+  "run": 0,
+  "grade": "fd7fdd51b8d41aaa",
+  "seconds": 8.9,
+  "text": "# Vision Pro  \n_Product · Apple's mixed-reality headset_  \nCan IT order one for the demo room? Yes—Apple sells it directly via their website or stores with options like in-store demos.  \n\n- **What it is:** A head-worn spatial computer blending digital content with physical space, using visionOS and M5 chip.  \n- **Key features:** FaceTime, Virtual Display, Cinema Environment, Dual Knit Band for comfort.  \n- **Availability:** Sold globally (US first, then worldwide in 2024); requires sign-up for demos or video consultations.  \n- **Price range:** $3,499–$3,999 (as of 2026).  \n- **Use case:** Ideal for immersive workspaces, presentations, and spatial computing tasks.  \n\n**In this context:** A requested device for a demo room before an offsite meeting.",
+  "sources": [
+   "https://www.apple.com/apple-vision-pro/",
+   "https://www.apple.com/shop/buy-vision/apple-vision-pro",
+   "https://en.wikipedia.org/wiki/Apple_Vision_Pro",
+   "https://www.forbes.com/sites/forbes-personal-shopper/article/apple-vision-pro-review/",
+   "https://support.apple.com/guide/apple-vision-pro/welcome/visionos"
+  ]
+ },
+ {
+  "id": "figma-slack",
+  "run": 0,
+  "grade": "be8bf28cab9f6b1e",
+  "seconds": 8.4,
+  "text": "# Figma  \n_Web-based design tool · Collaborative UI/UX platform for teams_  \nHow to use it: Upload designs, share with teammates, and get feedback in real time—ideal for onboarding workflows.  \n- **What it is:** A cloud-based application for designing interfaces (apps/websites) with live collaboration.  \n- **Key features:** Multiplayer editing, component libraries, prototyping tools, and AI-assisted design.  \n- **Users:** 13 million active users as of 2025; widely used by designers globally.  \n- **Use case here:** The message asks to share onboarding mockups (designs) in Figma for team review.  \n**In this context:** A Slack channel named #design suggests it’s for design collaboration tasks.",
+  "sources": [
+   "https://www.figma.com/",
+   "https://www.figma.com/ui-design-tool/",
+   "https://help.figma.com/hc/en-us/articles/14563969806359-What-is-Figma",
+   "https://en.wikipedia.org/wiki/Figma",
+   "https://help.figma.com/hc/en-us/sections/30880632542743-Figma-Design-for-beginners"
+  ]
+ },
+ {
+  "id": "llama-chat",
+  "run": 0,
+  "grade": "08450b8ce8dd3b4c",
+  "seconds": 8.9,
+  "text": "# Llama (Meta)\n_Language Model · Open Source Foundation Model_\nHow Meta's Llama models improve support responses via fine-tuning on internal tickets.\n\n- **What it is:** A family of open-source large language models developed by Meta AI, starting with Llama 1 in 2023 and updated to Llama 3.\n- **Key use:** Fine-tuned for specific tasks (like customer support) using domain-specific data to boost accuracy.\n- **Size range:** Models from 1B to 2T parameters; Llama 3 is the latest iteration with enhanced capabilities.\n- **Open access:** Publicly available via Hugging Face, designed for developers and businesses.\n- **Context relevance:** Used here to improve internal support ticket responses by adapting to company-specific data.\n\n**In this context:** Meta's internal team fine-tuned Llama models on their support tickets to enhance answer quality.",
+  "sources": [
+   "https://dev.meta.ai/llama",
+   "https://en.wikipedia.org/wiki/Llama_(language_model)",
+   "https://huggingface.co/meta-llama",
+   "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+   "https://ai.meta.com/blog/meta-llama-3/"
+  ]
+ },
+ {
+  "id": "brettonwoods-pdf",
+  "run": 0,
+  "grade": "6d2d7af9544adad5",
+  "seconds": 10.9,
+  "text": "# Bretton Woods System  \n_<Historical Monetary Order> · Post-WWII international financial framework_  \nThe Bretton Woods system established fixed exchange rates tied to the US dollar (pegged to gold at $35/oz) and created institutions like the IMF and World Bank to stabilize global trade. It collapsed in 1971 due to unsustainable pressures on the dollar’s gold convertibility.  \n- **Purpose:** Created a stable post-war monetary order for international trade via fixed exchange rates.  \n- **Key Institutions:** Established the International Monetary Fund (IMF) and the World Bank Group to manage currency stability and development finance.  \n- **Currency Pegging:** Most currencies were pegged to the US dollar, which was convertible to gold at a fixed rate until 1971.  \n- **Collapse:** Ended in 1971 when the US suspended gold convertibility under President Nixon, shifting to floating exchange rates.  \n- **Legacy:** Laid groundwork for modern international finance but faced challenges from capital mobility and US economic dominance.  \n\n**In this context:** A key historical reference explaining post-WWII currency arrangements in a monetary history document.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+   "https://www.investopedia.com/terms/b/brettonwoodsagreement.asp",
+   "https://en.wikipedia.org/wiki/Bretton_Woods_Conference",
+   "https://www.federalreservehistory.org/essays/bretton-woods-created",
+   "https://thetreatyarchive.com/treaty/bretton-woods-agreement"
+  ]
+ },
+ {
+  "id": "ashes-chat",
+  "run": 0,
+  "grade": "1c86b0ee8f79b20c",
+  "seconds": 8.9,
+  "text": "# The Ashes  \n_Tournament · Historic Test cricket series between England and Australia_  \nEngland must score 120 runs on the final day to win back the Ashes, a long-standing rivalry in international cricket.  \n\n- **What it is:** A test cricket competition contested between England and Australia since 1884; \"The Ashes\" refers to a trophy symbolizing the series (originally from a urn containing ashes of a burnt bat).  \n- **Significance:** The oldest Test cricket contest, with teams competing for the urn in a best-of-five series.  \n- **Context:** England’s target here is part of a current match; regaining the Ashes means winning the series after losing it previously.  \n\n**In this context:** A key term in a live cricket discussion about England’s match against Australia.",
+  "sources": []
+ },
+ {
+  "id": "piranesi-safari",
+  "run": 0,
+  "grade": "c07d70934c153c40",
+  "seconds": 9.6,
+  "text": "# Piranesi  \n_Book · Speculative Fiction Novel by Susanna Clarke_  \nPiranesi is a 2020 speculative fiction novel about a mysterious house, perfect for book club discussion due to its immersive world and concise length.  \n\n- **Author:** Susanna Clarke (known for *Jonathan Strange & Mr Norrell*, Hugo Award winner)  \n- **Plot:** A journal-style story set in an infinite house with strange rituals and hidden mysteries.  \n- **Length:** Short at 256 pages, ideal for book clubs.  \n- **Style:** Atmospheric, uncanny, and deeply poetic—matches the \"short, strange and lovely\" description.  \n- **Reception:** Highly praised for its unique setting; ranked #1 on *The Guardian*’s best books of 2020.  \n\n**In this context:** Book club pick for discussion due to its accessible length and rich worldbuilding.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piranesi_(novel)",
+   "https://www.goodreads.com/book/show/50202953-piranesi",
+   "https://www.amazon.com/Piranesi-Susanna-Clarke/dp/163557563X",
+   "https://www.amazon.com/Piranesi-Susanna-Clarke/dp/1432895087",
+   "https://www.bloomsbury.com/us/piranesi-9781635577808/"
+  ]
+ },
+ {
+  "id": "oppenheimer-chat",
+  "run": 0,
+  "grade": "d68e02227e30cfb2",
+  "seconds": 10.6,
+  "text": "# Oppenheimer  \n_Film · 2023 biographical drama_  \nThe user is likely asking if others want to join them for a pre-Oscars viewing of the critically acclaimed film about J. Robert Oppenheimer's role in developing the atomic bomb.  \n\n- **Genre:** Biographical drama focusing on science, ethics, and history.  \n- **Director:** Christopher Nolan (known for *Inception*, *Dunkirk*).  \n- **Cast:** Cillian Murphy as Oppenheimer; Emily Blunt, Robert Downey Jr., and others in supporting roles.  \n- **Box Office:** Grossed over $983 million worldwide by 2023, making it the highest-grossing biographical film until 2026.  \n- **Critical Reception:** Widely praised for acting, direction, and historical accuracy (Rotten Tomatoes: 97% critics’ score).  \n- **Oscars Context:** Released in 2023, it won multiple Academy Awards including Best Picture and Best Actor (Murphy).  \n\n**In this context:** A pre-Oscars movie night discussion for a popular science-themed film.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+   "https://www.imdb.com/title/tt15398776/",
+   "https://www.britannica.com/topic/Oppenheimer-film",
+   "https://it.wikipedia.org/wiki/Oppenheimer_(film)",
+   "https://www.rottentomatoes.com/m/oppenheimer_2023"
+  ]
+ },
+ {
+  "id": "paper-pdf",
+  "run": 0,
+  "grade": "65d72761ffcbcb14",
+  "seconds": 8.7,
+  "text": "# Attention Is All You Need  \n_Concept · Foundational transformer architecture_  \nThis paper introduced self-attention mechanisms for sequence modeling, enabling parallel processing and superior performance over recurrence-based models like RNNs.  \n\n- **Core idea:** A neural network architecture using self-attention instead of recurrence/convolutions for tasks like machine translation.  \n- **Key innovation:** Parallelizable training (unlike sequential RNNs) with attention weights to focus on relevant input parts.  \n- **Performance impact:** Achieved state-of-the-art results on translation tasks, becoming the standard for sequence modeling.  \n- **Legacy:** The \"Transformer\" became the dominant architecture in NLP and beyond; cited over 173k times.  \n\n**In this context:** The encoder in a machine learning model uses its self-attention structure to process sequences efficiently.",
+  "sources": [
+   "https://arxiv.org/pdf/1706.03762",
+   "https://arxiv.org/abs/1706.03762",
+   "https://research.google/pubs/attention-is-all-you-need/",
+   "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+   "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
+  ]
+ },
+ {
+  "id": "ebitda-numbers",
+  "run": 0,
+  "grade": "ca55e56531ae62dd",
+  "seconds": 8.9,
+  "text": "# EBITDA\n_Term · Financial metric for profitability_\nEBITDA margin measures operating profitability before interest, taxes, depreciation, and amortization—here showing strong performance despite rising freight costs in transport/logistics.\n\n- **Definition:** Earnings Before Interest, Taxes, Depreciation, and Amortization; a key measure of operational efficiency.\n- **Context here:** Used to compare company performance against industry standards (e.g., logistics sector benchmarks show ~15% average margins).\n- **Why it matters:** Higher than typical 15% for transport/logistics indicates cost control or pricing power despite freight hikes.\n\n**In this context:** A financial metric in a Q3 review of a transportation/logistics company.",
+  "sources": [
+   "https://csimarket.com/Industry/industry_Profitability_Ratios.php?ind=1101",
+   "https://www.basisreport.com/resources/ebitda-margin-by-industry",
+   "https://csimarket.com/Industry/industry_Profitability_Ratios.php?s=1100",
+   "https://ebitcalculator.com/sectors/2026-damodaran-medians",
+   "https://www.statista.com/statistics/1030047/enterprise-value-to-ebitda-in-the-transportation-and-logistics-sector-worldwide/"
+  ]
+ },
+ {
+  "id": "idempotent-github",
+  "run": 0,
+  "grade": "b427eac5a2f7f584",
+  "seconds": 10.1,
+  "text": "# idempotent  \n_Technical concept · HTTP method property_  \nIdempotence ensures repeated identical requests have the same effect as one, preventing duplicate charges from webhook retries.  \n\n- **Definition:** An HTTP method (like `POST`) is idempotent if multiple identical requests produce the same result as a single request—no side effects beyond the first execution.  \n- **Webhook Context:** When webhooks retry due to failures (e.g., timeouts), an idempotent handler uses an event ID or token to deduplicate, so duplicate charges don’t occur.  \n- **Implementation:** Typically via an `IdempotencyKey` in request headers (Stripe) or storing processed events in a queue/event store.  \n- **Why Critical Here:** Without it, retry attempts from providers like Stripe would trigger payment logic again, causing double-charging.  \n\n**In this context:** Ensures webhook retries don’t duplicate charges by treating identical requests as safe to process once.",
+  "sources": [
+   "https://webhookrelay.com/blog/webhook-retries-and-idempotency/",
+   "https://dev.to/henry_hang/webhook-best-practices-retry-logic-idempotency-and-error-handling-27i3",
+   "https://hookdeck.com/webhooks/guides/implement-webhook-idempotency",
+   "https://eproxim.com/idempotent-webhooks/",
+   "https://docs.stripe.com/api/idempotent_requests"
+  ]
+ },
+ {
+  "id": "forcemajeure-pdf",
+  "run": 0,
+  "grade": "a7d5e72aaf517ea3",
+  "seconds": 8.7,
+  "text": "# Force Majeure  \n_Contract Clause · Legal Term_  \nA contractual clause that excuses delays or non-performance due to unforeseen, uncontrollable events like natural disasters or war.  \n\n- **Definition:** A provision freeing both parties from liability if an extraordinary event beyond their control prevents performance.  \n- **Key Events Covered:** Fire, flood, war, acts of government (as listed in the clause).  \n- **Legal Standard:** Courts interpret clauses narrowly; only explicitly listed events qualify for exemption.  \n- **Purpose:** Protects against impracticability when performance becomes impossible due to external factors.  \n- **Usage Context:** Common in contracts like this Master Services Agreement to limit liability during crises.  \n\n**In this context:** Explicitly defined as an event preventing contractual obligations in the agreement.",
+  "sources": [
+   "https://legal.thomsonreuters.com/blog/force-majeure/",
+   "https://www.law.cornell.edu/wex/force_majeure",
+   "https://www.investopedia.com/terms/f/forcemajeure.asp",
+   "https://www.lawinsider.com/clause/definition-of-force-majeure",
+   "https://en.wikipedia.org/wiki/Force_majeure"
+  ]
+ },
+ {
+  "id": "pr-code",
+  "run": 0,
+  "grade": "0d3c8aa6b3b3bcaa",
+  "seconds": 9.7,
+  "text": "# Pull Request  \n_Web · Software development term_  \nA pull request (PR) is a code review process where changes made on a branch are proposed for merging into the main repository before standup meetings. It ensures quality and collaboration in team workflows.  \n\n- **Definition:** A formal request to merge code changes from one branch into another, typically used in Git-based repositories like GitHub or GitLab.  \n- **Purpose:** Facilitates peer review of code modifications (e.g., \"auth fix\" here) before integration, reducing bugs and improving collaboration.  \n- **Context:** Common in backend teams (as seen in Slack channel #backend), where PRs are reviewed pre-meeting to align on changes.  \n- **Process:** Developers submit a PR with commits; reviewers check logic, tests, and documentation before approval.  \n\n**In this context:** A request for code review of authentication-related updates prior to team standup discussions.",
+  "sources": [
+   "https://www.ibm.com/think/topics/pull-request",
+   "https://dev.to/igor_ag_aaa2341e64b1f4cb4/what-is-a-pr-in-software-development-444e",
+   "https://thecodebytes.com/what-is-a-pr-pull-request-in-software-development/",
+   "https://www.greptile.com/content-library/what-is-a-pull-request",
+   "https://www.geeksforgeeks.org/git/git-pull-request/"
+  ]
+ },
+ {
+  "id": "pr-comms",
+  "run": 0,
+  "grade": "928795dfb814ddaf",
+  "seconds": 8.4,
+  "text": "# PR Team  \n_Person · Media Relations Group_  \nThe \"PR team\" refers to a company's public relations department responsible for managing media outreach and communications around product launches. They coordinate embargoed press releases to control launch timing with journalists.  \n\n- **Role:** Manages media strategy, press release scheduling, and crisis communication.  \n- **Function:** Ensures coordinated coverage of product launches by controlling when news is shared with journalists.  \n- **Context:** In this case, they’re setting a specific time (9am ET Tuesday) to lift an embargo on launch-related information.  \n- **Best Practice:** Embargoes require trust with journalists and are used for precise timing control during major announcements.  \n\n**In this context:** A company’s internal team managing media schedules for a product launch.",
+  "sources": [
+   "https://trymedia.ai/tools/embargo-timing-planner",
+   "https://virgo-pr.com/embargo-timing-product-launches",
+   "https://freepraitools.com/tools/embargo-timing-advisor.php",
+   "https://wire.ad/articles/press-release-embargo-checklist",
+   "https://presspitchai.com/blog/press-embargo"
+  ]
+ },
+ {
+  "id": "sigsegv-terminal",
+  "run": 0,
+  "grade": "493ee76fca6b920f",
+  "seconds": 9.2,
+  "text": "# SIGSEGV  \n_**Term · Segmentation Fault Signal**_  \nThis error means your program tried to access memory it doesn’t own, causing the kernel to kill the process.  \n\n- **Cause:** Your code read/wrote to an invalid or protected address (e.g., dereferencing a null pointer).  \n- **Exit Code:** Shows as `139` in shells/containers (`128 + 11`).  \n- **Debugging Tip:** Capture a core dump and analyze the backtrace with tools like `gdb`.  \n- **Common Context:** Happens during rendering tasks (like your `./render` job) when memory boundaries are violated.  \n\n**In this context:** Your terminal process crashed due to an invalid address access in the render script.",
+  "sources": [
+   "https://stackoverflow.com/questions/1564372/what-causes-a-sigsegv",
+   "https://stackoverflow.com/questions/14173193/reason-for-sigsegv",
+   "https://phoenixnap.com/kb/sigsegv",
+   "https://www.alertmend.io/blog/sigsegv-error",
+   "https://www.liquidweb.com/blog/signal11/"
+  ]
+ },
+ {
+  "id": "passage-fed",
+  "run": 0,
+  "grade": "1a7177d3e2a227eb",
+  "seconds": 10.1,
+  "text": "# Dot Plot  \n_**Concept · Visual tool for interest rate forecasts**_  \nThe Fed’s dot plot shows FOMC members’ projected federal funds rates over time; here it signals two future rate cuts despite holding current rates steady.  \n- **Dot Plot:** A chart where each \"dot\" represents an FOMC member’s forecast for the federal funds rate at specific future dates (e.g., 2027–2029), showing consensus and divergence in expectations.  \n- **Federal Funds Rate:** The interest rate banks charge each other overnight; the Fed adjusts it to control inflation and economic growth.  \n- **Signalled Two Cuts:** Indicates FOMC members expect two reductions in this rate (e.g., 0.5% cuts) later in 2027–2029, even though current rates stay unchanged.  \n\n**In this context:** The Fed’s December 2026 dot plot shows projected rate changes for monetary policy decisions.",
+  "sources": [
+   "https://www.britannica.com/money/what-is-the-fed-dot-plot",
+   "https://econvitals.org/tools/fed-dot-plot/",
+   "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20250917.htm",
+   "https://www.bondsavvy.com/fixed-income-investments-blog/fed-dot-plot",
+   "https://interestratedecision.com/fed/dot-plot/"
+  ]
+ },
+ {
+  "id": "llm-metrics",
+  "run": 0,
+  "grade": "68f2d4d9b2454090",
+  "seconds": 6.1,
+  "text": "# TTFT, TPOT and Throughput\n_Metrics · LLM Serving Performance_\nHow these metrics guide optimizing large language model response speed in production systems.\n- **TTFT (Time To First Token):** Measures time from query submission to the first received token (e.g., 200ms for a chatbot reply).\n- **TPOT (Tokens Per Second):** Indicates how many tokens the model generates per second during continuous output (e.g., 150 tokens/sec for streaming responses).\n- **Throughput:** Total number of requests processed per second (e.g., 40 RPS on high-traffic servers).\n\n**In this context:** Key metrics prioritized when tuning LLM serving stacks for low-latency applications.",
+  "sources": [
+   "https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html",
+   "https://docs.anyscale.com/llm/serving/benchmarking/metrics",
+   "https://gradientupdate.substack.com/p/llm-inference-metrics-reference",
+   "https://www.inference-engineering.xyz/blog/llm-inference-metrics",
+   "https://inferenceacademy.com/blog/llm-serving-metrics-ttft-tpot-goodput"
+  ]
+ },
+ {
+  "id": "pic-boarding",
+  "run": 0,
+  "grade": "dab016e7a66dfe42",
+  "seconds": 10.5,
+  "text": "# LHR  \n_Airport · London Heathrow Airport_  \nYour flight departs from London's main international airport (LHR) to JFK in New York.  \n\n- **IATA Code:** LHR (London Heathrow Airport, UK’s busiest airport).  \n- **Location:** 14 miles west of Central London; serves over 250 destinations globally.  \n- **Size/Role:** Largest and busiest airport in the UK; one of the world’s most connected hubs.  \n- **History:** Opened in 1946, it replaced Croydon as London’s primary international airport.  \n- **Terminal Note:** Boarding at Gate B12 means you’ll use Terminal 5 (common for LHR flights to JFK).  \n\n**In this context:** Your flight is departing from Heathrow’s main terminal for a transatlantic trip.",
+  "sources": [
+   "https://www.heathrow.com/",
+   "https://en.wikipedia.org/wiki/Heathrow_Airport",
+   "https://www.britannica.com/topic/Heathrow-Airport",
+   "https://www.heathrow.com/at-the-airport",
+   "https://en.wikipedia.org/wiki/History_of_Heathrow_Airport"
+  ]
+ },
+ {
+  "id": "pic-grocery",
+  "run": 0,
+  "grade": "62eb047dd290dbcf",
+  "seconds": 10.7,
+  "text": "# gochujang\n_Ingredient · Korean fermented chili paste_\nWhat you need for a basic gochujang recipe or store-bought version.\n- **Core Ingredients:** Fermented soybeans (doenjang), red chili peppers (gochugaru), rice, and sometimes barley malt or sugar.  \n- **Taste Profile:** Spicy, savory, slightly sweet, with deep umami notes.  \n- **Usage:** Used as a base for sauces, marinades, or directly in dishes like stews or fried rice.  \n- **Homemade vs. Store-Bought:** Homemade requires fermentation (2–3 months) but offers fresher flavor; store-bought is convenient and widely available.  \n- **Substitutes:** If unavailable, mix chili powder with soy sauce/sugar for a close approximation.  \n- **Health Note:** Contains probiotics from fermentation, beneficial for digestion.  \n\n**In this context:** A key ingredient in the listed grocery list for Korean cooking.",
+  "sources": [
+   "https://recipeiseasy.com/recipes/gochujang-ingredients",
+   "https://happyspicyhour.com/how-to-make-gochujang/",
+   "https://www.koreanbapsang.com/how-to-make-gochujang/",
+   "https://www.beyondkimchee.com/homemade-gochujang/",
+   "https://www.cookedandloved.com/gochujang-ingredient-guide/"
+  ]
+ }
+]

@@ -6,6 +6,8 @@ Every case is made up: the sentences were written for this test and the screensh
 
 ## Results
 
+Every run since then, with its answers and grades, is in [runs](runs/), in one table over time. The first full comparison:
+
 53 lookup cases, the first answer of each model, graded by Claude Sonnet (`judge.py --judge cli:sonnet --runs 1`) on 13 December 2026:
 
 | Model | Good cards | Must-facts stated | Other false statements | Clean cards | Full card, median |
@@ -36,6 +38,17 @@ python3 Benchmark/judge.py Benchmark/cases.json Benchmark/results/*b.json Benchm
 A **good card** says what the thing is and makes none of the listed wrong claims. The table also gives the share of must-facts stated, and how often the judge flagged some other error (check those by hand: a small judge flags true things too). The default judge is `gemma4:26b`, free and local. `--judge cli:sonnet` grades with Claude through the `claude` command line tool instead, on a Claude subscription, which is how to check the local judge.
 
 Answers from Claude can come the same way: give `--eval` a model named `cli:sonnet` or `cli:haiku`. It runs the app's own prompt with only web search allowed. The app itself always uses the API.
+
+## Keep a run
+
+`record.py` files a graded run under `runs/` with its date, app version, model, where it searched, scores, answers and grades, and updates the table there. A recorded run is never changed, so the scores can be followed from version to version:
+
+```bash
+python3 Benchmark/judge.py Benchmark/cases.json my-answers.json
+python3 Benchmark/record.py Benchmark/cases.json my-answers.json my-run --version 1.0.2 --search "Web (SearXNG)"
+```
+
+Cases that can't be scored fairly any more are left out with `--skip case="why"`, and the run says so.
 
 ## Run it on another model
 
