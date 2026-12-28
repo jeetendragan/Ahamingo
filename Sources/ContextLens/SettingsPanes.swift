@@ -585,6 +585,7 @@ struct GeneralPane: View {
                     Spacer()
                     Button("How to Use It…") { openSettings(.howTo) }
                 }
+                UpdateRows()
             }
         }
     }
@@ -655,15 +656,11 @@ struct HowToPane: View {
 
 struct PrivacyPane: View {
     @AppStorage("includeScreenshot") private var screenshot = true
-    @AppStorage("saveCards") private var save = true
-    @AppStorage("metricsEnabled") private var metrics = true
-    @AppStorage("logInteractions") private var logging = false
     @AppStorage("rejectCookies") private var rejectCookies = true
-    @State private var confirm = false
-    @State private var deleted = false
 
     var body: some View {
         Form {
+            HistorySection()
             PermissionRows()
             Section {
                 Toggle(isOn: $screenshot) {
@@ -683,37 +680,6 @@ struct PrivacyPane: View {
                     Text("Answers cookie pop-ups with the fewest cookies the site allows.")
                 }
             }
-            Section {
-                Toggle("Keep previous chats", isOn: $save)
-                    // The menu's memory of what you picked holds a few words of what you selected, so it follows this one.
-                    .onChange(of: save) { _, on in UserDefaults.standard.set(on, forKey: "smartHistory") }
-                LabeledContent {
-                    Button("See Usage…") { openSettings(.health) }
-                    Toggle("Keep usage stats", isOn: $metrics).labelsHidden().toggleStyle(.switch)
-                } label: {
-                    Text("Keep usage stats")
-                    Text("Counts and timings. No text.")
-                }
-                HStack {
-                    Text(deleted ? "Deleted." : "Nothing here is uploaded, unless you send feedback on an answer.").font(.caption).foregroundStyle(.secondary)
-                    Spacer()
-                    Button("Delete It All…", role: .destructive) { confirm = true }
-                }
-            } header: {
-                Text("What it keeps, on this Mac")
-            }
-        }
-        .confirmationDialog("Delete everything Ahamingo remembers?", isPresented: $confirm) {
-            Button("Delete It All", role: .destructive) {
-                CardHistory.shared.deleteAll()
-                SmartHistory.shared.forget()
-                UserDefaults.standard.removeObject(forKey: "askHistory")
-                Metrics.shared.clear()
-                deleted = true
-            }
-        } message: {
-            Text("Your previous chats, past questions, menu picks and usage stats. This can't be undone. Your settings and keys stay."
-                 + (logging ? " The interaction log has its own button, under Developer." : ""))
         }
     }
 }

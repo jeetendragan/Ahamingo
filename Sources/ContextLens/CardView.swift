@@ -278,7 +278,8 @@ struct LensView: View {
                         if let q = turn.question {
                             question(q)
                             if index == 0, !inWindow, vm.turns.count == 1, let scope = vm.scope {
-                                ScopeLine(scope: scope, working: vm.isWorking, accent: accent.color, zoom: zoom) { vm.switchScope() }
+                                ScopeLine(scope: scope, working: vm.isWorking, alsoWeb: !vm.sources.isEmpty,
+                                          accent: accent.color, zoom: zoom) { vm.switchScope() }
                             }
                         }
                         if let note = vm.searchNote(turn), !turn.markdown.trimmed.isEmpty {
@@ -508,7 +509,10 @@ struct LensView: View {
     // MARK: Follow-up
 
     private var followUpField: some View {
-        FollowUpBar(vm: vm, voice: vm.voice, accent: accent.color, large: inWindow)
+        VStack(spacing: 0) {
+            if !inWindow { UpdateStrip(ready: !vm.isWorking && !vm.choosing, typing: !vm.draft.isEmpty) }
+            FollowUpBar(vm: vm, voice: vm.voice, accent: accent.color, large: inWindow)
+        }
     }
 }
 
@@ -546,8 +550,10 @@ struct FollowUpBar: View {
                     .symbolEffect(.variableColor.iterative, isActive: true)
                     .accessibilityHidden(true)
             } else if !large {
-                AcchaMark(size: 12.5 + (feel.size - 12.5) * 0.4, color: accent,
-                          bounce: feel.bounce > 0 && !reduceMotion ? vm.draft.count : 0)
+                UpdateMark {
+                    AcchaMark(size: 12.5 + (feel.size - 12.5) * 0.4, color: accent,
+                              bounce: feel.bounce > 0 && !reduceMotion ? vm.draft.count : 0)
+                }
             }
             content
             if feel.hint, voice.phase == .idle, let scope = vm.routeGuess(TypingFeel.settled(vm.draft)) {

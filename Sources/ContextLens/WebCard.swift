@@ -18,7 +18,7 @@ final class WebCard: NSObject, StackCard, WKNavigationDelegate {
     let cookies: CookiePopups?
     let state = WebState()
     private var watchers: [NSKeyValueObservation] = []
-    /// The passage to scroll to and flash once the first page has loaded; nil once that's been tried.
+    /// The passage to scroll to and highlight once the first page has loaded; nil once that's been tried.
     private(set) var focus: PageFocus?
     /// What the search found: "quote 0.93", "words …", "similar …" or "none" (logged, and read by tests).
     private(set) var focusResult: String?
@@ -79,7 +79,7 @@ final class WebCard: NSObject, StackCard, WKNavigationDelegate {
     /// Runs a script in the page's own world (for `--cookie-test`).
     func run(_ script: String) async -> Any? { try? await webView.callAsyncJavaScript(script, arguments: [:], in: nil, contentWorld: .page) }
 
-    /// Scrolls the page to the passage the answer came from and flashes it (PageFocus.script). Once per preview;
+    /// Scrolls the page to the passage the answer came from and highlights it (PageFocus.script). Once per preview;
     /// the script itself keeps looking for a few seconds while the page builds itself.
     private func runFocus() {
         guard let focus else { return }

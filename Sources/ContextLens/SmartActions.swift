@@ -382,6 +382,15 @@ final class SmartHistory {
         save()
     }
 
+    /// The pick that opened a chat that was deleted.
+    func forget(_ card: SavedCard) {
+        let title = card.window.map { String($0.prefix(120)) }
+        let left = events.filter { !($0.title == title && abs($0.at.timeIntervalSince(card.created)) < 5) }
+        guard left.count != events.count else { return }
+        events = left
+        save()
+    }
+
     func forget() {
         events = []
         try? FileManager.default.removeItem(at: url)

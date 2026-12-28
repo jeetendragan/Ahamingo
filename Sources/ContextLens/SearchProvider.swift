@@ -9,6 +9,8 @@ struct SearchHit {
     let text: String
     /// Found by Wikipedia because the chosen search didn't work.
     var fallback = false
+    /// When the page was published, if the search service says so (Freshness also reads it from the text).
+    var published: Date?
 }
 
 /// Recent results by provider and words, so a follow-up, a repeated lookup or the ratings search on a card opened
@@ -274,7 +276,8 @@ enum SearchResults {
         }
         guard let url = first(["url", "link", "href"]), url.hasPrefix("http"), let title = first(["title", "name", "heading"]) else { return nil }
         let text = first(["content", "snippet", "description", "highlights", "snippets", "text", "summary", "extract"]) ?? ""
-        return SearchHit(title: plain(title), url: url, text: String(plain(text).prefix(500)))
+        let date = first(["publishedDate", "published_date", "page_age", "published", "date"]).flatMap(Freshness.parse)
+        return SearchHit(title: plain(title), url: url, text: String(plain(text).prefix(500)), published: date)
     }
 
     /// Some APIs mark matches with HTML.

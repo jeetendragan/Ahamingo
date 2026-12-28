@@ -87,4 +87,12 @@ import Testing
         #expect(vm.queued == AskStarters.summarize)
         vm.cancel()
     }
+
+    /// An answer about the screen that also cites web pages says so.
+    @Test func theLineSaysWhereTheAnswerCameFrom() {
+        #expect(ScopeLine.status(.screen, working: false, alsoWeb: false) == "From this page")
+        #expect(ScopeLine.status(.screen, working: false, alsoWeb: true) == "From this page and the web")
+        #expect(ScopeLine.status(.screen, working: true, alsoWeb: true) == "Reading this page…")
+        #expect(ScopeLine.status(.general, working: false, alsoWeb: true) == "From the web")
+    }
 }

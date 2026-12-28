@@ -16,6 +16,8 @@ struct ChatList: View {
     var titles = false
     @Environment(\.colorScheme) private var scheme
     @FocusState private var focused: Bool
+    @StateObject private var swipe = SwipeRow()
+    @State private var spots = SwipeSpots()
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
@@ -47,11 +49,12 @@ struct ChatList: View {
                                     Text(Self.day(c.updated)).font(.system(size: 10.5, weight: .semibold)).foregroundStyle(.secondary)
                                         .padding(.horizontal, 6).padding(.top, i == 0 ? 2 : 8).padding(.bottom, 2)
                                 }
-                                row(i, c).id(c.id)
+                                Swipeable(id: c.id, swipe: vm.swipe ?? swipe, spots: spots) { row(i, c) }.id(c.id)
                             }
                         }
                     }
                     .scrollIndicators(.never)
+                    .background { SwipeArea(swipe: vm.swipe ?? swipe, spots: spots) }
                     .onChange(of: vm.highlighted) { _, i in
                         // Only for the arrow keys: a list that moves under the pointer is hard to click.
                         if vm.byKey, list.indices.contains(i) { withAnimation(.easeOut(duration: 0.12)) { proxy.scrollTo(list[i].id) } }
@@ -59,7 +62,11 @@ struct ChatList: View {
                 }
             }
         }
-        .onAppear { if focus { focused = true } }
+        .onAppear {
+            swipe.delete = { CardHistory.shared.delete($0) }
+            if focus { focused = true }
+        }
+        .onChange(of: vm.query) { swipe.close() }
         .onChange(of: vm.focusTick) { focused = true }
         .onChange(of: focused) { vm.searching = focused }
         .onDisappear { vm.searching = false }
@@ -96,7 +103,7 @@ struct ChatList: View {
         .accessibilityAddTraits(showing ? .isSelected : [])
         .onHover { if $0 { vm.byKey = false; vm.highlighted = i } }
         .contextMenu {
-            Button("Delete") { CardHistory.shared.delete(c.id) }
+            Button("Delete") { swipe.finish(c.id) }
         }
     }
 

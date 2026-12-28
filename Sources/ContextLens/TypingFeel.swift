@@ -76,6 +76,11 @@ struct TypingFeel: Equatable {
 
     // Questions asked before, newest first (defaults `askHistory`, on this Mac only).
     static var history: [String] { d.stringArray(forKey: "askHistory") ?? [] }
+    /// A deleted chat's questions aren't offered again.
+    static func forget(_ questions: [String]) {
+        let left = history.filter { !questions.contains($0) }
+        if left.count != history.count { d.set(left, forKey: "askHistory") }
+    }
     static func remember(_ q: String) {
         let q = q.trimmed
         guard current.ghost, q.count >= 6, q.count <= 120, q != AskStarters.summarize else { return }

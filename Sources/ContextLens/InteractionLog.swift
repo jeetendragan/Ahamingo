@@ -57,6 +57,8 @@ final class InteractionLog: @unchecked Sendable {
     /// Bytes in the folder, kept up to date on `queue`; nil until counted.
     private var bytes: Int?
     private let fixedLimit: Int?
+    /// Chats deleted since launch: nothing more is written about them. Only used on `queue`.
+    private var forgotten: Set<UUID> = []
     /// Only the app itself writes, from launch on: never the unit tests, renders, demos or evals.
     private var live = false
 
@@ -80,6 +82,7 @@ final class InteractionLog: @unchecked Sendable {
         guard enabled else { return }
         let box = Box(fields)
         queue.async { [self] in
+            if let session, forgotten.contains(session) { return }
             let day = directory.appendingPathComponent(Self.day(date), isDirectory: true)
             makeFolder(day)
             var line = Self.clean(box.value) { self.keep($0, in: day) } as? [String: Any] ?? [:]
@@ -223,8 +226,75 @@ final class InteractionLog: @unchecked Sendable {
         return Summary(bytes: Self.size(of: directory), lines: lines, first: days.first?.lastPathComponent)
     }
 
-    func deleteAll() {
+    /// Takes out everything about a deleted chat: its own lines, the menu it was picked in, later menus that offered to
+    /// continue it, and the pictures no other line uses. Works in the background, also when the log is off now.
+    func forget(_ session: UUID, title: String? = nil) {
+        guard live || fixedLimit != nil else { return }
+        queue.async { [self] in
+            forgotten.insert(session)
+            var ids = [session.uuidString]
+            let files = Self.days(in: directory).map { $0.appendingPathComponent("log.jsonl") }
+            for file in files {
+                for line in Self.lines(file) where Self.has(line, ids[0]) {
+                    guard let o = Self.object(line), o["session"] as? String == ids[0], let m = o["menu"] as? String else { continue }
+                    if !ids.contains(m) { ids.append(m) }
+                }
+            }
+            forgotten.formUnion(ids.compactMap(UUID.init(uuidString:)))
+            for file in files { strike(file, ids, title) }
+            bytes = nil
+        }
+    }
+
+    private func strike(_ file: URL, _ ids: [String], _ title: String?) {
+        let all = Self.lines(file)
+        // How a menu names an earlier chat (SmartAction.hint and SmartRanker.prompt).
+        let quoted = title.map { "\"\($0.prefix(60))" + ($0.count <= 60 ? "\"" : "") }
+        let kept = all.filter { line in
+            let named = quoted != nil && (Self.has(line, "earlier lookup") || Self.has(line, "recent lookups"))
+            guard named || ids.contains(where: { Self.has(line, $0) }), let o = Self.object(line) else { return true }
+            if let s = o["session"] as? String, ids.contains(s) { return false }
+            guard named, let quoted, o["type"] as? String == "menu" || o["kind"] as? String == "menu-ranker" else { return true }
+            return !Self.strings(o).contains { $0.contains(quoted) }
+        }
+        guard kept.count < all.count else { return }
+        var left = Data()
+        for l in kept { left += l; left.append(0x0A) }
+        do {
+            try left.write(to: file, options: .atomic)
+            try FileManager.default.setAttributes([.posixPermissions: 0o600], ofItemAtPath: file.path)
+        } catch {
+            lensLog.error("interaction log: couldn't forget a chat: \(error.localizedDescription, privacy: .public)")
+            return
+        }
+        let day = file.deletingLastPathComponent(), pictures = Self.pictures(all).subtracting(Self.pictures(kept))
+        for p in pictures { try? FileManager.default.removeItem(at: day.appendingPathComponent(p)) }
+    }
+
+    private static func lines(_ file: URL) -> [Data] {
+        ((try? Data(contentsOf: file)) ?? Data()).split(separator: 0x0A).map { Data($0) }
+    }
+    private static func has(_ line: Data, _ s: String) -> Bool { line.range(of: Data(s.utf8)) != nil }
+    private static func object(_ line: Data) -> [String: Any]? { (try? JSONSerialization.jsonObject(with: line)) as? [String: Any] }
+    private static func strings(_ v: Any) -> [String] {
+        switch v {
+        case let s as String: [s]
+        case let a as [Any]: a.flatMap(strings)
+        case let d as [String: Any]: d.values.flatMap(strings)
+        default: []
+        }
+    }
+    /// The names of the pictures these lines use.
+    private static func pictures(_ lines: [Data]) -> Set<String> {
+        var out: Set<String> = []
+        for l in lines { for m in String(decoding: l, as: UTF8.self).matches(of: #/"([0-9a-f]{16}\.jpg)"/#) { out.insert(String(m.1)) } }
+        return out
+    }
+
+    /// `forgetting`: chats that were deleted with it, so one still open doesn't write there again.
+    func deleteAll(forgetting ids: [UUID] = []) {
         queue.sync {
+            forgotten.formUnion(ids)
             for d in Self.days(in: directory) { try? FileManager.default.removeItem(at: d) }
             bytes = nil
         }

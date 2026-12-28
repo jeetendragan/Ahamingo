@@ -1,6 +1,7 @@
 import AppKit
 import Carbon.HIToolbox
 import ApplicationServices
+import Combine
 import SwiftUI
 
 @main
@@ -16,6 +17,8 @@ struct ContextLensMain {
         SiteDemo.runIfAsked()
         EditDemo.runIfAsked()
         KeyCheck.runIfAsked()
+        UpdateTest.runIfAsked()
+        Updater.renderIfAsked()
         let app = NSApplication.shared
         let delegate = AppDelegate()
         app.delegate = delegate
@@ -25,7 +28,7 @@ struct ContextLensMain {
 }
 
 @MainActor
-final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
+final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMenuDelegate, NSMenuItemValidation {
     private var statusItem: NSStatusItem?
     private var hotKey: HotKey?
     private var editHotKey: HotKey?
@@ -50,6 +53,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
     private var hintItem: NSMenuItem?
     private var editHintItem: NSMenuItem?
     private var askHintItem: NSMenuItem?
+    private var updateItem: NSMenuItem?
+    private var updateWatch: AnyCancellable?
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         OneCopy.check()
@@ -92,6 +97,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
 
         TourWindow.shared.onClose = { [weak self] in self?.windowClosed() }
         FreeSetup.shared.resume()   // engine we installed, and an unfinished download, carry on
+        Updater.shared.answering = { [weak self] in self?.lens.answering == true || HomeModel.shared.answering }
+        Updater.shared.unsent = { [weak self] in self?.lens.unsent == true || !HomeModel.shared.vm.draft.trimmed.isEmpty }
+        Updater.shared.start()
         // First launch: the welcome tour asks for the permissions and sets up the AI.
         guard Tour.done else { return showTour() }
 
@@ -104,7 +112,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         let atLogin = event?.paramDescriptor(forKeyword: keyAEPropData)?.enumCodeValue == keyAELaunchedAsLogInItem
         // Opened by macOS because "Ask Ahamingo" was picked while it wasn't running → only the menu, no window.
         let forService = notification.userInfo?[NSApplication.launchIsDefaultUserInfoKey] as? Bool == false
-        if (!atLogin && !forService) || !AppSettings.shared.isReady {
+        // Opened again by its own update → a word in the menu bar, no window.
+        let updated = UserDefaults.standard.volatileDomain(forName: UserDefaults.argumentDomain)["updated"] != nil
+        if updated { sayBesideIcon("Updated") }
+        if (!atLogin && !forService && !updated) || !AppSettings.shared.isReady {
             showHome()
         }
     }
@@ -275,6 +286,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         askHintItem = askHint
         menu.addItem(.separator())
 
+        if Updater.shared.enabled {
+            let update = NSMenuItem(title: "", action: #selector(updateClicked), keyEquivalent: "")
+            update.target = self
+            menu.addItem(update)
+            updateItem = update
+        }
 
         let past = NSMenuItem(title: "Previous Chats…", action: #selector(showHistory), keyEquivalent: "")
         past.target = self
@@ -304,14 +321,49 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         quit.target = self
         menu.addItem(quit)
 
+        menu.delegate = self
+        menu.autoenablesItems = true
         item.menu = menu
         statusItem = item
+        updateWatch = Updater.shared.objectWillChange.receive(on: RunLoop.main).sink { [weak self] _ in self?.showUpdateState() }
+        showUpdateState()
         // While the free AI downloads, the menu bar shows how far it is.
         FreeSetup.shared.onChange = { [weak self] in
             guard let button = self?.statusItem?.button else { return }
             if let p = FreeSetup.shared.overall { button.title = " \(Int(p * 100))%"; button.imagePosition = .imageLeading }
             else { button.title = "" }
         }
+    }
+
+    private func showUpdateState() {
+        let u = Updater.shared
+        updateItem?.title = switch u.phase {
+        case .installing: "Updating…"
+        case .checking: "Checking for Updates…"
+        case .idle: u.available.map { "Update to \($0.version)…" } ?? "Check for Updates…"
+        }
+        updateItem?.image = u.available == nil ? nil : UpdateDot.image
+        if let button = statusItem?.button { UpdateDot.show(u.dot, on: button) }
+        if u.unannounced, sayBesideIcon("Update available") { u.markAnnounced() }
+    }
+
+    @objc private func updateClicked() { Updater.shared.clicked() }
+
+    func validateMenuItem(_ item: NSMenuItem) -> Bool { item !== updateItem || Updater.shared.phase == .idle }
+
+    /// The dot has done its job once the menu was opened. The line in the menu stays.
+    func menuDidClose(_ menu: NSMenu) { Updater.shared.markSeen() }
+
+    /// A few words beside the menu bar icon that go away by themselves. Nothing pops up or takes the keyboard, and a click
+    /// opens the menu as always. False when there's no room for them now: other words, or the model's download, are there.
+    @discardableResult private func sayBesideIcon(_ words: String) -> Bool {
+        guard let button = statusItem?.button, FreeSetup.shared.overall == nil, button.title.isEmpty else { return false }
+        UpdateDot.say(words, on: button)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 6) { [weak self] in
+            if button.title == " " + words { button.title = "" }
+            self?.showUpdateState()   // something may have been waiting for the room
+        }
+        return true
     }
 
     /// Opening the app: the main screen, ready for a question, once the AI is set up.

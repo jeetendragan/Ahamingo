@@ -60,6 +60,12 @@ The first time it opens, a welcome tour sets everything up:
 2. **Screen Recording** helps with PDFs, images and Chrome. It's optional, and so is **Microphone**, for spoken questions.
 3. **The free model** downloads in the background with [Ollama](https://ollama.com), which runs it, and [SearXNG](https://docs.searxng.org), which searches the web for it.
 
+### Updating
+
+When there's a new version, a small pink dot appears on the menu bar icon, and a short note in the main window and on one card a day says what's new. **Later** puts the note away for a week. After you choose to update, Ahamingo downloads it, checks that it really comes from us, and opens again. Chats, settings and permissions stay. Nothing is installed until you click.
+
+Versions 1.0.0 to 1.0.2 can't do this. To move on from one of them, quit Ahamingo, then follow the install steps above once more and choose **Replace**.
+
 To remove Ahamingo, quit it, then delete `/Applications/Ahamingo.app` and `~/Library/Application Support/Context Lens` (the app's earlier name). Models are in `~/.ollama`.
 
 ### Keeping permissions across rebuilds
@@ -75,6 +81,7 @@ Ahamingo reads the screen only when you use a shortcut or its menu commands. It 
 | **With a model on your Mac** | What you look at stays on your Mac, unless you send it as feedback. The words it searches for go to search engines, and it may open result pages to read them. |
 | **With Claude** | The text around your pointer, the app and window name, the page address and a small picture around the pointer go to Anthropic. You can turn the picture off. |
 | **For photos and maps** | The name of a person or place a card is about goes to Wikipedia or Apple Maps. |
+| **To check for updates** | When it opens and once a day, Ahamingo fetches one small file from GitHub. The request is the same from every Mac: it has no name, ID, version or settings in it. Like any website, GitHub sees your internet address. GitHub shows us only how many times the file was fetched. Turn it off in **Settings › General**. |
 | **When you send feedback** | Thumbs up or down opens a preview of everything that would be sent: what you looked at, your question, the answer, its sources, your note, the model and the app version. Edit or remove any of it, then press Send or Cancel. It goes over a secure connection to a database at Cloudflare that only the people who make Ahamingo can open, and it's deleted within 30 days. Your name, the app or page you were in and screenshots aren't included. Feedback has no name on it, so one entry can't be found and deleted early. |
 | **Kept on your Mac** | Previous chats, usage stats and your keys. Delete chats and stats, or stop keeping them, in **Settings › Privacy**. |
 | **Never read** | Password fields. |

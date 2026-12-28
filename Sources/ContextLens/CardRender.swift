@@ -192,6 +192,14 @@ enum CardRender {
             CardHistory.shared.showOnly(HistorySamples.all)
             let dir = URL(fileURLWithPath: args[i + 1], isDirectory: true)
             try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+            HistorySection.sampleLog = 48_200_000
+            let a = ClearHistory.question(chats: 38, log: true)
+            a.window.appearance = app.appearance
+            a.layout()
+            if let v = a.window.contentView, let rep = v.bitmapImageRepForCachingDisplay(in: v.bounds) {
+                v.cacheDisplay(in: v.bounds, to: rep)
+                try? rep.representation(using: .png, properties: [:])?.write(to: dir.appendingPathComponent("clear-history.png"))
+            }
             for s in SettingsSection.allCases where s != .health {
                 let host = NSHostingView(rootView: SettingsView(initial: s).frame(width: 960, height: height)
                     .environment(\.colorScheme, dark ? .dark : .light))
@@ -257,6 +265,58 @@ enum CardRender {
             CardHistory.shared.showOnly([]); wait(2.6); shot("no-chats")
             exit(0)
         }
+        if let i = args.firstIndex(of: "--render-swipe"), i + 1 < args.count {
+            // Swiping a chat away, in the window's list and in the pop-up. Made-up chats. Optional: dark, frames.
+            let dark = args.contains("dark")
+            let app = NSApplication.shared
+            app.setActivationPolicy(.prohibited)
+            app.appearance = NSAppearance(named: dark ? .darkAqua : .aqua)
+            GlassBackground.withinWindow = true
+            let dir = URL(fileURLWithPath: args[i + 1], isDirectory: true)
+            try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+            func wait(_ s: Double) { RunLoop.main.run(until: Date().addingTimeInterval(s)) }
+            func window(_ v: some View, _ size: NSSize) -> NSWindow {
+                let w = NSWindow(contentRect: NSRect(origin: NSPoint(x: -20000, y: -20000), size: size), styleMask: [.borderless], backing: .buffered, defer: false)
+                w.contentView = NSHostingView(rootView: v.background(Color(nsColor: .windowBackgroundColor)))
+                w.setContentSize(size)
+                w.orderFrontRegardless()
+                return w
+            }
+            func shot(_ w: NSWindow, _ name: String) {
+                guard let v = w.contentView else { return }
+                v.layoutSubtreeIfNeeded()
+                let rep = v.bitmapImageRepForCachingDisplay(in: v.bounds)!
+                v.cacheDisplay(in: v.bounds, to: rep)
+                try? rep.representation(using: .png, properties: [:])?.write(to: dir.appendingPathComponent("\(name).png"))
+            }
+            let side = HistoryModel(), pop = HistoryModel()
+            for (vm, name) in [(side, "side"), (pop, "popup")] {
+                CardHistory.shared.showOnly(HistorySamples.all)
+                let id = CardHistory.shared.cards[1].id
+                let s = SwipeRow()
+                s.delete = { CardHistory.shared.delete($0) }
+                vm.swipe = s
+                vm.highlighted = -1
+                let w = name == "side"
+                    ? window(ChatList(vm: vm, accent: PersonaStore.active.color, narrow: true, focus: false, titles: true).padding(10), NSSize(width: 240, height: 300))
+                    : window(HistoryView(vm: vm, onClose: {}), HistoryView.size)
+                wait(0.4)
+                var n = 0
+                func f() { if args.contains("frames") { shot(w, String(format: "\(name)-%03d", n)); n += 1 } }
+                for _ in 0..<10 { f() }
+                shot(w, "\(name)-rest")
+                _ = s.take(.began, over: id)
+                for _ in 0..<14 { _ = s.take(.moved, dx: -SwipeRow.shows / 12); wait(0.03); f() }
+                _ = s.take(.ended)
+                for _ in 0..<30 { wait(0.03); f() }
+                shot(w, "\(name)-open")
+                s.finish(id)
+                for _ in 0..<26 { wait(0.03); f() }
+                shot(w, "\(name)-deleted")
+                w.orderOut(nil)
+            }
+            exit(0)
+        }
         if let i = args.firstIndex(of: "--render-history"), i + 1 < args.count {
             // Previous chats, with sample cards (nothing read from or written to disk).
             let dark = args.contains("dark")
@@ -283,6 +343,7 @@ enum CardRender {
         }
         if let i = args.firstIndex(of: "--render-smart"), i + 1 < args.count {
             // The one-shortcut menu in three places: your own text in a doc, a paper, a web page with nothing selected.
+            if args.contains("update") { Updater.shared.pretend(Updater.sample) }
             let dark = args.contains("dark")
             let app = NSApplication.shared
             app.setActivationPolicy(.prohibited)
@@ -359,6 +420,7 @@ enum CardRender {
             exit(0)
         }
         guard let i = args.firstIndex(of: "--render-card"), i + 1 < args.count else { return }
+        if args.contains("update") { Updater.shared.pretend(Updater.sample) }   // an update is waiting
         let out = URL(fileURLWithPath: args[i + 1])
         let extra = Set(args.dropFirst(i + 2))
         let dark = extra.contains("dark")

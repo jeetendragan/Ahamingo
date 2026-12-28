@@ -100,6 +100,8 @@ enum AskScope: String {
 struct ScopeLine: View {
     let scope: AskScope
     let working: Bool
+    /// The answer is about the screen, and web pages back it too.
+    var alsoWeb = false
     let accent: Color
     let zoom: CGFloat
     let onSwitch: () -> Void
@@ -107,7 +109,16 @@ struct ScopeLine: View {
 
     private var web: Bool { scope == .general }
     private var status: String {
-        working ? (web ? "Searching the web…" : "Reading this page…") : (web ? "From the web" : "From this page")
+        Self.status(scope, working: working, alsoWeb: alsoWeb)
+    }
+
+    static func status(_ scope: AskScope, working: Bool, alsoWeb: Bool) -> String {
+        switch (scope, working) {
+        case (.general, true): "Searching the web…"
+        case (.general, false): "From the web"
+        case (.screen, true): "Reading this page…"
+        case (.screen, false): alsoWeb ? "From this page and the web" : "From this page"
+        }
     }
     private var other: String { web ? "Use this page" : "Search the web" }
 
@@ -143,7 +154,7 @@ struct ScopeLine: View {
         .padding(.leading, 12)
         .padding(.top, -4)
         .accessibilityElement(children: .combine)
-        .accessibilityLabel(working ? status : (web ? "Answered from the web" : "Answered from this page"))
+        .accessibilityLabel(working ? status : "Answered f" + status.dropFirst())
         .accessibilityAction(named: other) { onSwitch() }
         .animation(.snappy(duration: 0.2), value: scope)
     }

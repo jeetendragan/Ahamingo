@@ -24,6 +24,7 @@ final class HomeModel: ObservableObject {
 
     /// Chats left while their answer was being written. They finish and are saved.
     private var busy: [UUID: LensViewModel] = [:]
+    var answering: Bool { vm.isWorking || !busy.isEmpty }
     private var opened = Date()
     /// The chat showing has been in the saved list, so its absence means it was deleted.
     private var listed = false
@@ -116,7 +117,7 @@ final class HomeModel: ObservableObject {
     /// The chat showing was deleted from the list: back to a new one.
     private func listChanged() {
         let there = CardHistory.shared.cards.contains { $0.id == vm.savedID }
-        if there { listed = true } else if listed, !vm.isWorking { newChat() }
+        if there { listed = true } else if listed { newChat() }
     }
 
     // MARK: Keys
@@ -189,8 +190,17 @@ private struct HomeChat: View {
     var body: some View {
         if vm.choosing {
             Welcome(vm: vm, hello: hello)
+                .overlay(alignment: .topTrailing) { UpdateCorner(first: true) }
+                .overlay {
+                    GeometryReader { g in
+                        UpdateNotice(short: g.size.height < 620)
+                            .padding(.horizontal, 36).padding(.bottom, 16)   // the box's own edges
+                            .frame(width: g.size.width, height: g.size.height, alignment: .bottom)
+                    }
+                }
         } else {
             LensView(vm: vm, onClose: {}, onPreview: { HomeModel.shared.preview(vm, $0, $1) }, inWindow: true)
+                .overlay(alignment: .topTrailing) { UpdateCorner(first: false) }
                 .transition(.opacity)
         }
     }

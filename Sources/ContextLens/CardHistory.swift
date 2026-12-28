@@ -120,7 +120,8 @@ final class CardHistory: ObservableObject {
     func showOnly(_ list: [SavedCard]) { loaded = true; cards = list.sorted { $0.updated > $1.updated } }
 
     func save(_ card: SavedCard) {
-        guard Self.enabled else { return }
+        // An answer that was still being written, or a card still open, doesn't bring a deleted chat back.
+        guard Self.enabled, !gone.contains(card.id) else { return }
         load()
         cards.removeAll { $0.id == card.id }
         cards.insert(card, at: 0)
@@ -128,15 +129,32 @@ final class CardHistory: ObservableObject {
         while cards.count > Self.limit, let old = cards.popLast() { remove(file: old.id) }
     }
 
+    /// Deleted for good while the app has been open.
+    private var gone: Set<UUID> = []
+
+    /// For good: the file, its questions in the box's suggestions, the menu pick that opened it, and its part of the interaction log.
     func delete(_ id: UUID) {
-        cards.removeAll { $0.id == id }
+        load()
+        gone.insert(id)
         remove(file: id)
+        let card = cards.first { $0.id == id }
+        cards.removeAll { $0.id == id }
+        if let card {
+            TypingFeel.forget(card.turns.compactMap(\.question))
+            SmartHistory.shared.forget(card)
+        }
+        InteractionLog.shared.forget(id, title: card?.title)
     }
 
-    func deleteAll() {
+    /// Every chat, for good, also files that can't be read any more. Returns their ids. What else is kept about them: ClearHistory.
+    func deleteAll() -> [UUID] {
         load()
-        for c in cards { remove(file: c.id) }
+        let ids = cards.map(\.id)
+        gone.formUnion(ids)
+        let files = (try? FileManager.default.contentsOfDirectory(at: dir, includingPropertiesForKeys: nil)) ?? []
+        for f in files where f.pathExtension == "json" { try? FileManager.default.removeItem(at: f) }
         cards = []
+        return ids
     }
 
     private func file(_ id: UUID) -> URL { dir.appendingPathComponent(id.uuidString + ".json") }
@@ -163,6 +181,8 @@ final class HistoryModel: ObservableObject {
     @Published var searching = false
     /// Bumped to put the keyboard in the search box (⌘F).
     @Published var focusTick = 0
+    /// For renders: a row held part of the way.
+    var swipe: SwipeRow?
     let store = CardHistory.shared
     var open: ((SavedCard) -> Void)?
 

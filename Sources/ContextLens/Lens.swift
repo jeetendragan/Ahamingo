@@ -1271,6 +1271,9 @@ final class LensController {
             if top is LensCard { Tour.note(.card) } else if top is WebCard { Tour.note(.preview) }
         }
     }
+    /// An answer is being written in one of the cards.
+    var answering: Bool { cards.contains { ($0 as? LensCard)?.vm.isWorking == true } }
+    var unsent: Bool { cards.contains { ($0 as? LensCard)?.vm.draft.trimmed.isEmpty == false } }
     private let previewSize = NSSize(width: 560, height: 680)
     private var keyMonitor: Any?
     private var pinchMonitor: Any?

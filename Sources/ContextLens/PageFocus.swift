@@ -2,7 +2,7 @@ import AppKit
 
 /// Where a source page should open: the words the answer linked, the sentence they were in, and the text the model
 /// read from that page (Claude's cited text, or the snippet a local model's search returned). The preview scrolls to
-/// the best match and flashes it.
+/// the best match and highlights it until the page is closed.
 struct PageFocus: Equatable {
     var label = ""
     var sentence = ""
@@ -33,7 +33,7 @@ struct PageFocus: Equatable {
         return ns.substring(with: NSRange(location: start, length: end - start)).trimmed
     }
 
-    /// The script that finds the passage and flashes it. It keeps trying for a while, since pages like Reddit build
+    /// The script that finds the passage and highlights it. It keeps trying for a while, since pages like Reddit build
     /// their text after the load finishes. Runs once per page.
     var script: String {
         let spec: [String: Any] = ["label": label, "sentence": sentence, "quotes": quotes.map { String($0.prefix(1500)) }]
@@ -168,24 +168,40 @@ struct PageFocus: Equatable {
         if (to - from > 160) return null;
         return rangeOf(f, from, to - from);
       }
-      function flash(r) {
+      // Marks the passage and keeps it marked: bright at first, then a little softer so the words read easily. The marks
+      // lie over the page rather than in it, so they're put back in place whenever the page moves its text.
+      function mark(r) {
         const el = r.startContainer.nodeType === 1 ? r.startContainer : r.startContainer.parentElement;
         el.scrollIntoView({ block: 'center', inline: 'nearest' });
-        setTimeout(() => {
-          const marks = [];
-          for (const x of r.getClientRects()) {
-            if (x.width < 1 || x.height < 1) continue;
+        const root = document.documentElement;
+        let marks = [], was = '', soft = false, due = false;
+        const place = () => {
+          due = false;
+          const at = [...r.getClientRects()].filter(x => x.width >= 1 && x.height >= 1)
+            .map(x => [x.left + scrollX - 1, x.top + scrollY, x.width + 2, x.height]);
+          const now = at.map(x => x.map(Math.round)).join(';');
+          if (now === was && marks.every(m => m.isConnected)) return;
+          was = now;
+          marks.forEach(m => m.remove());
+          marks = at.map(([x, y, w, h]) => {
             const m = document.createElement('div');
             m.setAttribute('data-accha-mark', '');
             m.style.cssText = 'position:absolute;pointer-events:none;z-index:2147483647;border-radius:4px;' +
-              'background:rgba(255,196,0,.42);box-shadow:0 0 0 2px rgba(255,196,0,.42);transition:opacity .7s ease;opacity:1;' +
-              `left:${x.left + scrollX - 1}px;top:${y(x)}px;width:${x.width + 2}px;height:${x.height}px`;
-            document.documentElement.appendChild(m); marks.push(m);
-          }
-          setTimeout(() => marks.forEach(m => m.style.opacity = '0'), 1500);
-          setTimeout(() => marks.forEach(m => m.remove()), 2400);
+              'background:rgba(255,196,0,.42);box-shadow:0 0 0 2px rgba(255,196,0,.42);transition:opacity .7s ease;' +
+              `opacity:${soft ? .7 : 1};left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
+            root.appendChild(m);
+            return m;
+          });
+        };
+        const later = () => { if (!due) { due = true; setTimeout(place, 16) } };
+        setTimeout(() => {
+          place();
+          addEventListener('resize', later);
+          addEventListener('scroll', later, { capture: true, passive: true });   // text in a box that scrolls by itself
+          new ResizeObserver(later).observe(document.body);
+          setInterval(later, 1000);                                             // anything else that shifts the text
+          setTimeout(() => { soft = true; marks.forEach(m => m.style.opacity = '.7') }, 1500);
         }, 120);
-        function y(x) { return x.top + scrollY }
       }
       let tries = 0, last = null;
       return new Promise(done => {
@@ -194,7 +210,7 @@ struct PageFocus: Equatable {
           const hit = find();
           // A word-for-word hit is taken at once; a looser one only once the page has stopped changing.
           const sure = hit && (hit.how !== 'similar' || (last && last.how === 'similar' && last.s === hit.s) || tries >= 6);
-          if (sure && hit.s >= 0.45) { window.__acchaFocus = hit.how; flash(hit.r); done(hit.how + ' ' + hit.s.toFixed(2) + '|' + hit.r.toString().replace(/\s+/g, ' ').trim().slice(0, 200)); return }
+          if (sure && hit.s >= 0.45) { window.__acchaFocus = hit.how; mark(hit.r); done(hit.how + ' ' + hit.s.toFixed(2) + '|' + hit.r.toString().replace(/\s+/g, ' ').trim().slice(0, 200)); return }
           last = hit;
           if (tries >= 16) { window.__acchaFocus = 'none'; done('none'); return }
           setTimeout(attempt, 600);
@@ -265,9 +281,23 @@ enum FocusCheck {
                 let norm = { (s: String) in s.lowercased().components(separatedBy: CharacterSet.alphanumerics.inverted).filter { !$0.isEmpty }.joined(separator: " ") }
                 let ok = c.expect.map { norm(found).contains(norm($0)) } ?? r.hasPrefix("none")
                 if !ok { failed += 1 }
+                if i == 0 {
+                    // Still there once it used to have faded, and still on its words after the preview changes width.
+                    try? await Task.sleep(for: .seconds(3))
+                    web.panel.setContentSize(NSSize(width: 400, height: 680))
+                    try? await Task.sleep(for: .milliseconds(1500))
+                    let spot = await web.run("""
+                    const m = [...document.querySelectorAll('[data-accha-mark]')].map(e => e.getBoundingClientRect());
+                    const p = [...document.querySelectorAll('p')].find(e => e.textContent.includes('IBSF')).getBoundingClientRect();
+                    return [innerWidth, JSON.stringify(m.map(x => [x.left, x.top, x.right, x.bottom].map(Math.round))), JSON.stringify([p.left, p.top, p.right, p.bottom].map(Math.round)), m.length > 1 && m.every(x => x.top >= p.top - 2 && x.bottom <= p.bottom + 2 && x.left >= p.left - 4 && x.right <= p.right + 4)].join(' ');
+                    """) as? String ?? "no answer"
+                    let stays = spot.hasPrefix("400 ") && spot.hasSuffix("true")
+                    if !stays { failed += 1 }
+                    print(stays ? "ok  " : "FAIL", "highlight stays, and follows its words →", spot)
+                }
                 print(ok ? "ok  " : "FAIL", c.name, "→", r)
                 if let at = CommandLine.arguments.firstIndex(of: "--focus-test"), at + 1 < CommandLine.arguments.count {
-                    try? await Task.sleep(for: .milliseconds(400))   // the flash is on by now
+                    try? await Task.sleep(for: .milliseconds(400))   // the highlight is on by now
                     if let img = await web.snapshot(), let tiff = img.tiffRepresentation,
                        let png = NSBitmapImageRep(data: tiff)?.representation(using: .png, properties: [:]) {
                         try? png.write(to: URL(fileURLWithPath: CommandLine.arguments[at + 1]).appendingPathComponent("focus-\(i).png"))

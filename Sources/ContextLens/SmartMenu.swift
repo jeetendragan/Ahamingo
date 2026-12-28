@@ -237,7 +237,7 @@ struct SmartMenuView: View {
 
     private var field: some View {
         HStack(spacing: 7) {
-            AcchaMark(size: 12.5, color: Self.accent.opacity(0.9))
+            UpdateMark { AcchaMark(size: 12.5, color: Self.accent.opacity(0.9)) }
             TextField("", text: $vm.draft, prompt: Text(vm.cues.editable ? "Ask, or say how to change it…" : "Ask anything…"))
                 .textFieldStyle(.plain)
                 .font(.system(size: 13))

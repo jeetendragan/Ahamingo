@@ -8,6 +8,8 @@ cd "$(dirname "$0")"
 # HOOKS=1: a test build that Scripts/lens-debug.swift can drive. Any program can, so don't leave it installed.
 FLAGS=()
 if [ "${HOOKS:-}" = "1" ]; then FLAGS=(-Xswiftc -DACCHA_HOOKS); fi
+# TRIAL=1: updates come from a folder on this Mac (Scripts/update-trial.sh). Never release it.
+if [ "${TRIAL:-}" = "1" ]; then FLAGS+=(-Xswiftc -DACCHA_UPDATE_TRIAL); fi
 swift build -c release ${FLAGS[@]+"${FLAGS[@]}"}
 
 # NAME: what the app is called.
@@ -22,6 +24,7 @@ cp -R Resources/Autoconsent "$APP/Contents/Resources/Autoconsent"  # answers coo
 # Which code this is, for the interaction log.
 REV="$(git describe --always --dirty 2>/dev/null || echo unknown) ($(git branch --show-current 2>/dev/null || true))"
 if [ "${HOOKS:-}" = "1" ]; then REV="$REV TEST BUILD"; fi
+if [ "${TRIAL:-}" = "1" ]; then REV="$REV UPDATE TRIAL"; fi
 /usr/libexec/PlistBuddy -c "Add :AcchaBuild string $REV" "$APP/Contents/Info.plist"
 /usr/libexec/PlistBuddy -c "Set :CFBundleName $NAME" -c "Set :CFBundleDisplayName $NAME" "$APP/Contents/Info.plist"
 

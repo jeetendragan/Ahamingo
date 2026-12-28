@@ -71,6 +71,19 @@ enum ModelEval {
                         Task.detached { await local.prefill(system: system, messages: [["role": "user", "content": content]]) }
                         try? await Task.sleep(for: .milliseconds(ms))
                     }
+                    // EVAL_WORDS=<file>: {case: search words}. EVAL_WORDS_ONLY=1 fills it in and writes no cards.
+                    if let f = ProcessInfo.processInfo.environment["EVAL_WORDS"], let local = cards as? OllamaClient {
+                        let u = URL(fileURLWithPath: f), id = c["id"] as? String ?? ""
+                        var all = (try? JSONSerialization.jsonObject(with: Data(contentsOf: u))) as? [String: String] ?? [:]
+                        if ProcessInfo.processInfo.environment["EVAL_WORDS_ONLY"] != nil {
+                            if all[id] == nil {
+                                all[id] = try await local.wordsOnly(system: Prompt.system(at: ctx.capturedAt), messages: [["role": "user", "content": content]])
+                                try JSONSerialization.data(withJSONObject: all, options: [.prettyPrinted, .sortedKeys]).write(to: u)
+                            }
+                            continue
+                        }
+                        OllamaClient.fixedWords = all[id]
+                    }
                     try await cards.stream(
                         system: general ? Prompt.general : Prompt.system(at: ctx.capturedAt), messages: [["role": "user", "content": content]], overrides: [:]) { e in
                         switch e {
