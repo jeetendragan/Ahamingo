@@ -153,7 +153,7 @@ final class HomeModel: ObservableObject {
             }
         }
         if vm.feedbackOpen {
-            if event.keyCode == 53 { vm.closeFeedback(); return true }
+            if event.keyCode == 53 { vm.cancelFeedback(); return true }
             return false
         }
         if event.keyCode == 53, vm.voice.isBusy { vm.voice.cancel(); return true }

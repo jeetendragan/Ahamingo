@@ -695,7 +695,7 @@ struct PrivacyPane: View {
                     Text("Counts and timings. No text.")
                 }
                 HStack {
-                    Text(deleted ? "Deleted." : "Nothing here is ever uploaded.").font(.caption).foregroundStyle(.secondary)
+                    Text(deleted ? "Deleted." : "Nothing here is uploaded, unless you send feedback on an answer.").font(.caption).foregroundStyle(.secondary)
                     Spacer()
                     Button("Delete It All…", role: .destructive) { confirm = true }
                 }

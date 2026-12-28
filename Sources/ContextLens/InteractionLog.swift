@@ -13,8 +13,7 @@ import Foundation
 //   `model`, `system`, `messages`, `response`, `outcome`, `firstTextMs`, `totalMs`, tokens, `cost`, `context` (app, window,
 //   url, selection, screenshot…), `settings`, `promptVersion`, `build`
 // - menu: the one-shortcut menu, with what it offered and what was picked
-// - rating: thumbs up or down on an answer (`answer` is the model line's `id`), with a `reason` for a down and a `note` in your words;
-//   each change is a new line, and the last one counts
+// - rating: feedback that was sent on an answer (`answer` is the model line's `id`): the thumb, with a `reason` for a down and a `note`
 // - card_closed, edit_closed: what became of it: the signals to learn from
 // - everything the health metrics record, as `event`
 
@@ -476,9 +475,4 @@ struct AnswerSignals {
         if let answeredAt { f["msAfterAnswer"] = Int(Date().timeIntervalSince(answeredAt) * 1000) }
         return f
     }
-}
-
-enum Rating: String {
-    case up, down
-    static let reasons = ["Wrong facts", "Wrong thing", "Missed the point", "Too long", "Too slow"]
 }

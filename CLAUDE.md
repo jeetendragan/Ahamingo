@@ -24,6 +24,7 @@ The app was called Context Lens, then Accha. The package, executable, bundle ID,
 - `FreeSetup.swift`, `Onboarding.swift`: the free model and search, and the welcome tour.
 - `CookiePopups.swift`: DuckDuckGo's autoconsent in previews.
 - `KeyVault.swift`, `Keys/`: keys in the Keychain through a small XPC service. Don't edit `Keys/` casually: a new build of it makes macOS ask for a password once per key.
+- `Feedback.swift`, `feedback-server/`: a thumb on a card opens a sheet with everything that would be sent; only Send sends it, to a Cloudflare Worker that can only take feedback in. Never add a field the sheet doesn't show, and keep the limits in `FeedbackDraft` and `worker.js` the same. Test runs never reach the real server. `feedback-server/README.md` has the tests.
 - `CardHistory.swift`, `Metrics.swift`, `InteractionLog.swift`: chats, stats and an optional log (off by default), all local.
 
 ## Gotchas

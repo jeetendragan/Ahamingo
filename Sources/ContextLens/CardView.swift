@@ -187,6 +187,12 @@ struct LensView: View {
         }
         .transition(.opacity)
     }
+
+    /// Everything that would be sent, over the conversation until Send or Cancel.
+    @ViewBuilder private var feedback: some View {
+        if vm.feedbackOpen { FeedbackSheet(vm: vm, accent: accent.color, zoom: zoom).transition(.opacity) }
+    }
+
     private var hasRail: Bool { vm.size == .full && width - (beside ? Self.besideWidth : 0) >= 900 && (railPlace != nil || !vm.sources.isEmpty) }
     @State private var copied = false
     @ObservedObject private var speech = PersonaVoice.shared
@@ -217,6 +223,7 @@ struct LensView: View {
                 VStack(alignment: .leading, spacing: 0) { conversation }
                 if hasRail { rail.transition(.opacity) }
             }
+            .overlay { feedback }
         }
         .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
         .animation(.easeOut(duration: 0.3), value: vm.sources.isEmpty)
@@ -237,6 +244,7 @@ struct LensView: View {
                 if hasRail { rail.transition(.opacity) }
             }
             .overlay(alignment: .topLeading) { if vm.chatsOpen, vm.size != .full { chatsOver } }
+            .overlay { feedback }
             .animation(.easeOut(duration: Motion.reduced ? 0 : 0.2), value: beside)
             .animation(.easeOut(duration: Motion.reduced ? 0 : 0.15), value: vm.chatsOpen)
         }
@@ -313,10 +321,8 @@ struct LensView: View {
                         .transition(.opacity.combined(with: .move(edge: .bottom)))
                 }
                 if vm.choosing, vm.mode == .ask, vm.menu.isEmpty, !(vm.askShortcut && vm.isReading) { AskHints() }
-                if vm.feedbackOpen {
-                    FeedbackBox(vm: vm, accent: accent.color, zoom: zoom).transition(.opacity)
-                } else if vm.noteSaved {
-                    Label("Feedback saved", systemImage: "checkmark")
+                if vm.thanks {
+                    Label("Sent. Thank you!", systemImage: "checkmark")
                         .font(.system(size: 11.5 * zoom, weight: .medium)).foregroundStyle(.secondary)
                         .padding(.horizontal, 18).padding(.vertical, 5).transition(.opacity)
                 } else if !vm.suggestions.isEmpty, !vm.isWorking, vm.draft.isEmpty, !vm.voice.isBusy {
@@ -388,13 +394,15 @@ struct LensView: View {
                     if reading { speech.stop() } else { speech.speak(last); vm.signals.readAloud += 1 }
                 }
                 .transition(.opacity)
-                if vm.canRate {
-                    HeaderButton(symbol: vm.rating == .up ? "hand.thumbsup.fill" : "hand.thumbsup", help: "Good answer") { vm.rate(.up) }
-                        .transition(.opacity)
-                    HeaderButton(symbol: vm.rating == .down ? "hand.thumbsdown.fill" : "hand.thumbsdown", help: "Bad answer") {
-                        vm.rate(.down)
+                if vm.canRate || vm.feedbackSent {
+                    if vm.canRate || vm.rating == .up {
+                        HeaderButton(symbol: vm.rating == .up ? "hand.thumbsup.fill" : "hand.thumbsup", help: vm.feedbackSent ? "Feedback sent" : "Good answer: send feedback") { vm.rate(.up) }
+                            .transition(.opacity)
                     }
-                    .transition(.opacity)
+                    if vm.canRate || vm.rating == .down {
+                        HeaderButton(symbol: vm.rating == .down ? "hand.thumbsdown.fill" : "hand.thumbsdown", help: vm.feedbackSent ? "Feedback sent" : "Bad answer: send feedback") { vm.rate(.down) }
+                            .transition(.opacity)
+                    }
                 }
             }
             HeaderButton(symbol: copied ? "checkmark" : "square.on.square", help: "Copy") {
@@ -696,68 +704,6 @@ struct RailTitle: View {
     let text: String
     init(_ text: String) { self.text = text }
     var body: some View { Text(text).font(.system(size: 12, weight: .semibold)).foregroundStyle(.secondary) }
-}
-
-/// After a thumb: what was off (for a thumbs down) and a short note in your own words, both optional.
-/// The thumb itself is already kept.
-private struct FeedbackBox: View {
-    @ObservedObject var vm: LensViewModel
-    let accent: Color
-    let zoom: CGFloat
-    @FocusState private var focused: Bool
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 7) {
-            if vm.rating == .down {
-                ScrollView(.horizontal, showsIndicators: false) {
-                    HStack(spacing: 6) {
-                        ForEach(Rating.reasons, id: \.self, content: chip)
-                    }
-                    .padding(.horizontal, 14)
-                }
-            }
-            HStack(spacing: 8) {
-                TextField(vm.rating == .up ? "What was good? (optional)" : "What should it have said? (optional)", text: $vm.note)
-                    .textFieldStyle(.plain)
-                    .font(.system(size: 12.5 * zoom))
-                    .tint(accent)
-                    .focused($focused)
-                    .onSubmit { vm.sendNote() }
-                    .accessibilityLabel("Feedback on this answer")
-                Button(vm.note.trimmed.isEmpty ? "Done" : "Save") { vm.sendNote() }
-                    .buttonStyle(.plain)
-                    .font(.system(size: 11.5 * zoom, weight: .semibold))
-                    .foregroundStyle(accent)
-                    .help("Return saves, Esc skips")
-            }
-            .padding(.horizontal, 11)
-            .padding(.vertical, 7)
-            .background(RoundedRectangle(cornerRadius: 9, style: .continuous).fill(accent.opacity(0.07)))
-            .overlay(RoundedRectangle(cornerRadius: 9, style: .continuous).strokeBorder(accent.opacity(0.28), lineWidth: 0.5))
-            .padding(.horizontal, 14)
-        }
-        .padding(.vertical, 4)
-        .task {
-            try? await Task.sleep(for: .milliseconds(50))
-            focused = true
-        }
-        .onChange(of: vm.rating) { focused = true }
-        .onChange(of: vm.reason) { focused = true }
-    }
-
-    private func chip(_ r: String) -> some View {
-        let on = vm.reason == r
-        return Button { vm.pickReason(r) } label: {
-            Text(r).font(.system(size: 11.5 * zoom)).foregroundStyle(on ? Color.white : Color.primary)
-                .padding(.horizontal, 9).frame(minHeight: 24 * zoom)
-                .background(Capsule().fill(on ? accent : accent.opacity(0.12)))
-                .overlay(Capsule().strokeBorder(accent.opacity(0.25), lineWidth: 0.5))
-                .contentShape(Capsule())
-        }
-        .buttonStyle(.plain)
-        .fixedSize()
-        .accessibilityAddTraits(on ? .isSelected : [])
-    }
 }
 
 struct Hairline: View {

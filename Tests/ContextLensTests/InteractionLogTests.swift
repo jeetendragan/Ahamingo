@@ -117,29 +117,28 @@ import Testing
         #expect(!s.lowercased().contains("apikey"))
     }
 
-    @Test func aNoteIsKeptWhenTheCardMovesOn() async throws {
+    @Test func onlySentFeedbackIsLogged() async throws {
         let l = fresh(), before = InteractionLog.shared
         InteractionLog.shared = l
         defer { InteractionLog.shared = before }
         let vm = LensViewModel()
-        func settle() async throws { for _ in 0..<100 where vm.isWorking || !vm.answered { try await Task.sleep(for: .milliseconds(20)) } }
+        vm.deliver = { _ in }
+        func settle() async throws { for _ in 0..<100 where vm.isWorking || !vm.canRate { try await Task.sleep(for: .milliseconds(20)) } }
         vm.begin(.explain, context: context(), client: Canned(events: [.text("# Rubin\nA platform."), .stopped(reason: "end_turn")]))
         try await settle()
-        vm.rate(.up); vm.note = "dropped"; vm.closeFeedback()     // Esc
-        vm.rate(.up); vm.rate(.up); vm.note = "short and right"
-        vm.ask("When does it ship?")                              // a follow-up, without Return in the box first
+        vm.rate(.up); vm.outgoing?.note = "dropped"; vm.cancelFeedback()
+        vm.rate(.down); vm.outgoing?.note = "left open"
+        vm.ask("When does it ship?")                              // a follow-up instead of Send
         #expect(vm.rating == nil && !vm.feedbackOpen)
         try await settle()
-        vm.rate(.down); vm.note = "no date"
-        vm.logClosed(lifetimeMs: 1, pinned: false, previews: 0)   // closed, without Return
+        vm.rate(.down); vm.outgoing?.note = "no date"
+        vm.sendFeedback()
+        for _ in 0..<100 where !vm.feedbackSent { try await Task.sleep(for: .milliseconds(20)) }
         vm.cancel()
         let mine = try lines(l).filter { $0["session"] as? String == vm.savedID.uuidString }
-        let noted = mine.filter { $0["note"] != nil }
-        #expect(noted.compactMap { $0["note"] as? String } == ["short and right", "no date"])
-        #expect(noted.compactMap { $0["rating"] as? String } == ["up", "down"])
-        // Each points at its own answer.
-        let answers = mine.filter { ["explain", "follow-up"].contains($0["kind"] as? String) }.compactMap { $0["id"] as? String }
-        #expect(noted.compactMap { $0["answer"] as? String } == answers)
+        let rated = mine.filter { $0["type"] as? String == "rating" }
+        #expect(rated.count == 1 && rated[0]["note"] as? String == "no date" && rated[0]["rating"] as? String == "down")
+        #expect(rated.first?["answer"] as? String == mine.last { $0["kind"] as? String == "follow-up" }?["id"] as? String)
     }
 
     @Test func oldestGoesFirstOverTheLimit() throws {
@@ -167,15 +166,13 @@ import Testing
         vm.begin(.explain, context: context(), client: Canned(events: [.text("# Rubin\n_product · GPU_\nNvidia's platform."), .stopped(reason: "end_turn")]))
         for _ in 0..<100 where vm.isWorking || !vm.answered { try await Task.sleep(for: .milliseconds(20)) }
         #expect(vm.canRate)
-        vm.rate(.up); vm.rate(.up)
-        #expect(vm.rating == nil)      // the same thumb takes it back
-        #expect(!vm.feedbackOpen)
-        vm.rate(.down); vm.pickReason("Wrong thing")
-        #expect(vm.feedbackOpen)
-        vm.note = "  Rubin is the chip platform  "
-        vm.sendNote()
-        #expect(!vm.feedbackOpen && vm.noteSaved && vm.note.isEmpty)
-        #expect(vm.rating == .down)
+        vm.deliver = { _ in }
+        vm.rate(.down)
+        vm.outgoing?.reason = "Wrong thing"
+        vm.outgoing?.note = "  Rubin is the chip platform  "
+        vm.sendFeedback()
+        for _ in 0..<100 where !vm.feedbackSent { try await Task.sleep(for: .milliseconds(20)) }
+        #expect(!vm.feedbackOpen && vm.thanks && vm.rating == .down && !vm.canRate)
         vm.signals.copies += 1
         vm.logClosed(lifetimeMs: 1234, pinned: false, previews: 2)
         vm.cancel()

@@ -112,17 +112,23 @@ final class LensViewModel: ObservableObject {
     var signals = AnswerSignals()
     /// The last answer's line in the log, for a rating to point at.
     private var answerID: UUID?
-    /// Thumbs up or down on the last answer.
+    /// The last answer ended with something in it.
+    @Published private(set) var ratable = false
+    /// Thumbs up or down on the last answer: chosen while the feedback sheet is open, kept once it's sent (Feedback.swift).
     @Published private(set) var rating: Rating?
-    /// What was off, for a thumbs down.
-    @Published private(set) var reason: String?
-    /// Feedback being typed under the answer, after either thumb.
-    @Published var note = ""
+    /// The feedback being looked over; nil: the sheet is closed.
+    @Published var outgoing: FeedbackDraft?
+    @Published private(set) var feedbackState = FeedbackState.editing
+    /// The texts the sheet started with, so one that was emptied keeps its place.
+    private(set) var offered: Set<WritableKeyPath<FeedbackDraft, String>> = []
+    var feedbackOpen: Bool { outgoing != nil }
+    @Published private(set) var feedbackSent = false
+    /// "Sent. Thank you!" shows for a moment.
+    @Published private(set) var thanks = false
+    /// How it's sent. Replaced by tests.
+    var deliver: (FeedbackDraft) async throws -> Void = { try await FeedbackBox.send($0) }
     /// Notices from this run's searches, added to the answer when it finishes.
     @Published private(set) var notices: [String] = []
-    @Published private(set) var feedbackOpen = false
-    /// "Saved" shows for a moment.
-    @Published private(set) var noteSaved = false
     /// A question asked before the card could take it: it's asked as soon as it can be.
     @Published private(set) var queued: String?
     /// How the card opens. The ask shortcut makes it wait for a question whatever Settings says.
@@ -660,11 +666,8 @@ final class LensViewModel: ObservableObject {
     }
 
     private func run() {
-        keepNote()
-        rating = nil
-        reason = nil
-        feedbackOpen = false
-        noteSaved = false
+        clearFeedback()
+        ratable = false
         answerID = nil
         signals.answeredAt = nil
         var about: [String: Any] = ["source": metricsSource, "turn": turns.count - 1]
@@ -740,7 +743,7 @@ final class LensViewModel: ObservableObject {
         case "pause_turn" where empty: outcome = "pause_turn"
         default: outcome = empty ? "empty" : "ok"
         }
-        if !empty { answered = true; signals.answeredAt = Date() }
+        if !empty { answered = true; ratable = true; signals.answeredAt = Date() }
         recordRun(outcome: outcome)
         if !empty, error == nil, let snap = snapshot() { CardHistory.shared.save(snap) }
         onDone?(self)
@@ -791,11 +794,8 @@ final class LensViewModel: ObservableObject {
         let half = isWorking ? snapshot() : nil
         cancel()
         if let half { CardHistory.shared.save(half) }
-        keepNote()
-        rating = nil
-        reason = nil
-        feedbackOpen = false
-        noteSaved = false
+        clearFeedback()
+        ratable = false
         answerID = nil
         askShortcut = false
         opening = .explain
@@ -852,7 +852,7 @@ final class LensViewModel: ObservableObject {
     }
 
     func debugSuggest(_ s: [String]) { suggestions = s }
-    func debugRate(_ r: Rating) { answerID = UUID(); rating = r; feedbackOpen = true }
+    func debugRate(_ r: Rating, about: String) { subject = about; ratable = true; rate(r) }
     func debugCountdown(_ p: Double, highlight i: Int = 0) {
         countdownTimer?.invalidate()
         highlighted = i
@@ -868,63 +868,64 @@ final class LensViewModel: ObservableObject {
         ask(q)
     }
 
-    /// Thumbs can be given once there's an answer, while the interaction log is on to keep them.
-    var canRate: Bool { !isWorking && answerID != nil && !(turns.last?.markdown.trimmed.isEmpty ?? true) }
+    /// Thumbs can be given once there's an answer, and sent once.
+    var canRate: Bool { !isWorking && ratable && !feedbackSent && !(turns.last?.markdown.trimmed.isEmpty ?? true) }
 
-    /// A thumb opens the feedback box; the same thumb again takes the rating back.
+    /// A thumb opens the feedback sheet with everything that would be sent. Nothing is sent or kept until Send.
     func rate(_ r: Rating) {
-        guard canRate else { return }
-        rating = rating == r ? nil : r
-        reason = nil
-        note = ""
-        feedbackOpen = rating != nil
-        noteSaved = false
-        signals.ratings.append(rating?.rawValue ?? "none")
-        logRating()
-        if rating == nil { focusTick += 1 }
+        guard canRate, feedbackState != .sending, let turn = turns.last else { return }
+        // A window's title isn't something they pointed at, and it can be private.
+        let looked = subject.hasPrefix("This page: ") ? "" : subject
+        let d = FeedbackDraft(rating: r, selected: looked, question: turn.question, answer: FeedbackDraft.readable(turn.markdown),
+                              sources: sources.map { .init(url: $0.url, title: $0.title) }, model: client?.model ?? "unknown")
+        offered = Set([\.selected, \.question, \.answer].filter { !d[keyPath: $0].trimmed.isEmpty })
+        rating = r
+        feedbackState = .editing
+        outgoing = d
     }
 
-    /// What was off, after a thumbs down. Picking it again clears it.
-    func pickReason(_ r: String) {
-        guard rating == .down else { return }
-        reason = reason == r ? nil : r
-        logRating()
-    }
-
-    /// Return in the feedback box: keeps the note (if there is one) with the rating and closes the box.
-    func sendNote() {
-        guard feedbackOpen else { return }
-        keepNote()
-        feedbackOpen = false
+    /// Cancel or Esc: the thumb is taken back and nothing is kept.
+    func cancelFeedback() {
+        guard feedbackState != .sending else { return }
+        clearFeedback()
         focusTick += 1
-        noteSaved = true
-        Task { [weak self] in
-            try? await Task.sleep(for: .seconds(1.8))
-            self?.noteSaved = false
+    }
+
+    func sendFeedback() {
+        guard let draft = outgoing, feedbackState != .sending else { return }
+        feedbackState = .sending
+        let answer = answerID, session = savedID
+        Task { [weak self, deliver] in
+            var problem: String?
+            do { try await deliver(draft) } catch { problem = error.localizedDescription }
+            // It's been given, so the interaction log (if it's on) can have it too.
+            if problem == nil, let answer {
+                var f: [String: Any] = ["answer": answer.uuidString, "rating": draft.rating.rawValue]
+                if let r = draft.reason { f["reason"] = r }
+                if !draft.note.trimmed.isEmpty { f["note"] = draft.note.trimmed }
+                if !draft.question.trimmed.isEmpty { f["question"] = draft.question }
+                InteractionLog.shared.write("rating", f, session: session)
+            }
+            // The card may show something else by now.
+            guard let self, self.feedbackState == .sending, self.outgoing == draft else { return }
+            if let problem { self.feedbackState = .failed(problem); return }
+            self.signals.ratings.append(draft.rating.rawValue)
+            self.outgoing = nil
+            self.feedbackState = .editing
+            self.feedbackSent = true
+            self.thanks = true
+            self.focusTick += 1
+            try? await Task.sleep(for: .seconds(2.5))
+            self.thanks = false
         }
     }
 
-    /// Esc: the thumb stays, what was typed is dropped.
-    func closeFeedback() {
-        note = ""
-        feedbackOpen = false
-        focusTick += 1
-    }
-
-    /// A typed note isn't lost when the card closes or a follow-up starts without Return.
-    private func keepNote() {
-        guard rating != nil, !note.trimmed.isEmpty else { return }
-        logRating()
-        note = ""
-    }
-
-    private func logRating() {
-        guard let answerID else { return }
-        var f: [String: Any] = ["answer": answerID.uuidString, "rating": rating?.rawValue ?? "none"]
-        if let reason { f["reason"] = reason }
-        if !note.trimmed.isEmpty { f["note"] = note.trimmed }
-        if let q = turns.last?.question { f["question"] = q }
-        InteractionLog.shared.write("rating", f, session: savedID)
+    private func clearFeedback() {
+        outgoing = nil
+        rating = nil
+        feedbackState = .editing
+        feedbackSent = false
+        thanks = false
     }
 
     private func clearSuggestions() {
@@ -959,7 +960,6 @@ final class LensViewModel: ObservableObject {
 
     /// The card went away: how it went, in one line.
     func logClosed(lifetimeMs: Int, pinned: Bool, previews: Int) {
-        keepNote()
         signals.previews = previews
         var f = signals.fields
         f.merge(["lifetimeMs": lifetimeMs, "pinned": pinned, "followUps": max(0, turns.count - 1), "answered": answered,
@@ -1924,9 +1924,9 @@ final class LensController {
     /// Ask mode's keys, while a fresh card can still be either: Tab switches, ⌘1 summarizes the screen.
     private func askKey(_ event: NSEvent) -> Bool {
         guard let card = cards.first(where: { $0.panel === event.window }) as? LensCard else { return false }
-        // Feedback being given: Esc closes its box and not the card, and the rest of the keys just type.
+        // Feedback being given: Esc closes its sheet and not the card, and the rest of the keys just type.
         if card.vm.feedbackOpen {
-            if event.keyCode == 53 { card.vm.closeFeedback(); return true }
+            if event.keyCode == 53 { card.vm.cancelFeedback(); return true }
             return false
         }
         // ⌘1–3 ask a suggested follow-up once an answer is done.
