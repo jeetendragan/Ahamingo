@@ -3,7 +3,7 @@ import AVFoundation
 import SwiftUI
 import WebKit
 
-/// `ContextLens --site-demo <out folder> <local model> [lookup|link|fact …] [-personPhotos NO]`: films the website's demos without
+/// `ContextLens --site-demo <out folder> <local model> [lookup|link|fact|picture …] [-personPhotos NO]`: films the website's demos without
 /// using the screen, and exits. The menu, the cards and the answers are real (an open source model, no Claude); the pages are
 /// pictures of real ones, and the pointer, the key caps and the typing are staged. Waits are played faster, and say so.
 @MainActor
@@ -31,6 +31,7 @@ enum SiteDemo {
 
     private struct Scene: View {
         @ObservedObject var stage: Stage
+        var size = SiteDemo.size
         /// Offscreen there's no blur, so glass gets a plain ground: what the blur makes of a white page.
         private static let frosted = Color(white: 0.965)
         private static let previewSize = CGSize(width: 440, height: 560)
@@ -84,7 +85,7 @@ enum SiteDemo {
                 if !stage.key.isEmpty { chip(stage.key, 24, .semibold).offset(x: 40, y: 622) }
                 if stage.fast { chip("▸▸ sped up", 14, .medium).opacity(0.75).offset(x: 40, y: 640) }
             }
-            .frame(width: SiteDemo.size.width, height: SiteDemo.size.height, alignment: .topLeading)
+            .frame(width: size.width, height: size.height, alignment: .topLeading)
             .clipped()
         }
 
@@ -110,6 +111,7 @@ enum SiteDemo {
                 if which.contains("lookup") { try await lookup(dir, a[i + 2]) }
                 if which.contains("link") { try await link(dir) }
                 if which.contains("fact") { try await fact(dir, a[i + 2]) }
+                if which.contains("picture") { try await picture(dir, a[i + 2]) }
             } catch { print("error:", error.localizedDescription) }
             exit(0)
         }
@@ -395,5 +397,40 @@ enum SiteDemo {
         await cam.answer(vm)
         await cam.roll(4)
         await cam.finish()
+    }
+
+    /// The README's picture: selected words, the menu with the model's order and questions, and the answer, side by side.
+    private static func picture(_ dir: URL, _ model: String) async throws {
+        let stage = Stage(), words = "EUV lithography", size = CGSize(width: 1210, height: 690)
+        stage.page = try await page(article, width: size.width, height: size.height, find: words)
+        guard let at = stage.page?.words.first else { return print("no words") }
+        var c = CapturedContext()
+        c.appName = "Safari"; c.windowTitle = stage.page?.title; c.selection = words; c.pageText = stage.page?.text
+        c.hoveredSentence = "TSMC, in turn, depends on ASML, a Dutch company that is the only maker of machines for EUV lithography."
+        let m = menu(c)
+        m.apply(await SmartRanker.ask(m.cues, choices: m.rows.map(\.action), page: c.pageText, earlier: nil, image: nil,
+                                      client: OllamaClient(model: model, webSearch: false)), by: model)
+        if let i = m.rows.firstIndex(where: { $0.action == .explain }) { m.hover(i) }
+        let vm = LensViewModel()
+        vm.begin(.explain, context: c, client: OllamaClient(model: model, webSearch: true))
+        for _ in 0..<1200 where vm.isWorking { try await Task.sleep(for: .milliseconds(200)) }
+        try await Task.sleep(for: .seconds(6))   // the suggested questions
+        print("menu \(m.rows.map(\.id))\n\(vm.copyText)\nsources \(vm.sources.map(\.url)) error \(vm.error ?? "-")")
+        stage.selected = true
+        stage.pointer = CGPoint(x: at.maxX, y: at.midY)
+        stage.menu = m
+        stage.menuAt = CGPoint(x: at.minX + 60, y: at.maxY + 10)
+        stage.card = vm
+        stage.cardAt = CGPoint(x: 760, y: 75)
+        let host = NSHostingView(rootView: Scene(stage: stage, size: size))
+        host.frame = NSRect(origin: .zero, size: size)
+        let window = NSWindow(contentRect: host.frame, styleMask: [.borderless], backing: .buffered, defer: false)
+        window.contentView = host
+        try await Task.sleep(for: .seconds(2))
+        let r = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: Int(size.width * 2), pixelsHigh: Int(size.height * 2), bitsPerSample: 8,
+                                 samplesPerPixel: 4, hasAlpha: true, isPlanar: false, colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0)!
+        r.size = size
+        host.cacheDisplay(in: host.bounds, to: r)
+        try r.representation(using: .png, properties: [:])?.write(to: dir.appendingPathComponent("overview.png"))
     }
 }

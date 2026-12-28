@@ -8,6 +8,10 @@
 
 Ahamingo is a menu bar app for the Mac. Point at a name, company, word or sentence in any app, or select it, and press **⌘1**. A small menu offers what you're likely to want, such as explaining it, asking about it or fixing it. The answer opens in a card beside what you're reading, with its sources.
 
+<img src="images/overview.png" alt="An article with the words EUV lithography selected. Below them, Ahamingo's menu offers to explain them, two suggested questions and a box to ask anything. Beside the article, a card explains the words, with links, sources and follow-up questions.">
+
+_Select something, press ⌘1 and pick what you want. The answer opens in a card. Both steps are shown together here._
+
 ## What it does
 
 - **Explain** the word under your pointer or the text you selected, using the page around it to get the right meaning.
