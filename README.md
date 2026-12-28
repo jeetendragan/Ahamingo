@@ -72,7 +72,7 @@ Ahamingo reads the screen only when you use a shortcut or its menu commands. It 
 
 | | |
 |---|---|
-| **With a model on your Mac** | What you look at stays on your Mac. The words it searches for go to search engines, and it may open result pages to read them. |
+| **With a model on your Mac** | What you look at stays on your Mac, unless you send it as feedback. The words it searches for go to search engines, and it may open result pages to read them. |
 | **With Claude** | The text around your pointer, the app and window name, the page address and a small picture around the pointer go to Anthropic. You can turn the picture off. |
 | **For photos and maps** | The name of a person or place a card is about goes to Wikipedia or Apple Maps. |
 | **When you send feedback** | Thumbs up or down opens a preview of everything that would be sent: what you looked at, your question, the answer, its sources, your note, the model and the app version. Edit or remove any of it, then press Send or Cancel. It goes over a secure connection to a database at Cloudflare that only the people who make Ahamingo can open, and it's deleted within 30 days. Your name, the app or page you were in and screenshots aren't included. Feedback has no name on it, so one entry can't be found and deleted early. |

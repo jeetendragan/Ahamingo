@@ -393,7 +393,7 @@ private struct PermissionsStep: View {
     var body: some View {
         VStack(spacing: 0) {
             StepHeader(title: "Let Ahamingo read the screen only when invoked",
-                       detail: "macOS asks you to allow each of these in System Settings. Only the first one is needed. What Ahamingo **reads stays on this Mac** unless you choose a cloud model.")
+                       detail: "macOS asks you to allow each of these in System Settings. Only the first one is needed. What Ahamingo **reads stays on this Mac** unless you choose a cloud model or send feedback.")
             VStack(spacing: 10) {
                 row("Accessibility", "Reads the text under your pointer. Required.", icon: "hand.point.up.left", ok: ax) {
                     _ = AXIsProcessTrustedWithOptions([kAXTrustedCheckOptionPrompt.takeUnretainedValue() as String: true] as CFDictionary)
@@ -455,7 +455,7 @@ private struct ModelStep: View {
         VStack(spacing: 0) {
             StepHeader(title: cloud ? "Use a cloud model" : setup.isDone ? "Your model is ready" : "Setting up your free model",
                        detail: cloud ? "Answers come from Claude with your own API key. What you look up is sent to Claude."
-                                     : "The model runs on your Mac. Your screen never leaves it. Web searches and page previews do go out to the sites they open.")
+                                     : "The model runs on your Mac. Your screen never leaves it, unless you send feedback. Web searches and page previews do go out to the sites they open.")
             if cloud {
                 ClaudeSetup().frame(maxWidth: 620)
                 Button("Use the free model on this Mac instead") { cloud = false; setup.start() }

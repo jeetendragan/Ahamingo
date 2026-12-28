@@ -16,7 +16,7 @@ struct IntelligenceProfile: Identifiable, Equatable {
 
     static let privateOnly = IntelligenceProfile(
         id: "private", name: "On this Mac", symbol: "lock.fill",
-        blurb: "A free model on your Mac does everything. What you look at never leaves it; only web searches do.",
+        blurb: "A free model on your Mac does everything. Only web searches, and feedback you send, leave it.",
         values: ["provider": "local", "editModel": "local:{local}",
                  "smartRanker": "local:{local}"],
         needsClaude: false, needsLocal: true)

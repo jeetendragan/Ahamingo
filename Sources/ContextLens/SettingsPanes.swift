@@ -672,7 +672,7 @@ struct PrivacyPane: View {
                 }
                 Text(RoutingTable.usesClaude
                      ? "Ahamingo looks at your screen only when you press a shortcut. What you look up goes to Claude for that answer."
-                     : "Ahamingo looks at your screen only when you press a shortcut. Everything stays on this Mac, except the words it searches the web for.")
+                     : "Ahamingo looks at your screen only when you press a shortcut. Everything stays on this Mac, except the words it searches the web for and feedback you send.")
                     .font(.caption).foregroundStyle(.secondary)
             } header: {
                 Text("What it sees")
