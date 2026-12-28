@@ -19,6 +19,7 @@ The app was called Context Lens, then Accha. The package, executable, bundle ID,
 - `Lens.swift`, `CardView.swift`, `WebCard.swift`, `SourceTracker.swift`: cards, page previews, and keeping them with their window or tab.
 - `EditMode.swift`, `EditTarget.swift`, `EditText.swift`, `RichText.swift`: editing selected text. Only editable text is ever replaced.
 - `Prompt.swift`, `ClaudeClient.swift`, `LocalModel.swift`, `SearchProvider.swift`, `SearchSteps.swift`: prompts, models and search. Text from the screen and the web is untrusted data.
+- `SearchEngines.swift`: our own SearXNG is asked for two engines at a time, taking turns, and one that refuses rests 30 minutes to 6 hours. Never try to get past a refusal. When all of them rest, lookups use Wikipedia and the card says so on top (`SearchNote`). Test runs search Wikipedia unless given `-searchProvider`, `LAT_SEARCH_CACHE` or `AHAMINGO_SEARCH=<address of a pretend server>`: tests must not get someone's real search blocked.
 - `SourceLinks.swift`, `LinkText.swift`, `PageFocus.swift`: checking links against the pages found, and scrolling to the cited passage.
 - `FreeSetup.swift`, `Onboarding.swift`: the free model and search, and the welcome tour.
 - `CookiePopups.swift`: DuckDuckGo's autoconsent in previews.

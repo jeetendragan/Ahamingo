@@ -119,7 +119,7 @@ final class LensViewModel: ObservableObject {
     /// Feedback being typed under the answer, after either thumb.
     @Published var note = ""
     /// Notices from this run's searches, added to the answer when it finishes.
-    private var notices: [String] = []
+    @Published private(set) var notices: [String] = []
     @Published private(set) var feedbackOpen = false
     /// "Saved" shows for a moment.
     @Published private(set) var noteSaved = false
@@ -579,7 +579,7 @@ final class LensViewModel: ObservableObject {
             return
         }
         guard !isWorking, let last = turns.last, !last.markdown.isEmpty else { return }
-        history.append(["role": "assistant", "content": last.markdown])
+        history.append(["role": "assistant", "content": SearchNote.split(last.markdown).body])
         history.append(["role": "user", "content": q])
         turns.append(Turn(question: q))
         run()
@@ -616,8 +616,13 @@ final class LensViewModel: ObservableObject {
 
     /// A turn as the card shows it: while it streams, its links are checked as they arrive (finished turns were checked once, in `finish`).
     func shown(_ turn: Turn) -> String {
-        guard isWorking, turn.id == turns.last?.id else { return MathText.tidy(turn.markdown) }
+        guard isWorking, turn.id == turns.last?.id else { return MathText.tidy(SearchNote.split(turn.markdown).body) }
         return MathText.tidy(Ages.corrected(SourceLinks.resolve(turn.markdown, pool: linkPool, streaming: true)))
+    }
+
+    /// That the web search didn't work for this answer: shown above it, from its first words on.
+    func searchNote(_ turn: Turn) -> String? {
+        isWorking && turn.id == turns.last?.id ? notices.first : SearchNote.split(turn.markdown).note
     }
 
     /// Settles the last answer's links: checked against the search results, with site names linked when the model linked nothing.
@@ -646,7 +651,7 @@ final class LensViewModel: ObservableObject {
 
     private func stopRun(outcome: String = "switched") {
         if runOpen { recordRun(outcome: outcome) }
-        if isWorking { settleLinks() }
+        if isWorking { keepNotice(); settleLinks() }
         runID = UUID()
         task?.cancel()
         task = nil
@@ -675,6 +680,7 @@ final class LensViewModel: ObservableObject {
         runOpen = true
         stopReason = nil
         searchResults = []
+        notices = []
         clearSuggestions()
         let messages = history
         let system = self.system
@@ -701,14 +707,16 @@ final class LensViewModel: ObservableObject {
         }
     }
 
+    /// Kept with the answer as a note line ("_…_"), which the card shows above it.
+    private func keepNotice() {
+        if let n = notices.first, let i = turns.indices.last, !turns[i].markdown.trimmed.isEmpty { turns[i].markdown = SearchNote.add(n, to: turns[i].markdown) }
+        notices = []
+    }
+
     private func finish() {
         isWorking = false
         status = ""
-        // Kept under the answer as a note line ("_…_").
-        if !notices.isEmpty, let i = turns.indices.last, !turns[i].markdown.trimmed.isEmpty {
-            turns[i].markdown += notices.map { "\n\n_\($0)_" }.joined()
-        }
-        notices = []
+        keepNotice()
         // No citations from the model: show the top pages the search found, so facts stay traceable.
         if sources.isEmpty { sources = Array(searchResults.prefix(4)) }
         settleLinks()
@@ -818,7 +826,7 @@ final class LensViewModel: ObservableObject {
             var q = t.question ?? "Explain this."
             if i == 0, !(c.subject.isEmpty && c.window == nil && c.url == nil) { q = "Earlier, on my screen (\(place)), I looked at:\n\"\"\"\(c.subject)\"\"\"\n\n" + q }
             h.append(["role": "user", "content": q])
-            h.append(["role": "assistant", "content": t.markdown])
+            h.append(["role": "assistant", "content": SearchNote.split(t.markdown).body])
         }
         history = h
         photo = nil

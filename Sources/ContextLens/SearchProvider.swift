@@ -67,7 +67,11 @@ enum SearchProvider: String, CaseIterable, Identifiable {
     var id: String { rawValue }
 
     static var current: SearchProvider {
-        SearchProvider(rawValue: UserDefaults.standard.string(forKey: "searchProvider") ?? "") ?? (SearXNG.isInstalled ? .searxng : .wikipedia)
+        // Tests once got the person's own search blocked, twice. They search Wikipedia unless told otherwise: with
+        // `-searchProvider searxng`, saved results (LAT_SEARCH_CACHE) or a pretend server (AHAMINGO_SEARCH).
+        if TestRun.active, UserDefaults.standard.volatileDomain(forName: UserDefaults.argumentDomain)["searchProvider"] == nil,
+           !["LAT_SEARCH_CACHE", "AHAMINGO_SEARCH"].contains(where: { ProcessInfo.processInfo.environment[$0] != nil }) { return .wikipedia }
+        return SearchProvider(rawValue: UserDefaults.standard.string(forKey: "searchProvider") ?? "") ?? (SearXNG.isInstalled ? .searxng : .wikipedia)
     }
 
     var label: String {
@@ -90,35 +94,46 @@ enum SearchProvider: String, CaseIterable, Identifiable {
         }
     }
 
+    /// Settings › "Use Tavily when web search is limited" (defaults `searchBackup`), off unless turned on: the search words go to Tavily then.
+    static var backupOn: Bool { UserDefaults.standard.bool(forKey: "searchBackup") }
+
     /// Searches, falling back to Wikipedia when the service is down, refuses, or finds nothing.
-    func hits(for query: String) async -> [SearchHit] {
-        if let known = SearchCache.hits(self, query) { return known }
+    func hits(for query: String) async -> [SearchHit] { await look(for: query).hits }
+
+    /// `limited`: the web search itself didn't work, whatever Wikipedia then found.
+    func look(for query: String) async -> (hits: [SearchHit], limited: Bool) {
+        if let known = SearchCache.hits(self, query) { return (known, false) }
         // A provider that just answered with nothing because its engines refuse us is skipped for a while, rather than
         // waiting for it again on every search.
-        if self != .wikipedia, SearchCache.resting(self) {
-            return ((try? await Wikipedia.search(query)) ?? []).map { var h = $0; h.fallback = true; return h }
+        var limited = self != .wikipedia && SearchCache.resting(self)
+        if !limited {
+            do {
+                let found = try await search(query)
+                if !found.isEmpty { SearchCache.keep(found, self, query); return (found, false) }
+                limited = SearchCache.resting(self)
+            } catch {
+                limited = true
+                lensLog.notice("search: \(rawValue, privacy: .public) failed: \(error.localizedDescription, privacy: .public)")
+            }
         }
-        do {
-            let found = try await search(query)
-            if !found.isEmpty { SearchCache.keep(found, self, query); return found }
-        } catch {
-            lensLog.notice("search: \(rawValue, privacy: .public) failed: \(error.localizedDescription, privacy: .public)")
+        guard self != .wikipedia else { return ([], limited) }
+        if limited, Self.backupOn, self != .tavily, let found = try? await SearchProvider.tavily.search(query), !found.isEmpty {
+            SearchCache.keep(found, self, query)
+            return (found, false)
         }
-        guard self != .wikipedia else { return [] }
-        return ((try? await Wikipedia.search(query)) ?? []).map { var h = $0; h.fallback = true; return h }
+        return (((try? await Wikipedia.search(query)) ?? []).map { var h = $0; h.fallback = true; return h }, limited)
     }
 
     func search(_ query: String) async throws -> [SearchHit] {
         let query = query.trimmed
         guard !query.isEmpty else { return [] }
         if self == .wikipedia { return try await Wikipedia.search(query) }
-        if self == .searxng { await SearXNG.ensureRunning() }
-        let (data, response) = try await URLSession.shared.data(for: request(query))
-        let status = (response as? HTTPURLResponse)?.statusCode ?? 0
-        guard status == 200 else { throw ClaudeError(message: Self.explain(status, self), status: status) }
-        guard let json = try? JSONSerialization.jsonObject(with: data) else {
-            throw ClaudeError(message: "The answer wasn't JSON, so there's nothing Ahamingo can read.")
+        if self == .searxng {
+            await SearXNG.ensureRunning()
+            // Our own copy: we choose the engines. Someone's own server keeps its settings.
+            if SearXNG.isOurs { return try await SearchEngines.shared.search { try await answer(to: query, engines: $0) } }
         }
+        let json = try await answer(to: query)
         // SearXNG says so when its engines time out or are blocked ("too many requests"): rest it if nothing came back.
         if self == .searxng, let d = json as? [String: Any], (d["results"] as? [Any])?.isEmpty ?? true,
            let down = d["unresponsive_engines"] as? [Any], !down.isEmpty {
@@ -129,6 +144,16 @@ enum SearchProvider: String, CaseIterable, Identifiable {
             throw ClaudeError(message: "It answered, but there was no list of results with titles and links in it.")
         }
         return Array(hits.prefix(5))
+    }
+
+    private func answer(to query: String, engines: [String] = []) async throws -> Any {
+        let (data, response) = try await URLSession.shared.data(for: request(query, engines: engines))
+        let status = (response as? HTTPURLResponse)?.statusCode ?? 0
+        guard status == 200 else { throw ClaudeError(message: Self.explain(status, self), status: status) }
+        guard let json = try? JSONSerialization.jsonObject(with: data) else {
+            throw ClaudeError(message: "The answer wasn't JSON, so there's nothing Ahamingo can read.")
+        }
+        return json
     }
 
     private static func explain(_ status: Int, _ p: SearchProvider) -> String {
@@ -142,7 +167,7 @@ enum SearchProvider: String, CaseIterable, Identifiable {
         }
     }
 
-    private func request(_ query: String) throws -> URLRequest {
+    private func request(_ query: String, engines: [String] = []) throws -> URLRequest {
         let key = SearchKeys.get(self)
         func make(_ url: String, headers: [String: String] = [:], json: [String: Any]? = nil) throws -> URLRequest {
             guard let u = URL(string: url) else { throw ClaudeError(message: "That address doesn't look right.") }
@@ -159,7 +184,7 @@ enum SearchProvider: String, CaseIterable, Identifiable {
         let q = Self.encode(query)
         switch self {
         case .wikipedia: throw ClaudeError(message: "")   // has its own request
-        case .searxng: return try make("\(SearXNG.address)/search?q=\(q)&format=json")
+        case .searxng: return try make("\(SearXNG.address)/search?q=\(q)&format=json" + (engines.isEmpty ? "" : "&engines=" + engines.map(Self.encode).joined(separator: ",")))
         case .tavily:
             return try make("https://api.tavily.com/search",
                             headers: key.isEmpty ? ["X-Tavily-Access-Mode": "keyless"] : ["Authorization": "Bearer \(key)"],
@@ -278,7 +303,9 @@ enum SearchKeys {
 /// stops when it quits, or one the user runs elsewhere (defaults `searxngURL`). It must allow json under search › formats.
 enum SearXNG {
     static let home = FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Library/Application Support/Context Lens/searxng")
-    static let ownAddress = "http://127.0.0.1:8917"
+    /// (AHAMINGO_SEARCH: a pretend server, for test runs only.)
+    static let ownAddress = (TestRun.active ? ProcessInfo.processInfo.environment["AHAMINGO_SEARCH"] : nil) ?? "http://127.0.0.1:8917"
+    static var isOurs: Bool { address == ownAddress }
 
     static var address: String {
         let s = (UserDefaults.standard.string(forKey: "searxngURL") ?? "").trimmed
@@ -347,6 +374,7 @@ enum Wikipedia {
 struct SearchSection: View {
     @AppStorage("searchProvider") private var saved = ""
     @AppStorage("searxngURL") private var searxngURL = ""
+    @AppStorage("searchBackup") private var backup = false
     @AppStorage("customSearchURL") private var url = ""
     @AppStorage("customSearchHeader") private var header = ""
     @AppStorage("customSearchBody") private var bodyJSON = ""
@@ -368,6 +396,8 @@ struct SearchSection: View {
             note(SearXNG.isInstalled
                  ? "Installed on this Mac. Ahamingo starts it when a lookup needs it. Leave the address empty to use it."
                  : "To install it on this Mac, run Scripts/setup-searxng.sh in the Ahamingo source folder. Or enter the address of a server you already run.")
+            Toggle("Use Tavily when web search is limited", isOn: $backup)
+            note("Search engines sometimes limit a Mac that searches a lot. Lookups then use Wikipedia only, and the card says so. With this on, your search words go to Tavily, a search company, at those times.")
         case .tavily:
             keyField("API key (optional)")
             note("Works without a key for light use. A free key raises the limit.")

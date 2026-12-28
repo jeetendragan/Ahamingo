@@ -283,7 +283,8 @@ struct OllamaClient: LLMClient {
                       SearchSteps.allowedQuery(words, known: known) else { return found }
                 await onEvent(.searching)
                 await onEvent(.step("Searching again: \(words)"))
-                let more = await provider.hits(for: words)
+                let (more, limited) = await provider.look(for: words)
+                if limited { await onEvent(.notice(more.isEmpty ? SearchNote.nothing : SearchNote.wikipedia)) }
                 found.queries.append(words)
                 let have = found.hits
                 let new = more.filter { m in !have.contains { $0.url == m.url } }.prefix(5)
@@ -337,15 +338,14 @@ struct OllamaClient: LLMClient {
         // their best few go after its results.
         let ratings = lines.count > 1 && lines[1].count < 120 && lines[1].lowercased() != words.lowercased() ? lines[1] : nil
         async let moreTask: [SearchHit] = ratings == nil ? [] : provider.hits(for: ratings!)
-        var hits = await provider.hits(for: words)
+        let (named, limited) = await provider.look(for: words)
+        var hits = named
         let more = await moreTask
         LatencyTrace.mark("search_done")
         let first = hits
         hits += more.filter { m in !first.contains { $0.url == m.url } }.prefix(3)
+        if limited, hits.allSatisfy(\.fallback) { await onEvent(.notice(hits.isEmpty ? SearchNote.nothing : SearchNote.wikipedia)) }
         guard !hits.isEmpty else { await ModelCall.current?.searched(words); return nil }
-        if hits.contains(where: \.fallback) {
-            await onEvent(.notice("The wider web search wasn't available, so this answer was checked against Wikipedia only."))
-        }
         for h in hits {
             await onEvent(.searchResult(url: h.url, title: h.title))
             if !h.text.isEmpty { await onEvent(.quote(url: h.url, text: h.text)) }

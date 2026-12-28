@@ -433,6 +433,7 @@ enum CardRender {
                 ? ["Why is Caltech in Pasadena?", "How big is the Rose Bowl stadium?", "Is Pasadena part of Los Angeles?"]
                 : ["When does the Rubin platform ship?", "How much of Nvidia does Huang own?", "Who could succeed Huang at Nvidia?"])
         }
+        if extra.contains("limited"), !vm.turns.isEmpty { vm.turns[0].markdown = SearchNote.add(SearchNote.wikipedia, to: vm.turns[0].markdown) }   // web search blocked
         if extra.contains("rated") { vm.debugRate(extra.contains("up") ? .up : .down) }   // a thumb given, with the feedback box
         if extra.contains("listening") {
             vm.voice.debugShow(transcript: "Who succeeded him as CEO and when", level: 0.6)

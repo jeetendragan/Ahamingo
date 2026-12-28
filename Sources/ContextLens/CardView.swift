@@ -273,6 +273,17 @@ struct LensView: View {
                                 ScopeLine(scope: scope, working: vm.isWorking, accent: accent.color, zoom: zoom) { vm.switchScope() }
                             }
                         }
+                        if let note = vm.searchNote(turn), !turn.markdown.trimmed.isEmpty {
+                            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                                Image(systemName: "exclamationmark.triangle.fill").foregroundStyle(.orange).accessibilityHidden(true)
+                                Text(note).fixedSize(horizontal: false, vertical: true)
+                            }
+                            .font(.system(size: 11.5 * zoom, weight: .medium))
+                            .padding(.horizontal, 10).padding(.vertical, 7)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .background(RoundedRectangle(cornerRadius: 8, style: .continuous).fill(Color.orange.opacity(0.14)))
+                            .accessibilityElement(children: .combine)
+                        }
                         if index == 0, vm.mode == .ask, vm.choosing {
                             if vm.askShortcut { SnipMenuView(vm: vm, accent: accent.color) } else { AskStart(vm: vm, accent: accent.color) }
                         } else if turn.markdown.trimmed.isEmpty && vm.isWorking && turn.id == vm.turns.last?.id {
