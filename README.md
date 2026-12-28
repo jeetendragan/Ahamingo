@@ -4,6 +4,8 @@
 
 **Point at it. Know what it is.**
 
+**Website:** [jeetendragan.github.io/Ahamingo](https://jeetendragan.github.io/Ahamingo/)
+
 Ahamingo is a menu bar app for the Mac. Point at a name, company, word or sentence in any app, or select it, and press **⌘1**. A small menu offers what you're likely to want, such as explaining it, asking about it or fixing it. The answer opens in a card beside what you're reading, with its sources.
 
 <img src="images/card.png" width="420" alt="A card about a person, with key facts, sources and suggested follow-up questions">
