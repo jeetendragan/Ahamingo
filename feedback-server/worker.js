@@ -29,7 +29,10 @@ export default {
 };
 
 async function receive(request, env) {
-  if (new URL(request.url).pathname !== "/v1/feedback") return reply(404, "not found");
+  const url = new URL(request.url);
+  if (url.pathname !== "/v1/feedback") return reply(404, "not found");
+  // Never unencrypted, except on this Mac while testing.
+  if (url.protocol !== "https:" && !["127.0.0.1", "localhost"].includes(url.hostname)) return reply(403, "only https");
   if (request.method !== "POST") return reply(405, "only POST", { Allow: "POST" });
   // Browsers send Origin with a POST, the app doesn't: web pages can't make their visitors send things here.
   if (request.headers.has("Origin")) return reply(403, "not from a web page");

@@ -10,7 +10,7 @@
   // Once a day: delete what's too old.
   "triggers": { "crons": ["17 4 * * *"] },
   "d1_databases": [
-    { "binding": "DB", "database_name": "ahamingo-feedback", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+    { "binding": "DB", "database_name": "ahamingo-feedback", "database_id": "f7570bb7-c24d-422b-81c1-65a3c774c849", "migrations_dir": "migrations" }
   ],
   // Per sender, counted in memory for a minute and never stored.
   "ratelimits": [
