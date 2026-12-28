@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahamingo</title>
+<meta name="description" content="Select anything in any Mac app and press one shortcut. Get a short answer right next to it, with sources, without opening a single tab.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Invoke me anywhere. I'll suggest what to do.">
+<meta property="og:description" content="Select anything in any Mac app and press one shortcut. Get a short answer right next to it, with sources, without opening a single tab.">
+<meta property="og:url" content="https://jeetendragan.github.io/Ahamingo/">
+<meta property="og:image" content="https://jeetendragan.github.io/Ahamingo/media/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root { color-scheme: light; --ink: #2a0d16; --soft: #5a3d45; --muted: #6b4f57; --red: #c42a4f; --link: #b8254a; --yellow: #ffd36b; --page: #fffaf7 }
+* { box-sizing: border-box }
+html { scroll-behavior: smooth }
+body { margin: 0; font-family: Inter, -apple-system, "Helvetica Neue", sans-serif; color: var(--ink); background: var(--page) }
+a { color: var(--link) }
+a:hover { color: #8f1a38 }
+a:focus-visible, video:focus-visible { outline: 3px solid var(--link); outline-offset: 3px }
+p, h1, h2, h3, figure { margin: 0 }
+img, video { display: block }
+.wrap { max-width: 1120px; margin: 0 auto }
+section { padding: 80px 24px }
+.white { background: #fff }
+h2 { font-size: clamp(32px, 5vw, 40px); line-height: 1.15; font-weight: 700; letter-spacing: -.01em }
+mark { background: var(--yellow); color: var(--ink); padding: 1px 3px; border-radius: 3px }
+
+header { padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px }
+.logo { display: flex; align-items: center; gap: 10px }
+.logo img:first-child { width: 40px; height: 40px }
+.logo img:last-child { height: 26px; width: auto }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; font-size: 15px; font-weight: 500 }
+nav a { color: var(--ink); text-decoration: none; padding: 10px 0 }
+nav a:hover { color: var(--link) }
+
+.btn { background: var(--red); color: #fff; text-decoration: none; padding: 15px 26px; border-radius: 999px; font-size: 17px; font-weight: 600 }
+.btn:hover { background: #a82041; color: #fff }
+.btn.line { background: none; border: 2px solid var(--ink); color: var(--ink); padding: 13px 24px }
+.btn.line:hover { background: var(--ink); color: #fff }
+nav .btn { font-size: 15px; padding: 12px 18px; color: #fff }
+nav .btn:hover { color: #fff }
+.btns { display: flex; flex-wrap: wrap; gap: 12px }
+.small { font-size: 14px; color: var(--muted) }
+
+.split { display: flex; flex-wrap: wrap; align-items: center }
+.split > * { flex: 1 1 420px; min-width: 0 }
+.hero { padding: 56px 24px 72px; gap: 56px }
+.pitch { display: flex; flex-direction: column; gap: 20px }
+.kicker { font-size: 17px; line-height: 1.5; font-weight: 600; color: var(--link) }
+h1 { font-size: clamp(40px, 6.4vw, 60px); line-height: 1.05; font-weight: 700; letter-spacing: -.02em }
+.lead { font-size: 19px; line-height: 1.5; color: var(--soft) }
+.pitch .btns { padding-top: 8px }
+.scene { display: flex; flex-direction: column; gap: 14px; background: #ffe9e4; border-radius: 24px; padding: 28px; font-size: 14px }
+.scene > p { font-size: 16px; line-height: 1.6 }
+.menu { align-self: flex-start; background: #fff; border-radius: 12px; box-shadow: 0 10px 30px rgba(42,13,22,.16); padding: 8px; display: flex; flex-direction: column; gap: 2px; width: 220px }
+.menu span { padding: 8px 10px; border-radius: 8px }
+.menu .key { padding: 6px 10px; font-size: 12px; color: var(--muted) }
+.card { background: #fff; border-radius: 14px; box-shadow: 0 12px 34px rgba(42,13,22,.16); padding: 18px; display: flex; flex-direction: column; gap: 8px; line-height: 1.5 }
+.card b { font-size: 17px }
+.from { font-size: 12.5px; color: var(--muted) }
+
+#demos { padding: 24px 24px 88px }
+#demos .wrap, .stack { display: flex; flex-direction: column; gap: 32px }
+.demos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px }
+figure { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 28px rgba(42,13,22,.10) }
+figure video, figure img { width: 100%; aspect-ratio: 8 / 7; object-fit: cover; object-position: left top; background: #f4ece9 }
+figcaption { padding: 18px 22px 22px; display: flex; flex-direction: column; gap: 6px }
+figcaption b { font-size: 18px }
+figcaption span { font-size: 15px; line-height: 1.5; color: var(--soft) }
+
+.stack.wide { gap: 40px }
+.three { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 24px }
+.three > div { background: var(--page); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px }
+.three h3 { font-size: 22px; font-weight: 700 }
+.three p { font-size: 16px; line-height: 1.55; color: var(--soft) }
+.after { font-size: 17px; line-height: 1.55; color: var(--soft) }
+
+.sources { gap: 48px }
+.sources .words { display: flex; flex-direction: column; gap: 16px }
+.sources .words p { font-size: 18px; line-height: 1.55; color: var(--soft) }
+.passage { background: #fff; border-radius: 16px; box-shadow: 0 12px 34px rgba(42,13,22,.12); padding: 24px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.6 }
+
+#private { background: var(--ink); color: #fff }
+#private .three { gap: 32px }
+#private .three > div { background: none; padding: 0; border-radius: 0; gap: 8px }
+#private h3 { font-size: 20px; color: var(--yellow) }
+#private p { color: #f3e3e7 }
+
+#get { padding: 88px 24px }
+#get .wrap { max-width: 760px; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center }
+#get img { width: 72px; height: 72px }
+#get h2 { font-size: clamp(34px, 5.5vw, 44px); line-height: 1.1 }
+#get .after { font-size: 18px }
+#get .btns { justify-content: center }
+
+footer { border-top: 1px solid #f0dcd7; padding: 32px 24px }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; line-height: 1.5; color: var(--muted) }
+footer p:first-child { max-width: 640px }
+footer b { color: var(--ink) }
+
+@media (max-width: 600px) {
+  section { padding: 60px 20px }
+  .hero { padding: 24px 20px 52px; gap: 36px }
+  #demos { padding: 8px 20px 64px }
+  .split > * { flex-basis: 100% }
+  .scene { padding: 20px }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+<a class="logo" href="#" aria-label="Ahamingo home"><img src="media/mark.svg" alt=""><img src="media/wordmark.svg" alt="aha!mingo"></a>
+<nav><a href="#demos">Demos</a><a href="#what">What it does</a><a href="#private">Privacy</a><a href="https://github.com/jeetendragan/Ahamingo">GitHub</a><a class="btn" href="https://github.com/jeetendragan/Ahamingo/releases/latest">Download</a></nav>
+</header>
+
+<main>
+<section class="wrap split hero">
+<div class="pitch">
+<p class="kicker">AI utilities built to make you productive: in-place search with citation browsing, edits, and tasks like save to Notes.</p>
+<h1>Invoke me anywhere. I'll suggest what to do.</h1>
+<p class="lead">Select anything in any Mac app and press one shortcut. Get a short answer right next to it, with sources, without opening a single tab.</p>
+<div class="btns"><a class="btn" href="https://github.com/jeetendragan/Ahamingo/releases/latest">Download for Mac</a><a class="btn line" href="https://github.com/jeetendragan/Ahamingo">See the code</a></div>
+<p class="small">Free. Open source. The model runs on your Mac.</p>
+</div>
+<div class="scene">
+<p>Oxford University is older than the <mark>Aztec Empire</mark>. Teaching began there around 1096.</p>
+<div class="menu"><span class="key">⌘1</span><span>Explain</span><span>Ask a question…</span><span>Save to Notes</span></div>
+<div class="card">
+<b>Aztec Empire</b>
+<span class="from">Empire in central Mexico, 1428 to 1521</span>
+<span>An alliance of three city-states, led by Tenochtitlan, that ruled much of central Mexico until Spanish forces and their allies took it in 1521. <a href="https://en.wikipedia.org/wiki/Aztec_Empire">Source</a></span>
+</div>
+</div>
+</section>
+
+<section id="demos">
+<div class="wrap">
+<h2>See it work.</h2>
+<div class="demos">
+<figure><video src="media/lookup.mp4" poster="media/lookup.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Explain a name demo"></video><figcaption><b>Explain a name</b><span>Point at "Morris Chang" in an article and get who he is, with sources, right next to it.</span></figcaption></figure>
+<figure><video src="media/followup.mp4" poster="media/followup.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Ask a follow-up demo"></video><figcaption><b>Ask a follow-up</b><span>Type or say "How old is he?" and keep going, without leaving the page.</span></figcaption></figure>
+<figure><video src="media/link.mp4" poster="media/link.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Peek at a link demo"></video><figcaption><b>Peek at a link</b><span>Press the shortcut on a link and read the page in a preview. No new tab.</span></figcaption></figure>
+<figure><video src="media/fact.mp4" poster="media/fact.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Check a fact demo"></video><figcaption><b>Check a fact</b><span>Select a claim on Wikipedia and see if newer numbers say otherwise.</span></figcaption></figure>
+<figure><img src="media/fix-spelling.jpg" alt="Fix spelling card showing each correction in place"><figcaption><b>Fix what you write</b><span>Select a messy message, pick Fix spelling, check the changes and press Return.</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="what" class="white">
+<div class="wrap stack wide">
+<h2>One shortcut. Three things.</h2>
+<div class="three">
+<div><h3>Explain and ask</h3><p>Select a word, a name or a paragraph and get a short explainer next to it. Ask a follow-up by typing or by voice.</p></div>
+<div><h3>Fix what you write</h3><p>Select your own text and fix the spelling, or tell it what to change. It's replaced in place, and ⌘Z takes it back.</p></div>
+<div><h3>Save to Notes</h3><p>Found something worth keeping? Send it to the Notes app with a title and a link to where it came from. More actions are coming.</p></div>
+</div>
+<p class="after">Works the same in Safari, Chrome, Mail, PDFs, Slack and most other Mac apps.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap split sources">
+<div class="words">
+<h2>Sources open on the exact sentence.</h2>
+<p>Click a source and the page opens in a preview, scrolled to the passage and highlighted. Cookie pop-ups are turned down for you. No sea of tabs.</p>
+</div>
+<div class="passage">
+<span class="from">en.wikipedia.org › Aztec Empire</span>
+<span>The Aztec Empire was an alliance of three Nahua city-states: <mark>Mexico-Tenochtitlan, Tetzcoco, and Tlacopan</mark>, formed in 1428.</span>
+</div>
+</div>
+</section>
+
+<section id="private">
+<div class="wrap stack">
+<h2>Free, private and open.</h2>
+<div class="three">
+<div><h3>Runs on your Mac</h3><p>The model lives on your Mac, and what you select stays there. To find sources, it searches the web with the terms and context of your question, like any search.</p></div>
+<div><h3>Free</h3><p>No account and no subscription. Want a cloud model instead? Add your own key in Settings.</p></div>
+<div><h3>Open source</h3><p>Every line is on GitHub under the MIT license. Read it, change it, build it yourself.</p></div>
+</div>
+</div>
+</section>
+
+<section id="get">
+<div class="wrap">
+<img src="media/mark.svg" alt="">
+<h2>Try it today.</h2>
+<p class="after">Download, open, and the short tour shows you the rest. The free model downloads in the background while you try it.</p>
+<div class="btns"><a class="btn" href="https://github.com/jeetendragan/Ahamingo/releases/latest">Download for Mac</a><a class="btn line" href="https://github.com/jeetendragan/Ahamingo">See the code on GitHub</a></div>
+<p class="small">Needs macOS 14 or later. The free model is a 4.6 to 19 GB download, sized to your Mac's memory.</p>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<p><b>Why "Ahamingo"?</b> That aha! moment, plus a flamingo with a magnifying glass for a body. Say it ah-hah-MING-go.</p>
+<p>MIT license</p>
+</div>
+</footer>
+
+<script>
+{
+  // Demos play only while they're on screen, and never on their own for people who ask for less motion.
+  const calm = matchMedia('(prefers-reduced-motion: reduce)'), videos = document.querySelectorAll('video');
+  const seen = new IntersectionObserver(es => es.forEach(({ target: v, isIntersecting: on }) => {
+    if (on && !calm.matches) v.play().catch(() => {}); else v.pause();
+  }), { threshold: 0.35 });
+  const start = () => videos.forEach(v => {
+    if (calm.matches) { v.removeAttribute('autoplay'); v.pause() }
+    seen.unobserve(v); seen.observe(v);
+  });
+  start();
+  calm.addEventListener('change', start);
+}
+</script>
+</body>
+</html>
