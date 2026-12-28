@@ -43,6 +43,23 @@ struct AgesTests {
         #expect(Ages.note(for: "Nothing about anyone.", on: day).isEmpty)
     }
 
+    @Test func anAnswersAgeFitsItsBirthDate() {
+        for (a, b) in [
+            ("Ana is 94 years old; she was born on [July 10, 1931](https://example.com/a_1).", "Ana is 95 years old; she was born on [July 10, 1931](https://example.com/a_1)."),
+            ("She is [94 years old](https://example.com/2020) (born July 10, 1931).", "She is [95 years old](https://example.com/2020) (born July 10, 1931)."),
+            ("- **Born:** November 22, 1984 (age 41), in Oslo.", "- **Born:** November 22, 1984 (age 42), in Oslo."),
+        ] { #expect(Ages.corrected("# Ana\n\n" + a, on: day) == "# Ana\n\n" + b) }
+        for t in ["Ana is 95 years old, born on July 10, 1931.",                               // already right
+                  "Born July 10, 1931, she was 55 years old when she founded it.",
+                  "She died in 2011 (age 80); born July 10, 1931.",
+                  "Ana was born in 1931 and is 94 years old.",                                  // only a year: can't tell
+                  "Ana (born July 10, 1931) and Ben (born May 1, 1950) run it; Ben is 76 years old.",
+                  "Ana (born July 10, 1931) has a son who is 60 years old.",
+                  "The firm is 39 years old. It opened on May 1, 1987."] {
+            #expect(Ages.corrected(t, on: day) == t, "\(t)")
+        }
+    }
+
     @Test func knowsAnAgeQuestion() {
         for q in ["How old is he?", "how old is Ana Example", "what's her age", "Ana Example's age"] { #expect(Ages.asked(q), "\(q)") }
         for q in ["what does this page mean", "average salary", "Where does he live?"] { #expect(!Ages.asked(q), "\(q)") }

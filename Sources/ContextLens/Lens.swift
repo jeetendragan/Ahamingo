@@ -617,7 +617,7 @@ final class LensViewModel: ObservableObject {
     /// A turn as the card shows it: while it streams, its links are checked as they arrive (finished turns were checked once, in `finish`).
     func shown(_ turn: Turn) -> String {
         guard isWorking, turn.id == turns.last?.id else { return MathText.tidy(turn.markdown) }
-        return MathText.tidy(SourceLinks.resolve(turn.markdown, pool: linkPool, streaming: true))
+        return MathText.tidy(Ages.corrected(SourceLinks.resolve(turn.markdown, pool: linkPool, streaming: true)))
     }
 
     /// Settles the last answer's links: checked against the search results, with site names linked when the model linked nothing.
@@ -625,7 +625,7 @@ final class LensViewModel: ObservableObject {
     private func settleLinks() {
         guard let i = turns.indices.last, !turns[i].markdown.trimmed.isEmpty else { return }
         let pool = linkPool
-        turns[i].markdown = SourceLinks.resolve(turns[i].markdown, pool: pool)
+        turns[i].markdown = Ages.corrected(SourceLinks.resolve(turns[i].markdown, pool: pool))
         for (_, url) in SourceLinks.extract(from: turns[i].markdown) where sources.count < 6 {
             let u = url.absoluteString
             guard !sources.contains(where: { $0.url == u }) else { continue }

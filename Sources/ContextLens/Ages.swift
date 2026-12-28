@@ -66,6 +66,31 @@ enum Ages {
         return lines.isEmpty ? "" : "\n(Worked out from the birth date, if they're alive: \(lines.joined(separator: "; ")).)"
     }
 
+    /// "is [36 years old", "(age 41)", "aged 41": an age said of now, not of then ("was 20 years old", "at age 20").
+    private static let stated = try! NSRegularExpression(pattern:
+        #"(?:\b(?:is|['’]s)(?: now| currently| about| around| approximately)? [\[*]{0,3}(\d{1,3})(?= ?-?years?[ -]old\b)|\((?:currently )?aged? (\d{1,3})\)|^\W{0,6}(?:current )?age:?\W{1,6}(\d{1,3})\b)"#,
+        options: [.caseInsensitive])
+    /// Lines about someone who has died are left alone.
+    private static let gone = try! NSRegularExpression(pattern: #"\b(?:died|death|dead|deceased|passed away|late|killed|would (?:be|have))\b"#, options: [.caseInsensitive])
+
+    /// An answer with its ages put right: where a line gives one full birth date and an age today that's a year or two off, the age
+    /// is worked out again. Models get the date right far more often than the sum.
+    static func corrected(_ markdown: String, on date: Date = Date()) -> String {
+        guard markdown.range(of: #"\d{4}"#, options: .regularExpression) != nil else { return markdown }
+        let today = Calendar(identifier: .gregorian).dateComponents([.year, .month, .day], from: date)
+        return markdown.components(separatedBy: "\n").map { line in
+            let all = NSRange(location: 0, length: (line as NSString).length)
+            let ages = stated.matches(in: line, range: all)
+            guard ages.count == 1, gone.firstMatch(in: line, range: all) == nil else { return line }
+            let born = births(in: line)
+            guard born.count == 1, born[0].day != nil, let right = born[0].age(on: today),
+                  let r = (1...3).map({ ages[0].range(at: $0) }).first(where: { $0.location != NSNotFound }),
+                  // Further off, it's probably someone else's age ("her son is 40 years old").
+                  let said = Int((line as NSString).substring(with: r)), let real = Int(right), abs(said - real) <= 2 else { return line }
+            return (line as NSString).replacingCharacters(in: r, with: right)
+        }.joined(separator: "\n")
+    }
+
     /// The question is about someone's age.
     static func asked(_ question: String) -> Bool {
         question.range(of: #"\bhow old\b|\b(?:his|her|their|current|what) age\b|\bage of\b|['’]s age\b|\byears old\b"#, options: [.regularExpression, .caseInsensitive]) != nil
