@@ -75,8 +75,37 @@ enum CardRender {
         NSApplication.shared.run()
     }
 
+    /// `ContextLens --follow-test <model> <lines.tsv>`: for each line (what's selected, its sentence, the follow-up) opens a card
+    /// as the app does, asks the follow-up in it and prints both answers as one JSON line. Set LAT_SEARCH_CACHE=<file> so runs
+    /// compare the same search results.
+    private static func followTest(_ model: String, _ file: String) {
+        Task { @MainActor in
+            for line in ((try? String(contentsOfFile: file, encoding: .utf8)) ?? "").components(separatedBy: "\n") {
+                let f = line.components(separatedBy: "\t")
+                guard f.count >= 3 else { continue }
+                var c = CapturedContext()
+                c.appName = "Safari"; c.selection = f[0]; c.hoveredSentence = f[1]; c.pageText = f[1]
+                let vm = LensViewModel()
+                vm.begin(.explain, context: c, client: OllamaClient(model: model, webSearch: true))
+                for ask in [nil, f[2]] {
+                    if let ask { vm.ask(ask) }
+                    while vm.isWorking { try? await Task.sleep(for: .milliseconds(50)) }
+                }
+                let out = ["name": f[0], "card": vm.turns.first?.markdown ?? "", "answer": vm.turns.last?.markdown ?? "", "error": vm.error ?? ""]
+                if let d = try? JSONSerialization.data(withJSONObject: out, options: [.sortedKeys, .withoutEscapingSlashes]) {
+                    print(String(decoding: d, as: UTF8.self)); fflush(stdout)
+                }
+                vm.cancel()
+            }
+            SearXNG.stop()
+            exit(0)
+        }
+        NSApplication.shared.run()
+    }
+
     static func runIfAsked() {
         let args = CommandLine.arguments
+        if let i = args.firstIndex(of: "--follow-test"), args.count > i + 2 { followTest(args[i + 1], args[i + 2]) }
         if let i = args.firstIndex(of: "--ask-test"), args.count > i + 2 { askTest(Array(args[(i + 1)...])) }
         if let i = args.firstIndex(of: "--eval"), args.count > i + 3 {
             Task { @MainActor in

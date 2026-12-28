@@ -39,9 +39,12 @@ enum SearchSteps {
             .components(separatedBy: CharacterSet.alphanumerics.inverted).filter { !$0.isEmpty }
     }
 
+    /// Words any search may add: they say what kind of fact is wanted, and give nothing away.
+    private static let plain: Set<String> = ["date", "birth", "born", "birthday", "age"]
+
     /// A new search may only use words the user typed or the web already showed.
     static func allowedQuery(_ q: String, known: String) -> Bool {
-        let have = Set(words(known))
+        let have = Set(words(known)).union(plain)
         return !words(q).isEmpty && words(q).allSatisfy { have.contains($0) || $0.count <= 2 }
     }
 
@@ -50,6 +53,7 @@ enum SearchSteps {
 
         Don't answer yet. First check: does the text of a result above actually state what the question asks for \
         (the exact hours, price, date, number or fact)? Being a page about the right thing is not enough.
+        For how old someone is, that means their birth date: an age at some event, or in an article, isn't enough.
         - If a result is about the right thing but its text doesn't state it, reply: READ <its number>
         - If no result is about the right thing, reply: SEARCH <better search words>
         - Only if the answer is written in the results above, reply: ANSWER

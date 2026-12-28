@@ -3,6 +3,7 @@ import SwiftUI
 
 /// Put inside a ScrollView: keeps its end in view while `active`, as text streams in.
 /// Scrolling up by hand stops it, scrolling back to the end resumes it, and a new `run` starts over.
+/// Later, when something below (the suggested questions) takes some of its room, an end that was in view stays in view.
 struct FollowScroll: NSViewRepresentable {
     var active: Bool
     /// Changes with each new answer.
@@ -34,6 +35,8 @@ struct FollowScroll: NSViewRepresentable {
         var atEnd = true
         var run = 0
         private var observers: [NSObjectProtocol] = []
+        /// The room the text had, to tell whether its end was in view before the room changed.
+        private var room: CGFloat = 0
 
         override func hitTest(_ point: NSPoint) -> NSView? { nil }
 
@@ -50,7 +53,8 @@ struct FollowScroll: NSViewRepresentable {
             doc.postsFrameChangedNotifications = true
             scroll.contentView.postsFrameChangedNotifications = true
             on(NSView.frameDidChangeNotification, doc) { [weak self] in self?.follow() }                  // more text
-            on(NSView.frameDidChangeNotification, scroll.contentView) { [weak self] in self?.follow() }   // less room
+            on(NSView.frameDidChangeNotification, scroll.contentView) { [weak self] in self?.roomChanged() }   // less room
+            room = scroll.contentView.bounds.height
             // Only the user's own scrolling posts these; ours doesn't.
             for name in [NSScrollView.didLiveScrollNotification, NSScrollView.didEndLiveScrollNotification] {
                 on(name, scroll) { [weak self] in
@@ -70,8 +74,22 @@ struct FollowScroll: NSViewRepresentable {
             return abs(endY - scroll.contentView.bounds.origin.y)
         }
 
+        private func roomChanged() {
+            guard let scroll = enclosingScrollView, let doc = scroll.documentView else { return }
+            let before = room, now = scroll.contentView.bounds.height
+            room = now
+            // Only a follow-up's answer: the first one is read from the top.
+            if !active, run > 1, now < before, doc.frame.height > now,
+               doc.frame.height - before - scroll.contentView.bounds.origin.y < 24 { toEnd() } else { follow() }
+        }
+
         func follow() {
-            guard active, atEnd, let scroll = enclosingScrollView, distanceToEnd > 0.5 else { return }
+            guard active, atEnd, enclosingScrollView != nil, distanceToEnd > 0.5 else { return }
+            toEnd()
+        }
+
+        private func toEnd() {
+            guard let scroll = enclosingScrollView else { return }
             scroll.contentView.scroll(to: NSPoint(x: scroll.contentView.bounds.origin.x, y: endY))
             scroll.reflectScrolledClipView(scroll.contentView)
         }
