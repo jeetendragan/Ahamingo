@@ -73,6 +73,8 @@ h1 span { display: block; margin-top: 10px; font-size: 24px; line-height: 1.35; 
 figure { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 28px rgba(42,13,22,.10) }
 figure video, figure img { width: 100%; aspect-ratio: 8 / 7; object-fit: cover; object-position: left top; background: #f4ece9 }
 figure img { object-fit: contain; background: #f5f5f5 }
+#sources figure { margin-top: 48px }
+#sources video { aspect-ratio: 1500 / 740 }
 figcaption { padding: 18px 22px 22px; display: flex; flex-direction: column; gap: 6px }
 figcaption b { font-size: 18px }
 figcaption span { font-size: 15px; line-height: 1.5; color: var(--soft) }
@@ -171,7 +173,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 </div>
 </section>
 
-<section>
+<section id="sources">
 <div class="wrap split sources">
 <div class="words">
 <h2>Sources open on the exact sentence.</h2>
@@ -182,6 +184,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <span>The Aztec Empire was an alliance of three Nahua city-states: <mark>Mexico-Tenochtitlan, Tetzcoco, and Tlacopan</mark>, formed in 1428.</span>
 </div>
 </div>
+<figure class="wrap"><video src="media/source.mp4" poster="media/source.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="See where an answer came from demo"></video><figcaption><b>See where an answer came from</b><span>Rest the pointer on a linked source. Its page opens beside the card, with the passage highlighted.</span></figcaption></figure>
 </section>
 
 <section id="private">
