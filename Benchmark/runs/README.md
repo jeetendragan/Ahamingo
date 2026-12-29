@@ -5,6 +5,8 @@ What the cases are and how they're graded is in the [benchmark's README](../READ
 
 | Run | App | Model | Search | Judge | Answers | Right | Facts | False details | Found nothing | Full card |
 |---|---|---|---|---|---|---|---|---|---|---|
+| [2026-12-29-1.0.3-wikipedia-again](2026-12-29-1.0.3-wikipedia-again/run.json) | 1.0.3 | gemma4:26b | Wikipedia only | gemma4:26b | 150 (50 cases) | 95% | 81% | - | 8 | 8.1 s |
+| [2026-12-29-1.0.3-google](2026-12-29-1.0.3-google/run.json) | 1.0.3 | gemma4:26b | Google only | gemma4:26b | 150 (50 cases) | 88% | 75% | 3 | 0 | 8.2 s |
 | [2026-12-28-backup-search-yahoo](2026-12-28-backup-search-yahoo/run.json) | 1.0.1 | gemma4:26b | Yahoo only | gemma4:26b | 147 (49 cases) | 95% | 79% | 6 | 0 | 6.4 s |
 | [2026-12-28-1.0.3-yahoo](2026-12-28-1.0.3-yahoo/run.json) | 1.0.3 | gemma4:26b | Yahoo only | gemma4:26b | 150 (50 cases) | 93% | 79% | 0 | 0 | 7.2 s |
 | [2026-12-28-1.0.3-wikipedia](2026-12-28-1.0.3-wikipedia/run.json) | 1.0.3 (before its last change) | gemma4:26b | Wikipedia only | gemma4:26b | 147 (49 cases) | 93% | 81% | - | 8 | 6.0 s |

@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-29",
+ "app": "1.0.3",
+ "model": "gemma4:26b",
+ "search": "Google only",
+ "judge": "gemma4:26b",
+ "scores": {
+  "answers": 150,
+  "cases": 50,
+  "right": 88,
+  "facts": 75,
+  "false": 3,
+  "foundNothing": 0,
+  "seconds": 8.2
+ },
+ "leftOut": {
+  "unknown-slack": "The made-up name Zentrova now belongs to real companies, so 'it couldn't find it' is no longer the right answer.",
+  "shimokita-notes": "Left out to match the Yahoo run."
+ },
+ "notes": [
+  "Fixed search words for every case and saved searches, so runs differ only in where they search. Working out the search words isn't in the time.",
+  "Graded by the same local model that wrote the answers. Asking everything again can move the score by a few points.",
+  "False details were counted by reading the lines with ratings, scores and rates and the cases that differ from the Yahoo run, so there may be more.",
+  "False details: the TSM ticker placed on the Nasdaq instead of the NYSE (3 answers).",
+  "Compare with 2026-12-28-1.0.3-yahoo. Most of the gap is answers that are right but leave out a detail the grader asks for."
+ ]
+}
