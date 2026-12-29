@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-28",
+ "app": "1.0.3",
+ "model": "gemma4:26b",
+ "search": "Yahoo only",
+ "judge": "gemma4:26b",
+ "scores": {
+  "answers": 150,
+  "cases": 50,
+  "right": 93,
+  "facts": 79,
+  "false": 0,
+  "foundNothing": 0,
+  "seconds": 7.2
+ },
+ "leftOut": {
+  "unknown-slack": "The made-up name Zentrova now belongs to real companies, so 'it couldn't find it' is no longer the right answer.",
+  "shimokita-notes": "Yahoo returned no readable page for its search."
+ },
+ "notes": [
+  "Fixed search words for every case and saved searches, so runs of one evening differ only in the app. Working out the search words isn't in the time.",
+  "Graded by the same local model that wrote the answers.",
+  "False details were counted by reading the lines with ratings, scores and rates, so there may be more.",
+  "Compare with 1.0.1-yahoo of the same day: same searches, without 1.0.3's checks of ratings and dates."
+ ]
+}

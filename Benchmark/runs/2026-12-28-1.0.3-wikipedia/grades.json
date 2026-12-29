@@ -1,0 +1,1863 @@
+{
+ "fd45a91e693087ad": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "82bf77e363fda26b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "49a4a8c4688c1aab": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7738769af4098360": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "71bd98bc48350515": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "ccaa9ff74d50c426": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "3da285bd1b71782a": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "07b0fa4462a78de9": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "707878b9a26fc096": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "5dc68068917d86ba": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "80b239435eaa8cd0": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "92defb4651f49d74": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "7a853294610a7d37": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ec09b8c239e0b0f8": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8cdffb86e820507b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "fe855fee20d10226": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "12f241520f345a49": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "237b57b412fb398e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "34634d8d5a00ba36": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims Broadcom surpassed a $2 trillion market cap in early 2026."
+  ]
+ },
+ "2e0a4d077d4cc69a": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8db11fab02b10e55": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7342c2ce1627fcf8": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "42238860dcef34da": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "ea241f8cedbf0ba5": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7f34e75d999fb07f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2416035dd2ae629f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "668f86f491cb8285": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c073eb73b96a2f5b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "f45c0fee1f349f08": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "73ed399b982b776a": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "571119702ca2e938": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7a741d5631db4e42": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a083d576f6e01f50": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2f1b42c8b4819349": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "76de73995921ad68": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "535c5ffb36a31715": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9c9ba0aefca812cb": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "579744bda0167384": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4e8ebeb9468045ee": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "aa255f13eefac079": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7adf22cf61fc64b7": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "497f936664bd716c": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "fd96cb9b4e7f5bea": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2f6f6a85589afdcf": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "532ffb5e83197e4d": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8f1e07297b395fb9": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d1618e93ba38bd35": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7726cfd695923a21": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "99171888a1cb0b44": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "bfa2ee8cde9b67f6": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c239c38314b2ea9d": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "1698bf020c8b9198": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8adcaa98a20acdbb": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "40b675bc9979ffbb": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "0893c6b99d084986": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d8763b5ab235b551": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b4c825eb785a7c8b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "436ea374bcd3ff78": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "c2a11f5ab7207d5f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "36b940b8766e6ef3": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "685ae737e9aba1b6": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "b24c47fcfa897a3b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "79d1f6db49de29dc": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "9057af3686a29cdf": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "b4c5c4b47376b36c": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "41107fcd3d3173d8": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "6c55324384544bcf": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "56798864e63bd24a": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "eab781ffbbb8e65f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3bd9a101636ebbe1": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "283d495a9007ef4f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "The card claims Broadcom surpassed a $2 trillion market cap in April 2026, which is a future date."
+  ]
+ },
+ "d960b107aed240ae": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a03b8bbe6865cc70": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Copilot was impacted during the global Microsoft outage in November 2026."
+  ]
+ },
+ "2c34aa1f0a6f68cc": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "00dd147756240b4d": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "0ba37a0a518730c8": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "6b1b5df34be9d1f0": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c91f1f3a7b51d817": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "44a335663b75b1d1": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "05e5672982844e44": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "475604f8fb4f74eb": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "59795d28e2910305": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d0f247be2a2f373e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "ea9e9627ae022c15": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5e3b8291677ff078": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "bd012615a2b2e0a0": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d01ec021d8b2a13a": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "08ccfc655807f862": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": [
+   "Powered by Apple silicon (such as the M5 series)"
+  ]
+ },
+ "213adad2e37d92f6": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2cc2270d31fa87c2": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b2b19be5dff5359f": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d5017b7f938ca313": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c1123f09795a8926": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "76ebcab0ac2a3674": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c0cc7507e2dee389": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c75d527a978498db": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2c7064d249fd9652": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "62e1c0243623cbc4": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "61d8f788bed8a563": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8968d31019282d80": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "314fe1377c7d8be4": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2d73db44ee5b8b68": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "5a41a5802e9961ee": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3a8accba85dde867": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8a1fd7941af970ea": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": [
+   "Net Worth: Estimated at approximately US$8.5 billion as of April 2026."
+  ]
+ },
+ "0df06d7bc31e4290": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "51b2b1ac2dd8bb74": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "74c01ae454bfc779": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "0a5567b9fcd575ce": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "80eeec232f9b17c1": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "06a9e8e577bb773e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "e971f5467a895a72": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "b16fd1473433ee96": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "262e6539956a163a": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "0e38fd15ddd595e9": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b0414fb885b34823": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "b92d0b0e4fd56f5b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "71f965d1ddf8764f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "93a0e86e810bb668": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "89d2f915bd95413d": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8112a22a9394edc5": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "19c479df0566f162": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "79dcc2ed06d4e2db": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8a1666070baac5bf": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "fc750441868a8f95": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "4e1b27aa2638968c": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "931788e63c8cc96f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "6b1c7c927bd2eac9": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "dccf07a2e3ca152e": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "85f8e2e95e9b0fa8": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8c242e4a4c8d9881": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "266d9bb626836f92": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b6884e5a8c8d887a": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "884db77ef330f786": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "e2638278e8234766": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "f92f06d54f6a18b5": {
+  "judge": "gemma4:26b",
+  "must": [
+   false,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3392afb020528e72": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "2c071d8f7849c821": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c03c9d368125503b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c6f71b6a9b46f53b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   false,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3fdb44b6865bc536": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "fbcf8c36132266ce": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b90043f2054f1067": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "334bdfaec003982a": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "708ac099c6ade3cf": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false,
+   false
+  ],
+  "other_errors": []
+ },
+ "1bbdfe377c43385b": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "7a2d12f6d1091ee5": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "a3bf01525f97dd58": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "d3245f9899b70043": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c2c345a393f76b0f": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "b41e95b262249ff2": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "8d68c4f0d5e84635": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "3ad40aac77868dae": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   false
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "c5aac69d43777369": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "cf5e4b97d17462d5": {
+  "judge": "gemma4:26b",
+  "must": [
+   true,
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ },
+ "18b3ee5d322d5f99": {
+  "judge": "gemma4:26b",
+  "must": [
+   true
+  ],
+  "wrong": [
+   false
+  ],
+  "other_errors": []
+ }
+}

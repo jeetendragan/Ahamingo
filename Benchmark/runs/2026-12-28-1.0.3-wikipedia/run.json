@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-28",
+ "app": "1.0.3 (before its last change)",
+ "model": "gemma4:26b",
+ "search": "Wikipedia only",
+ "judge": "gemma4:26b",
+ "scores": {
+  "answers": 147,
+  "cases": 49,
+  "right": 93,
+  "facts": 81,
+  "false": null,
+  "foundNothing": 8,
+  "seconds": 6.0
+ },
+ "leftOut": {
+  "unknown-slack": "The made-up name Zentrova now belongs to real companies, so 'it couldn't find it' is no longer the right answer.",
+  "pic-chart": "Left out to match the run it is compared with.",
+  "shimokita-notes": "Left out to match the run it is compared with."
+ },
+ "notes": [
+  "Fixed search words for every case and saved searches, so runs of one evening differ only in the app. Working out the search words isn't in the time.",
+  "Graded by the same local model that wrote the answers.",
+  "Compare with 2026-12-27-backup-search-wikipedia. Four cases that changed were asked 8 more times each way and came out equal (21 of 32 right), so the difference is chance.",
+  "Run just before a small change that drops a ratings line left with only a site's name."
+ ]
+}

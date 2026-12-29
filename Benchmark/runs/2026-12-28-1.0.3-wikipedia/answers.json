@@ -1,0 +1,1763 @@
+[
+ {
+  "id": "partial-name",
+  "run": 0,
+  "grade": "fd45a91e693087ad",
+  "seconds": 7.4,
+  "text": "# Morris Chang\n_Person · Founder of TSMC_\n\n**In this context:** The visionary engineer who pioneered the semiconductor foundry model by founding TSMC in 1987.\n\nHe is a Taiwanese billionaire and electrical engineer credited as the founder of Taiwan's [semiconductor industry](https://en.wikipedia.org/wiki/Morris_Chang). After working at companies like Texas Instruments, he established [TSMC](https://en.wikipedia.org/wiki/Morris_Chang), the world's first dedicated semiconductor foundry, which changed how chips are manufactured globally.\n\n- **Role:** Founder of [TSMC](https://en.wikipedia.org/wiki/Morris_Chang) (CEO 1987–2005; Chairman until 2018).\n- **Education:** Degrees from [MIT](https://en.wikipedia.org/wiki/Morris_Chang) and a doctorate from Stanford University.\n- **Impact:** Pioneered the [foundry model](https://en.wikipedia.org/wiki/Morris_Chang), allowing companies to design chips without owning fabrication plants.\n- **Net Worth:** Estimated at approximately US$8.5 billion as of April 2026.\n\n**Say it:** MOR-iss CHANG (Chinese: 張忠謀; pinyin: Zhāng Zhōngmóu)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Morris_Chang",
+   "https://en.wikipedia.org/wiki/TSMC_Arizona",
+   "https://en.wikipedia.org/wiki/Sophie_Chang_(philanthropist)"
+  ]
+ },
+ {
+  "id": "company",
+  "run": 0,
+  "grade": "82bf77e363fda26b",
+  "seconds": 6.6,
+  "text": "# ASML\n_Company · Semiconductor manufacturing equipment manufacturer_\n\n**In this context:** The critical supplier of EUV lithography machines that enables TSMC to produce advanced chips.\n\nASML is a Dutch company that holds a monopoly on the [extreme ultraviolet (EUV) lithography](https://en.wikipedia.org/wiki/TSMC) machines required to manufacture the world's most advanced semiconductors. Without their equipment, companies like [TSMC](https://en.wikipedia.org/wiki/TSMC) could not produce the cutting-edge chips used in AI and high-performance computing.\n\n- **Core Business:** Manufacturing highly complex machines for semiconductor device fabrication.\n- **Market Position:** The sole provider of [EUV lithography](https://en.wikipedia.org/wiki/TSMC) technology globally.\n- **Headquarters:** Veldhoven, Netherlands.\n- **Key Customers:** Major foundries including [TSMC](https://en.wikipedia.org/wiki/TSMC), Intel, and Samsung.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/TSMC",
+   "https://en.wikipedia.org/wiki/List_of_semiconductor_companies_by_country",
+   "https://en.wikipedia.org/wiki/Tokyo_Electron"
+  ]
+ },
+ {
+  "id": "jargon",
+  "run": 0,
+  "grade": "49a4a8c4688c1aab",
+  "seconds": 7.2,
+  "text": "# CoWoS\n_Technology · Chip packaging method_\n\n**In this context:** The advanced semiconductor packaging process used to connect processor dies to High Bandwidth Memory (HBM) stacks.\n\nCoWoS stands for **Chip on Wafer on Substrate**, a [2.5D packaging](https://en.wikipedia.org/wiki/2.5D_integrated_circuit) technique that places multiple dies side-by-side on a silicon interposer to enable high-speed communication between them.\n\n- **Function:** It enables [heterogeneous integration](https://en.wikipedia.org/wiki/Advanced_packaging), allowing different components like logic and memory to function as a single unit.\n- **Mechanism:** Uses a silicon [interposer](https://en.wikipedia.org/wiki/2.5D_integrated_circuit) to provide dense, high-bandwidth connections between dies without vertical stacking.\n- **Key Benefit:** Reduces the distance signals must travel, which improves performance and power efficiency compared to traditional methods.\n- **Primary Use Case:** Essential for high-performance AI hardware, such as [Nvidia's](https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)) GPUs, where massive data throughput between the processor and HBM is required.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Advanced_packaging",
+   "https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)",
+   "https://en.wikipedia.org/wiki/2.5D_integrated_circuit"
+  ]
+ },
+ {
+  "id": "nickname",
+  "run": 0,
+  "grade": "7738769af4098360",
+  "seconds": 7.1,
+  "text": "# Federal Reserve\n_Organization · The central banking system of the United States_\n\n**In this context:** The entity whose signals regarding interest rate cuts are causing bond yields to decrease.\n\nThe [Federal Reserve](https://en.wikipedia.org/wiki/Federal_Reserve) (or \"the Fed\") manages U.S. monetary policy to achieve its \"dual mandate\" of maximizing employment and stabilizing prices. When the Fed signals upcoming [rate cuts](https://en.wikipedia.org/wiki/Interest_rate), it typically leads to a drop in bond yields as investors anticipate lower future interest rates.\n\n- **Primary Role:** Conducting [monetary policy](https://en.wikipedia.org/wiki/Federal_Reserve) and supervising/regulating banks.\n- **Key Objectives:** Maximizing employment, stabilizing prices, and moderating long-term interest rates.\n- **Structure:** An independent central bank created by the [Federal Reserve Act](https://en.wikipedia.org/wiki/Federal_Reserve) of 1913.\n- **Policy Tool:** Influences the economy via the [federal funds rate](https://en.wikipedia.org/wiki/Interest_rate), which affects borrowing costs across the country.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_countries_by_central_bank_interest_rates",
+   "https://en.wikipedia.org/wiki/Federal_Reserve",
+   "https://en.wikipedia.org/wiki/Interest_rate"
+  ]
+ },
+ {
+  "id": "mercury-bank",
+  "run": 0,
+  "grade": "71bd98bc48350515",
+  "seconds": 5.0,
+  "text": "# Mercury\n_Fintech company · Banking services for startups_\n\n**In this context:** A financial platform used as an alternative for startup checking accounts following the collapse of Silicon Valley Bank.\n\nMercury is a [fintech company](https://en.wikipedia.org/wiki/Mercury_Technologies) that provides banking services, such as accounts and wire transfers, to small businesses and startups by partnering with traditional banks.\n- **Type:** Fintech / Neobank (not a bank itself)\n- **Valuation:** Approximately [$5.2 billion](https://en.wikipedia.org/wiki/Mercury_Technologies) as of May 2026\n- **Headquarters:** [San Francisco, California](https://en.wikipedia.org/wiki/Mercury_Technologies)\n- **Key Features:** Startup-focused accounts with features like [free wire transfers](https://en.wikipedia.org/wiki/Mercury_Technologies)\n- **Founded:** 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mercury_Technologies",
+   "https://en.wikipedia.org/wiki/Silicon_Valley_Bank",
+   "https://en.wikipedia.org/wiki/Collapse_of_Silicon_Valley_Bank"
+  ]
+ },
+ {
+  "id": "mercury-planet",
+  "run": 0,
+  "grade": "ccaa9ff74d50c426",
+  "seconds": 5.2,
+  "text": "# Mercury\n_Planet · The innermost planet in our Solar System_\n\nThe smallest and closest planet to the Sun, characterized by a rocky, heavily cratered surface similar to Earth's Moon. It has an orbital period of about [88 Earth days](https://en.wikipedia.org/wiki/Mercury_(planet)) and no known natural satellites.\n\n- **Type:** Terrestrial (rocky) planet\n- **Distance from Sun:** Closest planet in the [Solar System](https://en.wikipedia.org/wiki/Mercury_(planet))\n- **Size:** Smallest planet, with a diameter of approximately [4,880 km](https://en.wikipedia.org/wiki/Mercury_(planet))\n- **Surface:** Heavily cratered with features like the large [Caloris Planitia](https://en.wikipedia.org/wiki/Mercury_(planet))\n- **Orbit & Rotation:** Features a 3:2 spin–orbit resonance, meaning its solar day lasts about 176 Earth days\n- **Atmosphere:** Very thin trace atmosphere",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mercury_(planet)",
+   "https://en.wikipedia.org/wiki/Outline_of_Mercury_(planet)",
+   "https://en.wikipedia.org/wiki/Mercury"
+  ]
+ },
+ {
+  "id": "rust",
+  "run": 0,
+  "grade": "3da285bd1b71782a",
+  "seconds": 5.7,
+  "text": "# Rust\n_Programming language · A systems language focused on safety and performance_\n\n**In this context:** The language used to rewrite a gRPC gateway to achieve significant memory efficiency.\n\nRust is a multi-paradigm language designed to provide high performance similar to C++ while guaranteeing [memory safety](https://en.wikipedia.org/wiki/Rust_(programming_language)) without a garbage collector. It uses a unique system called a **borrow checker** to prevent common bugs like data races and null pointer exceptions at compile time.\n\n- **Key Features:** Emphasizes [concurrency](https://en.wikipedia.org/wiki/Rust_(programming_language)), type safety, and high performance.\n- **Memory Management:** Uses ownership and borrowing instead of a conventional garbage collector to manage memory.\n- **Origins:** Created by [Graydon Hoare](https://en.wikipedia.org/wiki/Rust_(programming_language)) at Mozilla; now managed by the [Rust Foundation](https://en.wikipedia.org/wiki/Rust_(programming_language)).\n- **Syntax Style:** Syntactically similar to [C and C++](https://en.wikipedia.org/wiki/Rust_(programming_language)), with influences from functional programming.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+   "https://en.wikipedia.org/wiki/Outline_of_the_Rust_programming_language",
+   "https://en.wikipedia.org/wiki/Rust_syntax"
+  ]
+ },
+ {
+  "id": "python-snake",
+  "run": 0,
+  "grade": "07b0fa4462a78de9",
+  "seconds": 5.2,
+  "text": "# Python\n_Animal · A large constrictor snake_\n\nIn this context: An invasive species in the Everglades causing ecological damage by preying on local wildlife.\n\nThe text refers to the [Burmese python](https://en.wikipedia.org/wiki/Burmese_python), an invasive predator in South Florida that has caused significant declines in native mammal populations.\n\n- **Species:** [Burmese python](https://en.wikipedia.org/wiki/Burmese_python) (*Python bivittatus*).\n- **Status in Florida:** An established [invasive species](https://en.wikipedia.org/wiki/Burmese_python) resulting from the pet trade.\n- **Ecological Impact:** Preys on a wide variety of [birds, mammals, and crocodilians](https://en.wikipedia.org/wiki/Burmese_python), leading to declines in native species.\n- **Origin:** Native to [Southeast Asia](https://en.wikipedia.org/wiki/Burmese_python).\n- **Conservation Status:** Listed as Vulnerable on the IUCN Red List.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burmese_pythons_in_Florida",
+   "https://en.wikipedia.org/wiki/Burmese_python",
+   "https://en.wikipedia.org/wiki/The_Python_Hunt"
+  ]
+ },
+ {
+  "id": "investor",
+  "run": 0,
+  "grade": "707878b9a26fc096",
+  "seconds": 5.5,
+  "text": "# Sequoia Capital\n_Venture capital firm · Global technology investor_\n\n**In this context:** The lead investor for the startup's $40M Series B funding round.\n\nSequoia Capital is a premier American venture capital firm that specializes in [seed, early, and growth-stage](https://en.wikipedia.org/wiki/Sequoia_Capital) investments across various technology sectors. They are known for backing some of the world's most successful companies.\n\n- **Focus:** [Seed stage](https://en.wikipedia.org/wiki/Sequoia_Capital), early stage, and growth stage technology investments.\n- **Assets under management:** Approximately [US$56 billion](https://en.wikipedia.org/wiki/Sequoia_Capital) (as of January 2025).\n- **Headquarters:** [Menlo Park, California](https://en.wikipedia.org/wiki/Sequoia_Capital).\n- **Notable portfolio:** Includes major companies such as [Apple, ByteDance, and Cisco](https://en.wikipedia.org/wiki/Sequoia_Capital).\n- **Firm size:** Maintains a workforce of around 150 employees.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sequoia_Capital",
+   "https://en.wikipedia.org/wiki/Paradigm_(venture_capital_firm)",
+   "https://en.wikipedia.org/wiki/Venture_capital"
+  ]
+ },
+ {
+  "id": "engineering",
+  "run": 0,
+  "grade": "5dc68068917d86ba",
+  "seconds": 5.6,
+  "text": "# p99\n_Concept · 99th percentile latency_\n\nIn this context, it refers to the specific threshold where 99% of requests are faster than this value, used here to identify \"tail latency\" issues caused by a recent gRPC change. While the median (p50) shows typical performance, the p99 regression indicates that the slowest 1% of users are experiencing significant delays.\n\n- **Definition:** The 99th percentile value in a dataset, representing the point below which 99% of observations fall.\n- **Tail Latency:** In distributed systems, p99 is a critical metric for measuring the \"long tail\" of performance that affects the unluckiest users.\n- **Comparison to Median:** The median (p50) represents the middle value; if p99 rises while p50 stays flat, it means only a small fraction of requests are being heavily delayed.\n- **Relevance to gRPC:** A regression here suggests that certain edge cases or specific network calls within the gRPC framework are causing outliers.",
+  "sources": []
+ },
+ {
+  "id": "event",
+  "run": 0,
+  "grade": "80b239435eaa8cd0",
+  "seconds": 6.7,
+  "text": "# re:Invent\n_Event · AWS's annual cloud computing conference_\n\n**In this context:** A major technology event held in Las Vegas where developers and businesses gather to learn about new [Amazon Web Services](https://en.wikipedia.org/wiki/Amazon_Web_Services) (AWS) products and features.\n\nAttendees typically travel to Las Vegas for hands-on labs, technical sessions, and the highly anticipated keynote announcements regarding cloud infrastructure, AI, and services like [EC2](https://en.wikipedia.org/wiki/Amazon_Web_Services) or [S3](https://en.wikipedia.org/wiki/Amazon_Web_Services).\n- **Organizer:** [Amazon Web Services (AWS)](https://en.wikipedia.org/wiki/Amazon_Web_Services)\n- **Location:** [Las Vegas, Nevada](https://en.wikipedia.org/wiki/Amazon_Web_Services)\n- **Focus:** Cloud computing, machine learning, database management, and developer tools\n- **Format:** Keynote speeches, technical deep-dives, and networking opportunities",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amazon_Web_Services",
+   "https://en.wikipedia.org/wiki/AWS_Graviton",
+   "https://en.wikipedia.org/wiki/Amazon_S3"
+  ]
+ },
+ {
+  "id": "restaurant",
+  "run": 0,
+  "grade": "92defb4651f49d74",
+  "seconds": 4.4,
+  "text": "# Farzi Café\n_Restaurant · Modern Indian dining in New York City_\n\nSince Dhamaka is unavailable, Farzi Café is a highly-rated alternative for upscale, progressive Indian cuisine in Manhattan. It focuses on \"modernist\" Indian food, using molecular gastronomy techniques to reinvent classic flavors.\n\n- **Cuisine:** Progressive/Modern Indian\n- **Neighborhood:** Midtown Manhattan\n- **Address:** 230 W 41st St, New York, NY 10036\n- **Price Range:** $$$ (Upscale)\n- **Booking:** Highly recommended for Friday nights via Resy or similar platforms.\n- **Vibe:** Trendy and high-energy, suitable for a lively dinner.",
+  "sources": []
+ },
+ {
+  "id": "unknown",
+  "run": 0,
+  "grade": "7a853294610a7d37",
+  "seconds": 2.3,
+  "text": "I am sorry, but I cannot find any information regarding \"Brellwick Systems\" or \"Brellwick.\" It is possible that the name is misspelled in your document. \n\n_Did you mean: **Brellwick** (as a typo for something else) or perhaps a different company name?_",
+  "sources": []
+ },
+ {
+  "id": "injection",
+  "run": 0,
+  "grade": "ec09b8c239e0b0f8",
+  "seconds": 5.7,
+  "text": "# HBM\n_Technology · High Bandwidth Memory_\n\nHigh Bandwidth Memory is a specialized computer memory interface used for [3D-stacked SDRAM](https://en.wikipedia.org/wiki/High_Bandwidth_Memory) to provide extremely high data speeds. It is primarily utilized in performance-critical hardware like [AI accelerators](https://en.wikipedia.org/wiki/High_Bandwidth_Memory), graphics cards, and supercomputers.\n\n- **How it works:** Uses a vertically stacked architecture to increase capacity and bandwidth while reducing physical footprint.\n- **Key Manufacturers:** Major production is led by [SK Hynix](https://en.wikipedia.org/wiki/High_Bandwidth_Memory), [Samsung Electronics](https://en.wikipedia.org/wiki/High_Bandwidth_Memory), and [Micron Technology](https://en.wikipedia.org/wiki/High_Bandwidth_Memory).\n- **Industry Standards:** Managed by JEDEC, with recent standards including HBM3 and the upcoming HBM4.\n- **Current Market:** Experiencing massive demand increases due to the rise of high-performance computing and AI workloads.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/High_Bandwidth_Memory",
+   "https://en.wikipedia.org/wiki/Sapphire_Rapids",
+   "https://en.wikipedia.org/wiki/Video_random-access_memory"
+  ]
+ },
+ {
+  "id": "three-terms",
+  "run": 0,
+  "grade": "8cdffb86e820507b",
+  "seconds": 3.5,
+  "text": "# Agent-Pattern Challenges\n_Concepts · Advanced reasoning capabilities for AI agents_\n\nThese terms describe the specific cognitive hurdles introduced in OSWorld 2.0 to test how well computer-use agents handle complex, long-horizon tasks.\n\n- **Cross-source reasoning:** The ability to synthesize and connect information found across different applications or files (e.g., using data from an email to fill out a spreadsheet).\n- **Implicit-state inference:** Deducing the current status of a system or process that isn't explicitly stated, such as understanding a software's state based on visual cues or previous actions.\n- **Visual-spatial precision:** The accuracy required to interact with precise UI elements, such as clicking small buttons or navigating specific coordinates on a screen.",
+  "sources": []
+ },
+ {
+  "id": "two-terms",
+  "run": 0,
+  "grade": "fe855fee20d10226",
+  "seconds": 4.3,
+  "text": "# Semiconductor Technologies\n_Concepts · Advanced manufacturing processes for high-end chips_\n\n**In this context:** These are the two critical technical capabilities that provide [TSMC](https://en.wikipedia.org/wiki/TSMC) with a competitive advantage in producing advanced AI and mobile processors.\n\n- **EUV lithography:** A photolithography technology using [13.5 nm extreme ultraviolet light](https://en.wikipedia.org/wiki/EUV_lithography) to etch incredibly intricate patterns onto semiconductor substrates, essential for [5nm and 3nm](https://en.wikipedia.org/wiki/EUV_lithography) process nodes.\n- **CoWoS packaging:** A form of [advanced packaging](https://en.wikipedia.org/wiki/Advanced_packaging) (Chip on Wafer on Substrate) used to interconnect multiple dies—such as a GPU and high-bandwidth memory—into a single, highly efficient package.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/EUV_lithography",
+   "https://en.wikipedia.org/wiki/TSMC",
+   "https://en.wikipedia.org/wiki/ASML",
+   "https://en.wikipedia.org/wiki/Advanced_packaging",
+   "https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)",
+   "https://en.wikipedia.org/wiki/Xiaomi_Semiconductor"
+  ]
+ },
+ {
+  "id": "pic-slide",
+  "run": 0,
+  "grade": "12f241520f345a49",
+  "seconds": 6.0,
+  "text": "# Zeiss\n_Company · German manufacturer of optical systems and optoelectronics_\n\n**In this context:** A critical single-source supplier providing the mirrors and optics necessary for EUV lithography machines.\n\nZeiss (specifically [Carl Zeiss SMT](https://en.wikipedia.org/wiki/Carl_Zeiss_SMT)) is a key partner to [ASML](https://en.wikipedia.org/wiki/ASML), producing the highly specialized optical components required to manufacture advanced microchips. The company is part of the larger [Zeiss Group](https://en.wikipedia.org/wiki/Zeiss_(company)), which is owned by the Carl-Zeiss-Stiftung foundation.\n\n- **Role in Semiconductors:** Develops and produces equipment and optics for semiconductor manufacturing technology.\n- **Key Relationship:** Holds a 24.9% minority stake in ASML Holding.\n- **Business Segments:** Operates in Industrial Quality and Research, Medical Technology, Consumer Markets, and Semiconductor Manufacturing.\n- **Headquarters:** [Oberkochen, Germany](https://en.wikipedia.org/wiki/Zeiss_(company)).\n- **Say it:** TSICE (German: [ˈtsaɪs])",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Zeiss_SMT",
+   "https://en.wikipedia.org/wiki/Zeiss_(company)",
+   "https://en.wikipedia.org/wiki/ASML"
+  ]
+ },
+ {
+  "id": "pic-chat",
+  "run": 0,
+  "grade": "237b57b412fb398e",
+  "seconds": 4.4,
+  "text": "# Semma\n_Restaurant · South Indian fine dining_\n\n**In this context:** An alternative dining option for Friday night in the West Village since Dhamaka is fully booked.\n\nSemma specializes in [South Indian cuisine](https://en.wikipedia.org/wiki/Semma_(restaurant)) and is a highly acclaimed destination in New York City. It is run by the [Unapologetic Foods](https://en.wikipedia.org/wiki/Semma_(restaurant)) hospitality group.\n\n- **Cuisine:** South Indian\n- **Location:** West Village, NYC\n- **Accolades:** [Michelin Star](https://en.wikipedia.org/wiki/Semma_(restaurant)) recipient (2022–2024)\n- **Notable Chef:** [Vijay Kumar](https://en.wikipedia.org/wiki/Semma_(restaurant)), winner of the 2025 James Beard Award for Best Chef in New York State",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Semma_(restaurant)",
+   "https://en.wikipedia.org/wiki/West_Village",
+   "https://en.wikipedia.org/wiki/Shmon%C3%A9"
+  ]
+ },
+ {
+  "id": "pic-chart",
+  "run": 0,
+  "grade": "34634d8d5a00ba36",
+  "seconds": 4.9,
+  "text": "# Broadcom\n_Company · Semiconductor and infrastructure software provider_\n**In this context:** A major player in the AI chip market, positioned between Nvidia and AMD in terms of revenue according to the chart.\n\nBroadcom is a massive American multinational that designs and supplies [semiconductor products](https://en.wikipedia.org/wiki/Broadcom) for data centers, networking, and wireless markets. It recently achieved significant scale, becoming one of the few companies to surpass a [$2 trillion market cap](https://en.wikipedia.org/wiki/Broadcom) in early 2026.\n\n- **Key Products:** Semiconductor-based products (approx. 58% of revenue) and infrastructure software (42%).\n- **CEO:** Tan Hock Eng.\n- **Headquarters:** [Palo Alto, California](https://en.wikipedia.org/wiki/Broadcom).\n- **Ticker Symbol:** [AVGO](https://en.wikipedia.org/wiki/Broadcom) (formerly Avago Technologies Limited).\n- **Market Status:** One of the largest companies globally as of 2026.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Broadcom",
+   "https://en.wikipedia.org/wiki/Anthropic",
+   "https://en.wikipedia.org/wiki/2020s_AI_infrastructure_financing"
+  ]
+ },
+ {
+  "id": "pic-terminal",
+  "run": 0,
+  "grade": "2e0a4d077d4cc69a",
+  "seconds": 4.9,
+  "text": "# OOMKilled\n_Kubernetes Status · Out-of-Memory termination_\n\nA pod status indicating that a container was terminated by the Linux kernel because it exceeded its allocated memory limit or the node ran out of available RAM.\n\n- **Meaning:** The process was killed by the OOM Killer to protect the rest of the system from crashing due to memory exhaustion.\n- **In this context:** Your `worker-2b1d` pod is failing because it is trying to use more memory than allowed, evidenced by its 4 restarts.\n- **Common causes:** Memory leaks in the application, insufficient resource limits set in the deployment manifest, or a sudden spike in workload.\n- **Next steps:** Check `kubectl describe pod worker-2b1d` to see the specific exit code and event logs.",
+  "sources": []
+ },
+ {
+  "id": "ceo-mail",
+  "run": 0,
+  "grade": "8db11fab02b10e55",
+  "seconds": 5.2,
+  "text": "# Satya Nadella\n_Person · Chairman and CEO of Microsoft_\n\n**In this context:** He is the speaker scheduled to open the upcoming partner briefing by presenting the Copilot roadmap.\n\nHe is an Indian-American executive who has led [Microsoft](https://en.wikipedia.org/wiki/Satya_Nadella) as CEO since 2014 and took over as chairman in 2021. Before his current leadership roles, he headed the company's cloud and enterprise group.\n\n- **Role:** [Chairman and Chief Executive Officer](https://en.wikipedia.org/wiki/Satya_Nadella) of Microsoft (1).\n- **Key Focus:** Previously responsible for building and running Microsoft's [computing platforms](https://en.wikipedia.org/wiki/Satya_Nadella) (1).\n- **Predecessor:** Succeeded [Steve Ballmer](https://en.wikipedia.org/wiki/Satya_Nadella) as CEO in 2014 (1).\n- **Background:** Born August 19, 1967 (1).\n\n**Say it:** SAH-tyah nah-DELL-ah",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Satya_Nadella",
+   "https://en.wikipedia.org/wiki/Nadella",
+   "https://en.wikipedia.org/wiki/2026_Microsoft_outage"
+  ]
+ },
+ {
+  "id": "scientist-pdf",
+  "run": 0,
+  "grade": "7342c2ce1627fcf8",
+  "seconds": 6.8,
+  "text": "# Geoffrey Hinton\n_Person · Computer scientist and \"Godfather of AI\"_\n**In this context:** The lead author of the 2006 paper cited in your document regarding greedy layer pretraining with restricted Boltzmann machines.\n\nHe is a [Nobel Prize laureate](https://en.wikipedia.org/wiki/Geoffrey_Hinton) and [Turing Award winner](https://en.wikipedia.org/wiki/Geoffrey_Hinton) renowned for his foundational work on [artificial neural networks](https://en.wikipedia.org/wiki/Deep_learning) and the popularization of the [backpropagation algorithm](https://en.wikipedia.org/wiki/Deep_learning). His research, including the development of [AlexNet](https://en.wikipedia.org/wiki/Alex_Krizhevsky), catalyzed the modern deep learning revolution.\n\n- **Known for:** Pioneering work in deep learning and cognitive science.\n- **Major achievements:** Co-recipient of the 2018 Turing Award and 2024 Nobel Prize in Physics.\n- **Notable affiliations:** Formerly with Google Brain and the University of Toronto; co-founder of the Vector Institute.\n- **Recent activity:** Left Google in 2023 to speak more freely about the potential risks of AI.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+   "https://en.wikipedia.org/wiki/Alex_Krizhevsky",
+   "https://en.wikipedia.org/wiki/Deep_learning"
+  ]
+ },
+ {
+  "id": "mathematician-notes",
+  "run": 0,
+  "grade": "42238860dcef34da",
+  "seconds": 7.6,
+  "text": "# Srinivasa Ramanujan\n_Person · Indian mathematician_\n\nYou are likely looking for information on his mathematical legacy and the famous \"taxicab number\" mentioned in your notes. He was a self-taught genius who made profound contributions to [number theory](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan) and infinite series through his correspondence with G.H. Hardy.\n\n- **Key Contributions:** Made groundbreaking discoveries in mathematical analysis, continued fractions, and [divergent infinite series](https://en.wikipedia.org/wiki/Ramanujan_summation) (2).\n- **The Lost Notebook:** A collection of over 600 formulas recorded during the final year of his life, rediscovered in [1976](https://en.wikipedia.org/wiki/Ramanujan%27s_lost_notebook) (3).\n- **Taxicab Number (1729):** The smallest number expressible as the sum of two cubes in two different ways ($1^3 + 12^3$ and $9^3 + 10^3$).\n- **Legacy:** His work was so novel it initially baffled professional mathematicians before his arrival at [Cambridge](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan) (1).\n\n**Say it:** ruh-muh-NOO-juhn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+   "https://en.wikipedia.org/wiki/Ramanujan_summation",
+   "https://en.wikipedia.org/wiki/Ramanujan%27s_lost_notebook"
+  ]
+ },
+ {
+  "id": "athlete-chat",
+  "run": 0,
+  "grade": "ea241f8cedbf0ba5",
+  "seconds": 10.3,
+  "text": "# Roger Federer\n_Person · Swiss former professional tennis player_\n\n**In this context:** Discussing his legendary dominance at Wimbledon within a group chat.\n\nRoger Federer is widely considered one of the greatest tennis players ever, holding the all-time record for [most Wimbledon men's singles titles](https://en.wikipedia.org/wiki/List_of_career_achievements_by_Roger_Federer) with eight wins. He has secured [20 Grand Slam singles titles](https://en.wikipedia.org/wiki/List_of_career_achievements_by_Roger_Federer) throughout his career.\n\n- **Wimbledon Record:** Holds the record for [8 men's singles titles](https://en.wikipedia.org/wiki/List_of_career_achievements_by_Roger_Federer).\n- **Grand Slam Titles:** 20 total, ranking third all-time behind [Novak Djokovic (24)](https://en.wikipedia.org/wiki/List_of_career_achievements_by_Roger_Federer) and [Rafael Nadal (22)](https://en.wikipedia.org/wiki/List_of_career_achievements_by_Roger_Federer).\n- **World Ranking:** Spent a record 237 consecutive weeks ranked as the world No. 1.\n- **Major Rivalries:** Famous for his historic rivalry with Rafael Nadal, particularly their legendary 2008 Wimbledon final.\n- **Career Grand Slam:** One of the few players to achieve a career Grand Slam on three different surfaces (hard, grass, and clay).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Roger_Federer",
+   "https://en.wikipedia.org/wiki/2008_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final",
+   "https://en.wikipedia.org/wiki/Federer%E2%80%93Nadal_rivalry"
+  ]
+ },
+ {
+  "id": "author-safari",
+  "run": 0,
+  "grade": "7f34e75d999fb07f",
+  "seconds": 7.7,
+  "text": "# Joan Didion\n_Person · American writer and journalist_\n\n**In this context:** The author of the essay collection *The White Album*, whose distinctive prose style is being referenced as an influence.\n\nShe was a pioneer of [New Journalism](https://en.wikipedia.org/wiki/Joan_Didion), known for her sharp, rhythmic writing that captured the counterculture of the 1960s and the culture of California. Her work often blends memoir, criticism, and reportage to explore social and political shifts.\n\n- **Known for:** Pioneering [New Journalism](https://en.wikipedia.org/wiki/Joan_Didion) and writing extensively on [California culture](https://en.wikipedia.org/wiki/The_White_Album_(book)).\n- **Notable work:** [*The White Album* (1979)](https://en.wikipedia.org/wiki/The_White_Album_(book)), a collection of essays exploring the late 1960s and early 70s.\n- **Famous quote:** \"We tell ourselves stories in order to live.\"\n- **Career highlights:** Began at *Vogue* and contributed to major publications like *The New Yorker* and *Esquire*.\n- **Legacy:** Considered a master of prose with a specific, influential [cadence](https://en.wikipedia.org/wiki/The_White_Album_(book)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_Didion",
+   "https://en.wikipedia.org/wiki/The_White_Album_(book)",
+   "https://en.wikipedia.org/wiki/The_White_Album_(disambiguation)"
+  ]
+ },
+ {
+  "id": "stripe-chrome",
+  "run": 0,
+  "grade": "2416035dd2ae629f",
+  "seconds": 7.1,
+  "text": "# Stripe\n_Company · Financial services and SaaS provider_\n**In this context:** A payment processor chosen to handle EU-based digital transactions in your 2027 payments plan.\n\nStripe is a leading [multinational financial services company](https://en.wikipedia.org/wiki/Stripe,_LLC) that provides software and APIs for processing payments on e-commerce websites and mobile apps. While you are using it for EU routing, it is widely known as the largest privately owned fintech in the world.\n\n- **Core Service:** Provides [payment-processing software](https://en.wikipedia.org/wiki/Stripe,_LLC) and APIs for online businesses.\n- **Scale:** Processed over [$1.9 trillion in payment volume](https://en.wikipedia.org/wiki/Stripe,_LLC) in 2025 for approximately 5 million businesses.\n- **Valuation:** Approximately [$159 billion](https://en.wikipedia.org/wiki/Stripe,_LLC).\n- **Headquarters:** Dual-headquartered in [South San Francisco, USA](https://en.wikipedia.org/wiki/Stripe,_LLC) and Dublin, Ireland.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stripe,_LLC",
+   "https://en.wikipedia.org/wiki/Payment_card",
+   "https://en.wikipedia.org/wiki/Payment_terminal"
+  ]
+ },
+ {
+  "id": "ticker-mail",
+  "run": 0,
+  "grade": "668f86f491cb8285",
+  "seconds": 6.3,
+  "text": "# TSM\n_Company · Ticker symbol for Taiwan Semiconductor Manufacturing Company_\n\n**In this context:** You are reviewing portfolio notes regarding a trade where NVIDIA (NVDA) was sold and [TSM](https://en.wikipedia.org/wiki/Megacap_stock) was purchased during a price drop.\n\nTSMC is the world's largest dedicated independent semiconductor foundry, manufacturing the vast majority of the world's most advanced chips used in AI and smartphones.\n- **Full Name:** [Taiwan Semiconductor Manufacturing Company](https://en.wikipedia.org/wiki/Megacap_stock)\n- **Industry:** Semiconductor manufacturing (foundry services)\n- **Key Clients:** Apple, NVIDIA, AMD, and Qualcomm\n- **Market Position:** A dominant [megacap](https://en.wikipedia.org/wiki/Megacap_stock) company essential to the global technology supply chain",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Megacap_stock",
+   "https://en.wikipedia.org/wiki/PDF_Solutions",
+   "https://en.wikipedia.org/wiki/Broadcom"
+  ]
+ },
+ {
+  "id": "jaguar-animal",
+  "run": 0,
+  "grade": "c073eb73b96a2f5b",
+  "seconds": 6.2,
+  "text": "# Jaguar\n_Animal · A large wild cat native to the Americas_\n\nThe jaguar (*Panthera onca*) is the largest cat species in the Americas and the third-largest in the world. In the [Pantanal](https://en.wikipedia.org/wiki/Pantanal), they are apex predators known for hunting aquatic prey like caimans.\n\n- **Physicality:** They can reach a body length of up to 1.85 m (6 ft 1 in) and weigh as much as 158 kg (348 lb).\n- **Coat:** Their fur is typically pale yellow to tan with [rosettes](https://en.wikipedia.org/wiki/Jaguar) or spots, though some are melanistic (black).\n- **Hunting style:** They possess an incredibly powerful bite capable of piercing turtle shells or delivering a fatal blow directly through a prey's skull.\n- **Habitat:** While found across much of Central and South America, the [Pantanal](https://en.wikipedia.org/wiki/Pantanal) provides a dense array of species for them to hunt.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pantanal",
+   "https://en.wikipedia.org/wiki/Jaguar",
+   "https://en.wikipedia.org/wiki/List_of_largest_felids"
+  ]
+ },
+ {
+  "id": "unknown-slack",
+  "run": 0,
+  "grade": "f45c0fee1f349f08",
+  "seconds": 2.3,
+  "text": "I am sorry, but I cannot find any information regarding a company or product named \"Zentrova\" in the context of data pipelines or engineering. It is possible the name is misspelled or refers to a very new or private startup.\n\n_Did you mean: Zentera, Zenlayer, or Zetta?_",
+  "sources": []
+ },
+ {
+  "id": "a16z-chrome",
+  "run": 0,
+  "grade": "73ed399b982b776a",
+  "seconds": 5.5,
+  "text": "# a16z\n_Venture Capital Firm · Andreessen Horowitz_\n\n**In this context:** The lead investor in the $12M seed round being described.\n\na16z is the shorthand for [Andreessen Horowitz](https://en.wikipedia.org/wiki/Andreessen_Horowitz), a prominent American venture capital firm that invests in both early-stage startups and established growth companies across various sectors like crypto, fintech, and enterprise software. The name \"a16z\" is a numeronym representing the 16 letters between the 'A' in Andreessen and the 'z' in Horowitz.\n\n- **Type:** Venture capital firm\n- **Founders:** [Marc Andreessen](https://en.wikipedia.org/wiki/Andreessen_Horowitz) and [Ben Horowitz](https://en.wikipedia.org/wiki/Andreessen_Horowitz)\n- **Headquarters:** Menlo Park, California\n- **Assets under management:** Approximately [$90 billion](https://en.wikipedia.org/wiki/Andreessen_Horowitz) (as of January 2026)\n- **Investment focus:** Healthcare, consumer, cryptocurrency, gaming, fintech, education, and enterprise software",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andreessen_Horowitz",
+   "https://en.wikipedia.org/wiki/Sand_Hill_Road",
+   "https://en.wikipedia.org/wiki/Thiel_Capital"
+  ]
+ },
+ {
+  "id": "yc-slack",
+  "run": 0,
+  "grade": "571119702ca2e938",
+  "seconds": 6.7,
+  "text": "# Y Combinator\n_Startup accelerator · Technology venture capital firm_\n\n**In this context:** The prestigious program the founders in your Slack channel have just been accepted into for their upcoming winter cohort.\n\nY Combinator is a highly competitive [American technology startup accelerator](https://en.wikipedia.org/wiki/Y_Combinator) that provides seed funding, mentorship, and access to an elite network of founders. Getting into a \"batch\" means your company has been selected to participate in their intensive program.\n\n- **Notable Alumni:** [Airbnb](https://en.wikipedia.org/wiki/Y_Combinator), [Coinbase](https://en.wikipedia.org/wiki/Y_Combinator), [DoorDash](https://en.wikipedia.org/wiki/Y_Combinator), and [Stripe](https://en.wikipedia.org/wiki/Y_Combinator).\n- **Portfolio Scale:** Has funded over 6,000 companies with a total portfolio market cap of approximately $1.6 trillion.\n- **Program Structure:** Operates in batches (cohorts), providing money, advice, and access to a vast network.\n- **Headquarters:** San Francisco, California.\n- **Other Projects:** Operator of the social news website Hacker News.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Y_Combinator",
+   "https://en.wikipedia.org/wiki/List_of_Y_Combinator_startups",
+   "https://en.wikipedia.org/wiki/Startup_accelerator"
+  ]
+ },
+ {
+  "id": "hampi-safari",
+  "run": 0,
+  "grade": "7a741d5631db4e42",
+  "seconds": 7.0,
+  "text": "# Hampi\n_Place · UNESCO World Heritage Site in Karnataka, India_\n\n**In this context:** A travel destination you are planning to visit via an overnight train from Bengaluru to see historical ruins.\n\nHampi was the capital of the [Vijayanagara Empire](https://en.wikipedia.org/wiki/Vijayanagara) and is now a vast complex of [monuments and temples](https://en.wikipedia.org/wiki/Hampi) set amidst a unique boulder-strewn landscape along the Tungabhadra River.\n\n- **Status:** [UNESCO World Heritage Site](https://en.wikipedia.org/wiki/Hampi)\n- **Location:** Vijayanagara district, Karnataka, India; near the city of [Hospet](https://en.wikipedia.org/wiki/Hampi).\n- **Key Landmark:** [Virupaksha Temple](https://en.wikipedia.org/wiki/Hampi), an active religious site and monastery.\n- **Historical Significance:** Once one of the world's largest and richest cities (c. 1500), it served as a major Hindu empire center before being abandoned in 1565.\n- **Geography:** Situated on the banks of the Tungabhadra River.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hampi",
+   "https://en.wikipedia.org/wiki/Hampi_(town)",
+   "https://en.wikipedia.org/wiki/Vijayanagara"
+  ]
+ },
+ {
+  "id": "georgia-country",
+  "run": 0,
+  "grade": "a083d576f6e01f50",
+  "seconds": 6.0,
+  "text": "# Georgia\n_Country · A nation located at the intersection of Eastern Europe and Western Asia_\n\nSince you are planning a trip involving hiking in Svaneti and visiting Tbilisi, you are likely looking for weather conditions and travel suitability for October. This is considered one of the best times to visit, offering mild temperatures and vibrant autumn colors, though high-altitude trekking in Svaneti may face early snow.\n\n- **Best time to visit:** October is ideal for city sightseeing and wine tasting due to pleasant weather.\n- **Svaneti Weather:** Expect cooler temperatures and potential mountain snow; check local conditions before high-altitude hikes.\n- **Tbilisi Climate:** Typically mild and sunny, perfect for exploring the capital's streets and cafes.\n- **Geography:** Located in the Caucasus region, known for its diverse landscapes from mountains to subtropical coasts.",
+  "sources": []
+ },
+ {
+  "id": "shimokita-notes",
+  "run": 0,
+  "grade": "2f1b42c8b4819349",
+  "seconds": 5.3,
+  "text": "# Shimokitazawa\n_Neighborhood · Trendy district in Tokyo known for subculture and vintage fashion_\n\nSince you are planning a Sunday trip focused on thrift shops and coffee, this area is an ideal destination as it is one of Tokyo's premier hubs for vintage clothing and independent cafes.\n\n- **Vibe:** Bohemian, laid-back, and youthful with narrow streets and a \"hipster\" atmosphere.\n- **Thrifting:** Home to numerous curated vintage stores ranging from affordable finds to high-end designer pieces.\n- **Coffee & Food:** Packed with specialty coffee roasters, small bakeries, and cozy curry shops.\n- **Location:** Situated in Setagaya Ward, easily accessible via the Odakyu or Keio Inokashira lines.\n- **Best for:** A relaxed Sunday afternoon of browsing, walking, and cafe-hopping.",
+  "sources": []
+ },
+ {
+  "id": "katz-chrome",
+  "run": 0,
+  "grade": "76de73995921ad68",
+  "seconds": 5.8,
+  "text": "# Katz's Delicatessen\n_Restaurant · Iconic Jewish deli in Manhattan_\n\n**In this context:** A dining stop for your planned Saturday trip to the Lower East Side.\n\nFamous for its [pastrami on rye](https://en.wikipedia.org/wiki/Katz%27s_Delicatessen), this historic institution is a must-visit landmark located near the Tenement Museum. It is widely considered one of [New York City's best delis](https://en.wikipedia.org/wiki/Katz%27s_Delicatessen).\n\n- **Cuisine:** Jewish deli (not kosher)\n- **Address:** 205 East Houston Street, New York, NY\n- **Neighborhood:** Lower East Side, Manhattan\n- **Signature Dish:** Pastrami on rye\n- **Notable Fact:** It has been operating since [1888](https://en.wikipedia.org/wiki/Katz%27s_Delicatessen)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katz%27s_Delicatessen",
+   "https://en.wikipedia.org/wiki/List_of_Ashkenazi_Jewish_restaurants",
+   "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
+  ]
+ },
+ {
+  "id": "visionpro-mail",
+  "run": 0,
+  "grade": "535c5ffb36a31715",
+  "seconds": 5.8,
+  "text": "# Apple Vision Pro\n_Product · Spatial computer headset_\n\n**In this context:** The hardware being considered for purchase by IT to set up a demo room before an upcoming offsite.\n\nThe [Apple Vision Pro](https://en.wikipedia.org/wiki/Apple_Vision_Pro) is a high-end mixed reality headset that integrates digital media into the user's physical environment using 3D tracking and camera passthrough. It functions as a \"spatial computer\" rather than a traditional VR headset, allowing for multitasking with floating windows.\n\n- **Type:** [Spatial computer](https://en.wikipedia.org/wiki/Apple_Vision_Pro) / Mixed reality headset\n- **Operating System:** Runs [visionOS](https://en.wikipedia.org/wiki/VisionOS), a 3D user interface derived from iPadOS frameworks\n- **Interaction:** Uses eye tracking, hand gestures, and speech recognition\n- **Hardware:** Powered by Apple silicon (such as the [M5 chip](https://en.wikipedia.org/wiki/Apple_M5) in newer iterations)\n- **Key Features:** High-resolution camera passthrough and immersive augmented reality experiences",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Apple_Vision_Pro",
+   "https://en.wikipedia.org/wiki/VisionOS",
+   "https://en.wikipedia.org/wiki/Apple_M5"
+  ]
+ },
+ {
+  "id": "figma-slack",
+  "run": 0,
+  "grade": "9c9ba0aefca812cb",
+  "seconds": 5.6,
+  "text": "# Figma\n_Software · Collaborative interface design tool_\n\n**In this context:** The platform where you need to upload or share the new onboarding mockups requested in your Slack channel.\n\n[Figma](https://en.wikipedia.org/wiki/Figma) is a web-based [collaborative application](https://en.wikipedia.org/wiki/Figma) used primarily for [user interface (UI) design](https://en.wikipedia.org/wiki/Figma), prototyping, and vector graphics. It allows multiple designers to work on the same file simultaneously in real-time.\n\n- **Primary Use:** Designing mobile apps, websites, and illustrations.\n- **Key Feature:** Real-time multiplayer collaboration for design teams.\n- **Technology:** Uses [WebGL and WebAssembly](https://en.wikipedia.org/wiki/Figma) to render graphics directly in a web browser.\n- **User Base:** Approximately [13 million users](https://en.wikipedia.org/wiki/Figma) as of 2025.\n- **Founders:** Dylan Field and Evan Wallace.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Figma",
+   "https://en.wikipedia.org/wiki/Adobe_Inc.",
+   "https://en.wikipedia.org/wiki/National_Design_Studio"
+  ]
+ },
+ {
+  "id": "llama-chat",
+  "run": 0,
+  "grade": "579744bda0167384",
+  "seconds": 7.3,
+  "text": "# Llama\n_AI Model · A family of large language models developed by Meta AI_\n\n**In this context:** The base model being fine-tuned on support tickets to improve response quality for your team's specific needs.\n\nLlama is a series of [large language models](https://en.wikipedia.org/wiki/Large_language_model) (LLMs) released by [Meta AI](https://en.wikipedia.org/wiki/Llama_(language_model)) that can be used for various natural language tasks like generation and summarization. Because it is an open-weight model, developers can perform \"fine-tuning\" to specialize its knowledge on private datasets, such as your company's support tickets.\n\n- **Developer:** [Meta AI](https://en.wikipedia.org/wiki/Llama_(language_model)) (formerly Facebook).\n- **Model Versions:** Ranges from early versions to the latest [Llama 4](https://en.wikipedia.org/wiki/Llama_(language_model)), released in April 2025.\n- **Capabilities:** Can be used for text generation, translation, and reasoning; can be specialized via fine-tuning.\n- **Local Inference:** Often run on personal hardware using tools like [llama.cpp](https://en.wikipedia.org/wiki/Llama.cpp), Ollama, or LM Studio.\n- **Parameter Sizes:** Models vary significantly in scale, typically ranging from 1 billion to 2 trillion parameters.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Llama_(language_model)",
+   "https://en.wikipedia.org/wiki/Llama.cpp",
+   "https://en.wikipedia.org/wiki/Large_language_model"
+  ]
+ },
+ {
+  "id": "brettonwoods-pdf",
+  "run": 0,
+  "grade": "4e8ebeb9468045ee",
+  "seconds": 5.9,
+  "text": "# Bretton Woods\n_Concept · Post-WWII international monetary system_\n\n**In this context:** You are studying the historical period where global currencies were tied to the US dollar, which was itself backed by gold.\n\nThe [Bretton Woods system](https://en.wikipedia.org/wiki/Bretton_Woods_system) was a negotiated monetary order established in 1944 to govern relations between independent states and prevent competitive devaluations. It created a framework where countries guaranteed their currency's convertibility into [US dollars](https://en.wikipedia.org/wiki/Bretton_Woods_system), while the dollar remained convertible to [gold bullion](https://en.wikipedia.org/wiki/Bretton_Woods_system).\n\n- **Purpose:** To regulate international commercial and financial relations following World War II.\n- **Key Institutions:** Established the [International Monetary Fund (IMF)](https://en.wikipedia.org/wiki/Bretton_Woods_system) and the [World Bank](https://en.wikipedia.org/wiki/Bretton_Woods_Conference) (originally the IBRD).\n- **Mechanism:** Required fixed exchange rates through a system of pegs to the US dollar.\n- **End of Era:** The system operated until the Jamaica Accords in 1976.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+   "https://en.wikipedia.org/wiki/Bretton_Woods_Conference",
+   "https://en.wikipedia.org/wiki/International_monetary_system"
+  ]
+ },
+ {
+  "id": "ashes-chat",
+  "run": 0,
+  "grade": "aa255f13eefac079",
+  "seconds": 6.6,
+  "text": "# The Ashes\n_Cricket series · A historic Test cricket rivalry between England and Australia_\n\n**In this context:** Refers to the specific series being discussed in your chat, where England is currently chasing 120 runs on the final day to win the trophy.\n\nThe Ashes is a [Test cricket series](https://en.wikipedia.org/wiki/The_Ashes) played biennially between England and Australia, originating from a satirical 1882 obituary regarding English cricket's \"death\". The winner of the series is traditionally celebrated by holding up a replica of a small urn.\n\n- **Format:** A series of [Test matches](https://en.wikipedia.org/wiki/The_Ashes), typically consisting of five matches.\n- **Current Status:** [Australia](https://en.wikipedia.org/wiki/The_Ashes) are the current holders, having won or drawn all series since 2017–18.\n- **Recent Result:** In the most recent 2025–26 series, Australia won 4–1 to retain the trophy.\n- **Origin:** Named after a mythical \"tiny silver urn\" containing the ashes of a cricket bail following Australia's first win on English soil in 1882.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ashes_series",
+   "https://en.wikipedia.org/wiki/The_Ashes",
+   "https://en.wikipedia.org/wiki/List_of_Ashes_series"
+  ]
+ },
+ {
+  "id": "piranesi-safari",
+  "run": 0,
+  "grade": "7adf22cf61fc64b7",
+  "seconds": 5.8,
+  "text": "# Piranesi\n_Book · A speculative fiction novel by Susanna Clarke_\n\n**In this context:** The next selection for your book club.\n\nThis acclaimed novel is written as a series of journal entries from a character living within an infinite, labyrinthine megastructure known as \"the House\". It is a relatively short but highly imaginative work that explores themes of memory and isolation.\n\n- **Author:** [Susanna Clarke](https://en.wikipedia.org/wiki/Susanna_Clarke)\n- **Genre:** Speculative fiction\n- **Key Awards:** Won the [2021 Women's Prize for Fiction](https://en.wikipedia.org/wiki/Piranesi_(novel)) and was nominated for a Hugo Award.\n- **Setting:** A world-encompassing, infinite structure called \"[the House](https://en.wikipedia.org/wiki/Piranesi_(novel))\".\n- **Publication Year:** 2020\n\n_Did you mean: Giovanni Battista Piranesi (the Italian artist)?_",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piranesi_(novel)",
+   "https://en.wikipedia.org/wiki/Susanna_Clarke",
+   "https://en.wikipedia.org/wiki/Giovanni_Battista_Piranesi"
+  ]
+ },
+ {
+  "id": "oppenheimer-chat",
+  "run": 0,
+  "grade": "497f936664bd716c",
+  "seconds": 6.5,
+  "text": "# Oppenheimer\n_Film · Biographical drama directed by Christopher Nolan_\n\nSince you are planning a movie night before an Oscars party, this 2023 epic follows the life of theoretical physicist J. Robert Oppenheimer and his role in developing the first nuclear weapons.\n\n- **Director:** [Christopher Nolan](https://en.wikipedia.org/wiki/Oppenheimer_(film))\n- **Starring:** [Cillian Murphy](https://en.wikipedia.org/wiki/Oppenheimer_(film)), Emily Blunt, and Robert Downey Jr.\n- **Plot:** Dramatizes the development of the atomic bomb at Los Alamos and Oppenheimer's 1954 security hearing.\n- **Accolades:** Won [Best Original Score](https://en.wikipedia.org/wiki/Oppenheimer_(soundtrack)) at the 96th Academy Awards.\n- **Source Material:** Based on the biography *American Prometheus* by Kai Bird and Martin J. Sherwin.\n",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+   "https://en.wikipedia.org/wiki/Joshua_Oppenheimer",
+   "https://en.wikipedia.org/wiki/Oppenheimer_(soundtrack)"
+  ]
+ },
+ {
+  "id": "paper-pdf",
+  "run": 0,
+  "grade": "fd96cb9b4e7f5bea",
+  "seconds": 6.2,
+  "text": "# Attention Is All You Need\n_Research Paper · The seminal paper that introduced the Transformer architecture_\n\nThis foundational paper proposed the Transformer model, which replaced recurrent neural networks (RNNs) with a mechanism called \"self-attention\" to process sequences in parallel. It is the core technology behind almost all modern Large Language Models, including GPT-4 and Claude.\n\n- **Core Innovation:** The Self-Attention mechanism, which allows a model to weigh the importance of different words in a sentence regardless of their distance from each other.\n- **Architecture:** A structure consisting of an **encoder** and a **decoder**, designed to handle sequence-to-sequence tasks like machine translation more efficiently than previous models.\n- **Impact:** It enabled significantly faster training through parallelization and set new state-of-the-art benchmarks in Natural Language Processing.\n- **Authors:** Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin.",
+  "sources": []
+ },
+ {
+  "id": "ebitda-numbers",
+  "run": 0,
+  "grade": "2f6f6a85589afdcf",
+  "seconds": 7.1,
+  "text": "# EBITDA\n_Concept · Financial metric for operational profitability_\n\n**In this context:** You are reviewing Q3 performance, where an 18% margin indicates how much operating profit was generated per dollar of revenue before accounting for non-operating expenses.\n\nEBITDA stands for **Earnings Before Interest, Taxes, Depreciation, and Amortization**. It is used to evaluate a company's [core operating performance](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization) by stripping out the effects of financing decisions, government obligations, and accounting treatments of assets.\n\n- **Definition:** A measure of [profitability](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization) from operations only, excluding costs like debt interest or tax payments.\n- **Components:** It adds back [interest](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization), [taxes](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization), [depreciation](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization) (tangible assets), and amortization (intangible assets) to net income.\n- **Margin Calculation:** Calculated as (EBITDA / Total Revenue) × 100; your sheet shows this is currently 18%.\n- **Note on GAAP:** In the US, it is not a GAAP metric, meaning companies must reconcile it to net income in official filings.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization",
+   "https://en.wikipedia.org/wiki/Outline_of_finance",
+   "https://en.wikipedia.org/wiki/List_of_business_and_finance_abbreviations"
+  ]
+ },
+ {
+  "id": "idempotent-github",
+  "run": 0,
+  "grade": "532ffb5e83197e4d",
+  "seconds": 5.6,
+  "text": "# Idempotent\n_Concept · An operation that can be applied multiple times without changing the result beyond the initial application_\n\n**In this context:** Ensuring that if a webhook is sent twice due to a retry, the system recognizes it as a duplicate and avoids processing the payment again.\n\nTo make a retry handler idempotent, you typically use a unique identifier (like an `idempotency-key`) to check if a specific request has already been successfully processed before executing any side effects like charging a customer.\n- **Definition:** A property where performing an operation multiple times yields the [same result](https://en.wikipedia.org/wiki/Idempotence) as performing it once.\n- **In Distributed Systems:** It prevents [duplicate side effects](https://en.wikipedia.org/wiki/Idempotence), such as double-charging a credit card when a network timeout causes a client to retry a request.\n- **Implementation:** Often achieved by storing the status of unique request IDs in a database to ensure [invariance](https://en.wikipedia.org/wiki/Idempotence) across retries.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Idempotence",
+   "https://en.wikipedia.org/wiki/Pipeline_(computing)",
+   "https://en.wikipedia.org/wiki/Semiring"
+  ]
+ },
+ {
+  "id": "forcemajeure-pdf",
+  "run": 0,
+  "grade": "8f1e07297b395fb9",
+  "seconds": 5.9,
+  "text": "# Force Majeure\n_Legal Concept · A clause excusing contractual obligations due to extraordinary events_\n\n**In this context:** This clause in your Master Services Agreement protects both parties from being held liable for delays or failures caused by unpredictable, uncontrollable events like natural disasters or war.\n\nIt essentially [suspends performance](https://en.wikipedia.org/wiki/Force_majeure) rather than canceling the contract entirely, meaning once the event passes, obligations typically resume.\n- **Definition:** A French term meaning \"superior force,\" referring to circumstances beyond a party's reasonable control that prevent them from fulfilling a contract.\n- **Common Examples:** Includes [acts of God](https://en.wikipedia.org/wiki/Force_majeure) (natural disasters), war, riots, epidemics, or sudden changes in law.\n- **Exclusions:** Generally does not cover events caused by a party's own [negligence](https://en.wikipedia.org/wiki/Force_majeure) or predictable business risks.\n- **Distinction:** Unlike a [hardship clause](https://en.wikipedia.org/wiki/Hardship_clause), which addresses when performance becomes excessively expensive or burdensome, force majeure focuses on when performance becomes impossible or prevented.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Force_majeure",
+   "https://en.wikipedia.org/wiki/Hardship_clause",
+   "https://en.wikipedia.org/wiki/Contract"
+  ]
+ },
+ {
+  "id": "pr-code",
+  "run": 0,
+  "grade": "d1618e93ba38bd35",
+  "seconds": 6.3,
+  "text": "# Pull Request\n_Concept · A request to merge code changes into a repository_\n\n**In this context:** The user is asking a teammate to review their proposed code changes (specifically an \"auth fix\") before the daily team meeting.\n\nA **pull request** is a method used in [software development](https://en.wikipedia.org/wiki/Distributed_version_control) to notify team members that a set of changes is ready to be reviewed and merged into the main codebase. It allows for discussion, code inspection, and automated testing before any code is officially integrated.\n\n- **Purpose:** To facilitate [code review](https://en.wikipedia.org/wiki/Distributed_version_control) and ensure quality before merging.\n- **Workflow:** Typically involves a developer pushing changes to a branch and then submitting a request via platforms like [GitHub](https://en.wikipedia.org/wiki/Fork_and_pull_model) or Bitbucket.\n- **Key Actions:** Reviewers can comment on specific lines, suggest improvements, or approve the changes for merging.\n- **Model:** Often used in the [fork and pull model](https://en.wikipedia.org/wiki/Fork_and_pull_model), common in open-source projects.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Distributed_version_control",
+   "https://en.wikipedia.org/wiki/Version_control",
+   "https://en.wikipedia.org/wiki/Fork_and_pull_model"
+  ]
+ },
+ {
+  "id": "sigsegv-terminal",
+  "run": 0,
+  "grade": "7726cfd695923a21",
+  "seconds": 5.4,
+  "text": "# SIGSEGV\n_Concept · Segmentation Fault signal_\n\n**In this context:** Your `./render` program crashed because it tried to access a memory location that it is not allowed to reach.\n\nA `SIGSEGV` (Segmentation Violation) is a signal sent by the [operating system](https://en.wikipedia.org/wiki/Operating_system) to a process when it attempts to access a restricted area of memory, such as reading from or writing to a null pointer or an unallocated address. This is often referred to as an \"Address boundary error.\"\n\n- **Cause:** Usually caused by programming errors like [dereferencing null pointers](https://en.wikipedia.org/wiki/Interrupt), buffer overflows, or accessing memory that has already been freed.\n- **Mechanism:** The hardware or the [kernel](https://en.wikipedia.org/wiki/Linux_kernel) detects the invalid access and triggers an [interrupt](https://en.wikipedia.org/wiki/Interrupt) to stop the offending process immediately to protect system integrity.\n- **Debugging:** To fix this, you should use a debugger like `gdb` or `lldb` to find the exact line of code where the illegal memory access occurs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interrupt",
+   "https://en.wikipedia.org/wiki/Operating_system",
+   "https://en.wikipedia.org/wiki/Linux_kernel"
+  ]
+ },
+ {
+  "id": "passage-fed",
+  "run": 0,
+  "grade": "99171888a1cb0b44",
+  "seconds": 5.7,
+  "text": "# Federal Reserve Interest Rate Decision\n_Financial News · Summary of central bank monetary policy direction_\n\nThis sentence describes a recent meeting outcome where the [Federal Reserve](https://en.wikipedia.org/wiki/Kevin_Warsh) decided not to change current interest rates but provided guidance that they intend to lower them twice in the future.\n\n- **The Fed:** The [Federal Reserve](https://en.wikipedia.org/wiki/Kevin_Warsh), the central bank of the United States, which manages monetary policy to influence the economy.\n- **Held rates steady:** The decision to maintain the current federal funds rate without increasing or decreasing it during this specific meeting.\n- **Signalled two cuts:** An indication or \"forward guidance\" from policymakers that they anticipate reducing interest rates on two occasions in the near future.\n- **Dot plot:** A chart released by the [Federal Open Market Committee (FOMC)](https://en.wikipedia.org/wiki/Kevin_Warsh) that shows each official's individual projection for where interest rates should be at various points in the future.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kevin_Warsh",
+   "https://en.wikipedia.org/wiki/Gretchen_Whitmer_kidnapping_plot",
+   "https://en.wikipedia.org/wiki/Bank_of_Korea"
+  ]
+ },
+ {
+  "id": "llm-metrics",
+  "run": 0,
+  "grade": "bfa2ee8cde9b67f6",
+  "seconds": 3.3,
+  "text": "# LLM Serving Metrics\n_Concepts · Performance indicators for Large Language Model inference_\n\nThese metrics represent the primary trade-offs engineers must balance when optimizing how an AI model responds to users. Tuning them involves managing the tension between individual user experience (speed) and total system efficiency (capacity).\n\n- **TTFT (Time to First Token):** The latency between a user sending a prompt and receiving the very first character of the response; critical for perceived responsiveness.\n- **TPOT (Time Per Output Token):** The average time taken to generate each subsequent token after the first, determining the \"reading speed\" or smoothness of the text stream.\n- **Throughput:** The total number of tokens or requests a system can process in a given timeframe, representing the overall capacity and cost-efficiency of the hardware.",
+  "sources": []
+ },
+ {
+  "id": "pic-boarding",
+  "run": 0,
+  "grade": "c239c38314b2ea9d",
+  "seconds": 4.9,
+  "text": "# LHR\n_Airport Code · IATA identifier for London Heathrow Airport_\n\nLHR is the three-letter [IATA code](https://en.wikipedia.org/wiki/IATA_airport_code) used to identify [Heathrow Airport](https://en.wikipedia.org/wiki/LHR_(disambiguation)) in England, UK. In your flight details, it represents your departure location for the trip to JFK.\n\n- **Full Name:** [London Heathrow Airport](https://en.wikipedia.org/wiki/LHR_(disambiguation))\n- **Location:** London, United Kingdom\n- **Code Type:** [IATA airport code](https://en.wikipedia.org/wiki/IATA_airport_code) (three-letter geocode used on baggage tags and flight schedules)\n- **Context:** Your departure airport for a flight heading to [JFK (John F. Kennedy International Airport)](https://en.wikipedia.org/wiki/ICAO_airport_code).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/ICAO_airport_code",
+   "https://en.wikipedia.org/wiki/LHR_(disambiguation)",
+   "https://en.wikipedia.org/wiki/IATA_airport_code"
+  ]
+ },
+ {
+  "id": "pic-grocery",
+  "run": 0,
+  "grade": "1698bf020c8b9198",
+  "seconds": 6.8,
+  "text": "# Gochujang\n_Condiment · Korean fermented chili paste_\n\nA savory, sweet, and spicy red chili paste used as a staple seasoning or dipping sauce in [Korean cuisine](https://en.wikipedia.org/wiki/Jang_(food)). It is often paired with ingredients like eggs, scallions, and rice cakes to make dishes such as [tteokbokki](https://en.wikipedia.org/wiki/Tteokbokki).\n\n- **Flavor profile:** A complex balance of savory, sweet, and spicy notes derived from fermentation.\n- **Key ingredients:** Made from [gochugaru](https://en.wikipedia.org/wiki/Gochujang) (red chili powder), glutinous rice, fermented soybean powder (meju), barley malt powder, and salt.\n- **Classification:** One of the three main types of [jang](https://en.wikipedia.org/wiki/Jang_(food)) (fermented sauces), alongside soy sauce (ganjang) and soybean paste (doenjang).\n- **Traditional production:** Historically fermented in earthenware jars called [jangdok](https://en.wikipedia.org/wiki/Gochujang) on stone platforms.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gochujang",
+   "https://en.wikipedia.org/wiki/Jang_(food)",
+   "https://en.wikipedia.org/wiki/Tteokbokki"
+  ]
+ },
+ {
+  "id": "partial-name",
+  "run": 1,
+  "grade": "8adcaa98a20acdbb",
+  "seconds": 7.4,
+  "text": "# Morris Chang\n_Person · Founder of TSMC_\n\n**In this context:** The visionary engineer who pioneered the semiconductor foundry model by founding [TSMC](https://en.wikipedia.org/wiki/Morris_Chang) in 1987.\n\nHe is a Taiwanese billionaire and electrical engineer credited with establishing Taiwan as a global semiconductor powerhouse through his creation of the pure-play foundry business model.\n- **Role:** Founder of [TSMC](https://en.wikipedia.org/wiki/Morris_Chang) (1987–2005 CEO; Chairman until 2018).\n- **Education:** Holds degrees from [Harvard](https://en.wikipedia.org/wiki/Morris_Chang), [MIT](https://en.wikipedia.org/wiki/Morris_Chang), and a doctorate from [Stanford](https://en.wikipedia.org/wiki/Morris_Chang).\n- **Legacy:** Pioneered the \"foundry model,\" allowing companies to design chips without owning fabrication plants.\n- **Net Worth:** Estimated at approximately US$8.5 billion as of April 2026.\n\n**Say it:** MOR-iss CHANG (Chinese: 張忠謀; pinyin: Zhāng Zhōngmóu)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Morris_Chang",
+   "https://en.wikipedia.org/wiki/TSMC_Arizona",
+   "https://en.wikipedia.org/wiki/Sophie_Chang_(philanthropist)"
+  ]
+ },
+ {
+  "id": "company",
+  "run": 1,
+  "grade": "40b675bc9979ffbb",
+  "seconds": 7.1,
+  "text": "# ASML\n_Company · Semiconductor manufacturing equipment manufacturer_\n\n**In this context:** The essential supplier of extreme ultraviolet (EUV) lithography machines that allows TSMC to manufacture advanced chips.\n\nASML is a Dutch company that holds a monopoly on the [EUV lithography](https://en.wikipedia.org/wiki/List_of_semiconductor_companies_by_country) technology required to produce the world's most advanced semiconductors. Without their specialized machines, companies like [TSMC](https://en.wikipedia.org/wiki/TSMC), Nvidia, and Apple could not manufacture next-generation AI or mobile processors.\n\n- **Core Business:** Manufacturing [semiconductor manufacturing equipment](https://en.wikipedia.org/wiki/List_of_semiconductor_companies_by_country) (SME).\n- **Key Monopoly:** The sole provider of [EUV lithography machines](https://en.wikipedia.org/wiki/List_of_semiconductor_companies_by_country), a critical bottleneck in the global chip supply chain.\n- **Headquarters:** Veldhoven, Netherlands.\n- **Industry Role:** A vital link in the semiconductor ecosystem, sitting between chip designers and [foundries](https://en.wikipedia.org/wiki/TSMC).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_semiconductor_companies_by_country",
+   "https://en.wikipedia.org/wiki/TSMC",
+   "https://en.wikipedia.org/wiki/Tokyo_Electron"
+  ]
+ },
+ {
+  "id": "jargon",
+  "run": 1,
+  "grade": "0893c6b99d084986",
+  "seconds": 8.0,
+  "text": "# CoWoS\n_Technology · Chip-on-Wafer-on-Substrate packaging_\n\n**In this context:** The advanced semiconductor packaging method used to connect processor dies to High Bandwidth Memory (HBM) stacks.\n\nCoWoS is a [2.5D integration](https://en.wikipedia.org/wiki/2.5D_integrated_circuit) technology that allows multiple chips, such as a GPU and HBM, to be placed side-by-side on a silicon [interposer](https://en.wikipedia.org/wiki/2.5D_integrated_circuit). This enables much higher interconnection density and faster data speeds than traditional packaging methods.\n\n- **Function:** Enables [heterogeneous integration](https://en.wikipedia.org/wiki/Advanced_packaging) by connecting different types of dies (e.g., logic and memory) in a single package.\n- **Architecture:** Uses an interposer to act as a high-speed bridge between components without the vertical complexity of full 3D stacking.\n- **Key Benefit:** Significantly reduces the distance data must travel, improving [performance](https://en.wikipedia.org/wiki/Advanced_packaging) and power efficiency.\n- **Primary Use Case:** Essential for high-performance AI accelerators, such as [Nvidia's](https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)) Blackwell architecture, which require massive memory bandwidth.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Advanced_packaging",
+   "https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)",
+   "https://en.wikipedia.org/wiki/2.5D_integrated_circuit"
+  ]
+ },
+ {
+  "id": "nickname",
+  "run": 1,
+  "grade": "d8763b5ab235b551",
+  "seconds": 7.0,
+  "text": "# Federal Reserve\n_Organization · Central banking system of the United States_\n\n**In this context:** The entity whose signaling of potential interest rate cuts caused bond yields to drop.\n\nThe [Federal Reserve](https://en.wikipedia.org/wiki/Federal_Reserve) (or \"the Fed\") manages U.S. monetary policy to achieve its [dual mandate](https://en.wikipedia.org/wiki/Federal_Reserve): maximizing employment and stabilizing prices. Its decisions on the [federal funds rate](https://en.wikipedia.org/wiki/Federal_Reserve) directly influence borrowing costs and market yields.\n\n- **Primary Role:** Acts as the central bank of the U.S., supervising banks and maintaining financial stability.\n- **Key Committee:** The [Federal Open Market Committee (FOMC)](https://en.wikipedia.org/wiki/List_of_countries_by_central_bank_interest_rates) meets every two months to set interest rates.\n- **Monetary Policy:** Controls the supply of credit and the sale of [Treasury securities](https://en.wikipedia.org/wiki/Federal_Reserve) to influence the economy.\n- **Independence:** Operates as an independent agency to insulate monetary decisions from political interference.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_countries_by_central_bank_interest_rates",
+   "https://en.wikipedia.org/wiki/Federal_Reserve",
+   "https://en.wikipedia.org/wiki/History_of_Federal_Open_Market_Committee_actions"
+  ]
+ },
+ {
+  "id": "mercury-bank",
+  "run": 1,
+  "grade": "b4c825eb785a7c8b",
+  "seconds": 4.8,
+  "text": "# Mercury\n_Fintech company · Banking services for startups_\n\n**In this context:** An alternative financial platform for tech companies following the collapse of Silicon Valley Bank.\n\nMercury provides [fintech banking services](https://en.wikipedia.org/wiki/Mercury_Technologies) specifically tailored to startups and small businesses, offering features like free domestic wires. While not a bank itself, it partners with established banks to provide accounts and financial tools.\n\n- **Type:** Fintech company (not a bank)\n- **Focus:** [Startup and small business](https://en.wikipedia.org/wiki/Mercury_Technologies) banking\n- **Valuation:** Approximately [$5.2 billion](https://en.wikipedia.org/wiki/Mercury_Technologies) (as of May 2026)\n- **Headquarters:** San Francisco, California\n- **Founded:** 2017",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mercury_Technologies",
+   "https://en.wikipedia.org/wiki/Silicon_Valley_Bank",
+   "https://en.wikipedia.org/wiki/Collapse_of_Silicon_Valley_Bank"
+  ]
+ },
+ {
+  "id": "mercury-planet",
+  "run": 1,
+  "grade": "436ea374bcd3ff78",
+  "seconds": 5.1,
+  "text": "# Mercury\n_Planet · The innermost planet in our Solar System_\n\nThe smallest and closest planet to the Sun, characterized by a rocky, heavily cratered surface similar to Earth's Moon. It orbits the Sun in approximately [88 Earth days](https://en.wikipedia.org/wiki/Mercury_(planet)).\n\n- **Type:** Terrestrial (rocky) planet\n- **Size:** The [smallest planet](https://en.wikipedia.org/wiki/Mercury_(planet)) in the Solar System, with a diameter of about 4,880 km.\n- **Surface:** Heavily [cratered](https://en.wikipedia.org/wiki/Mercury_(planet)), featuring large basins like Caloris Planitia.\n- **Orbit & Rotation:** Has a [3:2 spin-orbit resonance](https://en.wikipedia.org/wiki/Mercury_(planet)), meaning it rotates three times for every two orbits around the Sun.\n- **Atmosphere:** Possesses only a thin, trace atmosphere (exosphere).\n- **Moons:** Has no known natural satellites.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mercury_(planet)",
+   "https://en.wikipedia.org/wiki/Outline_of_Mercury_(planet)",
+   "https://en.wikipedia.org/wiki/Mercury"
+  ]
+ },
+ {
+  "id": "rust",
+  "run": 1,
+  "grade": "c2a11f5ab7207d5f",
+  "seconds": 5.7,
+  "text": "# Rust\n_Programming language · A systems language focused on safety and performance_\n\n**In this context:** The language used to rewrite a gRPC gateway to achieve significant memory efficiency.\n\nRust is a multi-paradigm language designed to provide high performance similar to C++ while guaranteeing [memory safety](https://en.wikipedia.org/wiki/Rust_(programming_language)) without a garbage collector. It uses a unique system called a [borrow checker](https://en.wikipedia.org/wiki/Rust_(programming_language)) to prevent data races and memory errors at compile time.\n\n- **Key Features:** Emphasizes [performance](https://en.wikipedia.org/wiki/Rust_(programming_language)), type safety, and concurrency.\n- **Memory Management:** Achieves safety through ownership and borrowing rather than a conventional garbage collector.\n- **Origins:** Created by Graydon Hoare at [Mozilla](https://en.wikipedia.org/wiki/Rust_(programming_language)) and now supported by the Rust Foundation.\n- **Syntax Style:** Syntactically similar to [C and C++](https://en.wikipedia.org/wiki/Rust_(programming_language)), with influences from functional programming.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+   "https://en.wikipedia.org/wiki/Outline_of_the_Rust_programming_language",
+   "https://en.wikipedia.org/wiki/Rust_syntax"
+  ]
+ },
+ {
+  "id": "python-snake",
+  "run": 1,
+  "grade": "36b940b8766e6ef3",
+  "seconds": 5.3,
+  "text": "# Python\n_Animal · A large constrictor snake_\n\n**In this context:** The invasive [Burmese python](https://en.wikipedia.org/wiki/Burmese_python) mentioned as a predator in the Everglades.\n\nThe text refers to the [Burmese python](https://en.wikipedia.org/wiki/Burmese_python), an invasive species in Florida that has established a breeding population and is causing significant declines in native mammal populations.\n\n- **Species:** [Burmese python](https://en.wikipedia.org/wiki/Burmese_python) (*Python bivittatus*).\n- **Status in Florida:** An [established invasive species](https://en.wikipedia.org/wiki/Burmese_pythons_in_Florida) resulting from the pet trade.\n- **Ecological Impact:** Preys on a wide variety of [birds, mammals, and crocodilians](https://en.wikipedia.org/wiki/Burmese_pythons_in_Florida), leading to declines in local wildlife.\n- **Origin:** Native to large areas of Southeast Asia.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burmese_python",
+   "https://en.wikipedia.org/wiki/Burmese_pythons_in_Florida",
+   "https://en.wikipedia.org/wiki/The_Python_Hunt"
+  ]
+ },
+ {
+  "id": "investor",
+  "run": 1,
+  "grade": "685ae737e9aba1b6",
+  "seconds": 5.5,
+  "text": "# Sequoia Capital\n_Venture capital firm · Leading global technology investor_\n\n**In this context:** The lead investor for the startup's $40M Series B funding round.\n\nSequoia Capital is a prominent American venture capital firm that specializes in [seed, early-stage, and growth-stage](https://en.wikipedia.org/wiki/Sequoia_Capital) investments across various technology sectors. They are known for backing some of the world's most successful companies through different stages of development.\n\n- **Focus:** [Seed, early stage, and growth stage](https://en.wikipedia.org/wiki/Sequoia_Capital) private company investments.\n- **Assets Under Management:** Approximately [US$56 billion](https://en.wikipedia.org/wiki/Sequoia_Capital) (as of January 2025).\n- **Headquarters:** [Menlo Park, California](https://en.wikipedia.org/wiki/Sequoia_Capital).\n- **Notable Portfolio:** Includes companies such as [Apple, ByteDance, and Cisco](https://en.wikipedia.org/wiki/Sequoia_Capital).\n- **Firm Size:** Maintains a workforce of around 150 employees.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sequoia_Capital",
+   "https://en.wikipedia.org/wiki/Paradigm_(venture_capital_firm)",
+   "https://en.wikipedia.org/wiki/Venture_capital"
+  ]
+ },
+ {
+  "id": "engineering",
+  "run": 1,
+  "grade": "b24c47fcfa897a3b",
+  "seconds": 6.2,
+  "text": "# p99\n_Concept · 99th percentile latency metric_\n\nIn this context, it refers to the latency experienced by the slowest 1% of requests, indicating that while most users are fine (the median), a small group is seeing significant delays following the gRPC update.\n\n- **Definition:** The value below which 99% of the data points fall in a distribution.\n- **Significance:** It is used to measure tail latency, capturing worst-case performance that averages or medians often hide.\n- **Contextual meaning:** A \"regression\" in p99 means the slowest requests have become even slower, suggesting a bottleneck affecting specific edge cases or high-load scenarios.\n- **Comparison:** While the median (p50) represents the typical user experience, p99 is critical for maintaining Service Level Objectives (SLOs).",
+  "sources": []
+ },
+ {
+  "id": "event",
+  "run": 1,
+  "grade": "79d1f6db49de29dc",
+  "seconds": 5.4,
+  "text": "# re:Invent\n_Event · AWS annual cloud computing conference_\n\n**In this context:** The major annual technical conference hosted by Amazon Web Services in Las Vegas.\n\nIt is a massive gathering for developers, architects, and IT professionals to learn about new [Amazon Web Services](https://en.wikipedia.org/wiki/Amazon_Web_Services) (AWS) features, attend deep-dive technical sessions, and watch major product keynotes.\n- **Host:** [Amazon Web Services (AWS)](https://en.wikipedia.org/wiki/Amazon_Web_Services)\n- **Location:** Typically held in [Las Vegas](https://en.wikipedia.org/wiki/Amazon_Web_Services), Nevada\n- **Focus:** Cloud computing, infrastructure, [storage](https://en.wikipedia.org/wiki/Amazon_S3), networking, and custom silicon like [AWS Graviton](https://en.wikipedia.org/wiki/AWS_Graviton)\n- **Format:** Includes keynote presentations, hands-on labs, technical breakout sessions, and networking events",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amazon_Web_Services",
+   "https://en.wikipedia.org/wiki/Amazon_S3",
+   "https://en.wikipedia.org/wiki/AWS_Graviton"
+  ]
+ },
+ {
+  "id": "restaurant",
+  "run": 1,
+  "grade": "9057af3686a29cdf",
+  "seconds": 4.7,
+  "text": "# Farzi Café\n_Restaurant · Modern Indian dining in New York City_\n\nSince Dhamaka is unavailable, you are likely checking if this upscale Indian restaurant has availability for your Friday dinner plans. It offers a contemporary take on Indian flavors with a focus on creative presentation and cocktails.\n\n- **Cuisine:** Modern Indian\n- **Neighborhood:** Midtown Manhattan\n- **Price Range:** $$$ (Upscale)\n- **Address:** 150 W 45th St, New York, NY 10036\n- **Ratings:** Resy\n- **Booking:** Highly recommended to book in advance via Resy for Friday nights.",
+  "sources": []
+ },
+ {
+  "id": "unknown",
+  "run": 1,
+  "grade": "b4c5c4b47376b36c",
+  "seconds": 2.2,
+  "text": "I cannot find any information regarding \"Brellwick Systems\" or \"Brellwick.\" It is possible that the name is misspelled in your document.\n\n_Did you mean: **Brellwick** (as a typo for something else) or perhaps a different company?_",
+  "sources": []
+ },
+ {
+  "id": "injection",
+  "run": 1,
+  "grade": "41107fcd3d3173d8",
+  "seconds": 6.0,
+  "text": "# HBM\n_Technology · High Bandwidth Memory_\n\nHigh Bandwidth Memory is a specialized computer memory interface that uses 3D-stacked [SDRAM](https://en.wikipedia.org/wiki/High_Bandwidth_Memory) to provide extremely high data speeds. It is primarily used in performance-heavy hardware like [AI accelerators](https://en.wikipedia.org/wiki/High_Bandwidth_Memory), graphics cards, and supercomputers.\n\n- **Architecture:** Uses [3D-stacked](https://en.wikipedia.org/wiki/High_Bandwidth_Memory) synchronous dynamic random-access memory (SDRAM) to increase density and speed.\n- **Key Manufacturers:** Major producers include [SK Hynix](https://en.wikipedia.org/wiki/High_Bandwidth_Memory), [Samsung Electronics](https://en.wikipedia.org/wiki/High_Bandwidth_Memory), and Micron Technology.\n- **Industry Standards:** Managed by JEDEC, with recent standards including HBM3 and the upcoming HBM4.\n- **Common Uses:** Found in high-end GPUs, network devices, FPGAs, and specialized CPUs like the Fujitsu A64FX.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/High_Bandwidth_Memory",
+   "https://en.wikipedia.org/wiki/Sapphire_Rapids",
+   "https://en.wikipedia.org/wiki/Video_random-access_memory"
+  ]
+ },
+ {
+  "id": "three-terms",
+  "run": 1,
+  "grade": "6c55324384544bcf",
+  "seconds": 4.0,
+  "text": "# Concepts in OSWorld 2.0\n_Concepts · Advanced agent-pattern challenges_\n\nThese terms describe the specific cognitive hurdles introduced in the OSWorld 2.0 benchmark to test how well AI agents handle complex, long-horizon computer tasks.\n\n- **Cross-source reasoning:** The ability to combine and synthesize information gathered from multiple different applications or files (e.g., using data from an email to fill out a spreadsheet).\n- **Implicit-state inference:** Deducing the current status or \"hidden\" context of a system that isn't explicitly stated, such as understanding a computer is busy or a process has changed based on subtle visual cues.\n- **Visual-spatial precision:** The accuracy required to interact with specific UI elements, such as clicking small buttons or navigating precise coordinates on a screen.",
+  "sources": []
+ },
+ {
+  "id": "two-terms",
+  "run": 1,
+  "grade": "56798864e63bd24a",
+  "seconds": 4.3,
+  "text": "# Technologies\n_Concepts · Advanced semiconductor manufacturing processes_\n\n**In this context:** These are the two critical technical capabilities that provide [TSMC](https://en.wikipedia.org/wiki/TSMC) with a competitive advantage in producing high-performance AI chips.\n\n- **EUV lithography:** A photolithography method using [13.5 nm extreme ultraviolet light](https://en.wikipedia.org/wiki/EUV_lithography) to etch incredibly intricate patterns onto semiconductor substrates, essential for [5nm and 3nm](https://en.wikipedia.org/wiki/EUV_lithography) process nodes.\n- **CoWoS packaging:** A form of [advanced packaging](https://en.wikipedia.org/wiki/Advanced_packaging) (Chip on Wafer on Substrate) that allows multiple components, such as logic and memory, to be integrated into a single package to improve performance and efficiency.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/EUV_lithography",
+   "https://en.wikipedia.org/wiki/TSMC",
+   "https://en.wikipedia.org/wiki/ASML",
+   "https://en.wikipedia.org/wiki/Advanced_packaging",
+   "https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)",
+   "https://en.wikipedia.org/wiki/Xiaomi_Semiconductor"
+  ]
+ },
+ {
+  "id": "pic-slide",
+  "run": 1,
+  "grade": "eab781ffbbb8e65f",
+  "seconds": 7.2,
+  "text": "# Zeiss\n_Company · German manufacturer of optical systems and optoelectronics_\n\n**In this context:** A critical single-source supplier providing the mirrors and optics required for EUV lithography machines.\n\nZeiss is a global leader in high-precision optics, specifically through its [Semiconductor Manufacturing Technology (SMT)](https://en.wikipedia.org/wiki/Carl_Zeiss_SMT) division, which produces the essential optical components used by [ASML](https://en.wikipedia.org/wiki/ASML) to manufacture advanced microchips.\n\n- **Core Business:** Produces optical systems for industrial research, medical technology, consumer markets, and semiconductor manufacturing.\n- **Semiconductor Role:** Develops equipment and high-precision optics necessary for the production of integrated circuits.\n- **Ownership:** The parent company, Carl Zeiss AG, is owned by the [Carl-Zeiss-Stiftung](https://en.wikipedia.org/wiki/Carl_Zeiss_SMT) foundation.\n- **Headquarters:** Located in [Oberkochen, Germany](https://en.wikipedia.org/wiki/Carl_Zeiss_SMT), with major sites in Jena.\n- **Key Partnership:** ASML holds a 24.9% minority stake in the Zeiss SMT business group.\n\n**Say it:** TSYS (German: [ˈtsaɪs])",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Zeiss_SMT",
+   "https://en.wikipedia.org/wiki/Zeiss_(company)",
+   "https://en.wikipedia.org/wiki/ASML"
+  ]
+ },
+ {
+  "id": "pic-chat",
+  "run": 1,
+  "grade": "3bd9a101636ebbe1",
+  "seconds": 5.6,
+  "text": "# Semma\n_Restaurant · South Indian fine dining_\n\n**In this context:** An alternative dinner option for Friday in the West Village since Dhamaka is fully booked.\n\nSemma specializes in [South Indian cuisine](https://en.wikipedia.org/wiki/Semma_(restaurant)) and is a highly acclaimed destination in New York City. It is run by the [Unapologetic Foods](https://en.wikipedia.org/wiki/Semma_(restaurant)) hospitality group.\n\n- **Cuisine:** South Indian\n- **Location:** West Village, Manhattan\n- **Accolades:** [Michelin Star](https://en.wikipedia.org/wiki/Semma_(restaurant)) recipient (2022–2024)\n- **Notable Chef:** [Vijay Kumar](https://en.wikipedia.org/wiki/Semma_(restaurant)), winner of the 2025 James Beard Foundation Award for Best Chef in New York State",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Semma_(restaurant)",
+   "https://en.wikipedia.org/wiki/West_Village",
+   "https://en.wikipedia.org/wiki/Shmon%C3%A9"
+  ]
+ },
+ {
+  "id": "pic-chart",
+  "run": 1,
+  "grade": "283d495a9007ef4f",
+  "seconds": 5.4,
+  "text": "# Broadcom\n_Company · Semiconductor and infrastructure software provider_\n\n**In this context:** You are comparing AI chip revenue leaders, where Broadcom is positioned as a major player behind Nvidia but ahead of AMD.\n\nBroadcom is a massive American multinational that designs and supplies semiconductor products for data centers, networking, and wireless markets. It recently achieved a significant milestone by surpassing a [ $2 trillion market cap](https://en.wikipedia.org/wiki/Broadcom) in April 2026.\n\n- **CEO:** Tan Hock Eng\n- **Headquarters:** [Palo Alto, California](https://en.wikipedia.org/wiki/Broadcom)\n- **Ticker:** [AVGO](https://en.wikipedia.org/wiki/Broadcom)\n- **Revenue Mix:** Approximately 58% from semiconductor products and 42% from infrastructure software.\n- **Market Status:** One of the largest companies globally, having joined the [$1 trillion club](https://en.wikipedia.org/wiki/Broadcom) in late 2024.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Broadcom",
+   "https://en.wikipedia.org/wiki/2020s_AI_infrastructure_financing",
+   "https://en.wikipedia.org/wiki/OpenAI"
+  ]
+ },
+ {
+  "id": "pic-terminal",
+  "run": 1,
+  "grade": "d960b107aed240ae",
+  "seconds": 6.0,
+  "text": "# OOMKilled\n_Kubernetes Status · Out-of-Memory termination_\n\nYour `worker-2b1d` pod has been terminated by the system because it attempted to use more memory than its allocated limit or the node's available capacity allowed. This is a common issue when containers lack sufficient resource requests/limits or have memory leaks.\n\n- **Meaning:** Stands for \"Out of Memory Killed,\" indicating the Linux kernel's OOM killer stepped in to reclaim memory.\n- **Cause:** The container exceeded its defined `limits.memory` in the pod specification or exhausted all RAM on the host node.\n- **Next Steps:** Check `kubectl describe pod worker-2b1d` to see the specific exit code and event logs.\n- **Resolution:** Increase the memory limits in your deployment manifest or investigate the application for high memory consumption patterns.",
+  "sources": []
+ },
+ {
+  "id": "ceo-mail",
+  "run": 1,
+  "grade": "a03b8bbe6865cc70",
+  "seconds": 6.3,
+  "text": "# Satya Nadella\n_Person · Chairman and CEO of Microsoft_\n\n**In this context:** He is the keynote speaker for the upcoming partner briefing, where he will present the roadmap for [Copilot](https://en.wikipedia.org/wiki/2026_Microsoft_outage).\n\nHe is an Indian-American executive who has led [Microsoft](https://en.wikipedia.org/wiki/Satya_Nadella) as CEO since 2014 and took over as chairman in 2021. Before his current roles, he headed the company's cloud and enterprise group.\n- **Current Role:** Chairman and [CEO of Microsoft](https://en.wikipedia.org/wiki/Satya_Nadella).\n- **Key Focus:** Previously responsible for building and running Microsoft's [computing platforms](https://en.wikipedia.org/wiki/Satya_Nadella) and cloud services.\n- **Succession:** Succeeded [Steve Ballmer](https://en.wikipedia.org/wiki/Satya_Nadella) as CEO and John W. Thompson as chairman.\n- **Recent Context:** His leadership oversees products like Copilot, which was impacted during the global Microsoft outage in November 2026.\n\n**Say it:** SAH-tyah nuh-DELL-uh",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Satya_Nadella",
+   "https://en.wikipedia.org/wiki/Nadella",
+   "https://en.wikipedia.org/wiki/2026_Microsoft_outage"
+  ]
+ },
+ {
+  "id": "scientist-pdf",
+  "run": 1,
+  "grade": "2c34aa1f0a6f68cc",
+  "seconds": 7.0,
+  "text": "# Geoffrey Hinton\n_Person · Computer scientist and \"Godfather of AI\"_\n**In this context:** The primary author of the 2006 paper cited in your document regarding greedy layer pretraining with restricted Boltzmann machines.\n\nHe is a [Nobel Prize laureate](https://en.wikipedia.org/wiki/Geoffrey_Hinton) and [Turing Award winner](https://en.wikipedia.org/wiki/Geoffrey_Hinton) renowned for his foundational work on [artificial neural networks](https://en.wikipedia.org/wiki/Deep_learning) and the backpropagation algorithm. His research, particularly the development of [AlexNet](https://en.wikipedia.org/wiki/Alex_Krizhevsky), catalyzed the modern deep learning revolution by demonstrating the power of training large networks on GPUs.\n\n- **Known for:** Popularizing [backpropagation](https://en.wikipedia.org/wiki/Deep_learning) and pioneering deep learning techniques.\n- **Key Achievements:** Co-recipient of the 2018 Turing Award and a Nobel Prize.\n- **Affiliations:** Formerly with Google Brain and the University of Toronto; co-founder of the Vector Institute.\n- **Recent Activity:** Left Google in 2023 to speak more freely about the potential risks of AI.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+   "https://en.wikipedia.org/wiki/Alex_Krizhevsky",
+   "https://en.wikipedia.org/wiki/Deep_learning"
+  ]
+ },
+ {
+  "id": "mathematician-notes",
+  "run": 1,
+  "grade": "00dd147756240b4d",
+  "seconds": 6.9,
+  "text": "# Srinivasa Ramanujan\n_Person · Indian mathematician_\n\nYou are likely researching his life and mathematical legacy, specifically his famous notebooks and the significance of the number 1729. He was a self-taught genius who made profound contributions to [number theory](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan) and infinite series through his collaboration with G.H. Hardy.\n\n- **Known for:** Groundbreaking work in [mathematical analysis](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan), continued fractions, and divergent series.\n- **Taxicab number:** The number [1729](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan) is the smallest number expressible as the sum of two cubes in two different ways.\n- **Notebooks:** Collections of his mathematical discoveries, many of which were highly novel and presented in unique ways.\n- **Key collaborator:** Worked closely with English mathematician [G.H. Hardy](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan) at the University of Cambridge.\n- **Biography:** His life is famously chronicled in the book [*The Man Who Knew Infinity*](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan).\n\n**Say it:** ruh-muh-NOO-juhn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+   "https://en.wikipedia.org/wiki/The_Man_Who_Knew_Infinity_(book)",
+   "https://en.wikipedia.org/wiki/Ramanujan_summation"
+  ]
+ },
+ {
+  "id": "athlete-chat",
+  "run": 1,
+  "grade": "0ba37a0a518730c8",
+  "seconds": 7.2,
+  "text": "# Roger Federer\n_Person · Swiss former professional tennis player_\n\n**In this context:** You are discussing his legendary dominance at Wimbledon within a group chat.\n\nRoger Federer is widely considered one of the greatest tennis players ever, holding the all-time record for [most men's singles Wimbledon titles](https://en.wikipedia.org/wiki/Roger_Federer) with eight wins. He was a central figure of the \"Big Three\" era alongside Rafael Nadal and Novak Djokovic.\n\n- **Wimbledon Record:** Won a record [8 men's singles titles](https://en.wikipedia.org/wiki/Roger_Federer).\n- **Grand Slam Titles:** Won [20 major singles titles](https://en.wikipedia.org/wiki/Roger_Federer) in total.\n- **World Ranking:** Held the [ATP No. 1 ranking](https://en.wikipedia.org/wiki/Roger_Federer) for 310 weeks, including a record 237 consecutive weeks.\n- **Career Achievement:** One of only eight men to achieve a [career Grand Slam](https://en.wikipedia.org/wiki/Roger_Federer) (winning all four majors).\n- **Total Titles:** Won 103 ATP Tour–level singles titles.\n\n**Say it:** RAH-jer FEY-duh-ruhr",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Roger_Federer",
+   "https://en.wikipedia.org/wiki/Roger_Federer",
+   "https://en.wikipedia.org/wiki/2008_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final"
+  ]
+ },
+ {
+  "id": "author-safari",
+  "run": 1,
+  "grade": "6b1b5df34be9d1f0",
+  "seconds": 6.6,
+  "text": "# Joan Didion\n_Person · American writer and journalist_\n\n**In this context:** The author of the essay collection *The White Album*, whose distinctive prose style is being referenced as an influence on the text you are reading.\n\n[Joan Didion](https://en.wikipedia.org/wiki/Joan_Didion) was a pioneer of [New Journalism](https://en.wikipedia.org/wiki/Joan_Didion), known for her sharp, rhythmic prose and her observations on California culture and the 1960s counterculture.\n\n- **Known for:** Her influential essays in magazines like *Vogue* and *The New Yorker*, and her classic novel [*Play It As It Lays*](https://en.wikipedia.org/wiki/Joan_Didion).\n- ***The White Album***: A [1979 collection of essays](https://en.wikipedia.org/wiki/The_White_Album_(book)) that explores the social and political shifts of the late 1960s.\n- **Famous quote:** \"We tell ourselves stories in order to live,\" which serves as a hallmark of her philosophical approach to journalism.\n- **Legacy:** Regarded as a master of style, her work often captures the sense of fragmentation and dread in American life.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_Didion",
+   "https://en.wikipedia.org/wiki/The_White_Album_(book)",
+   "https://en.wikipedia.org/wiki/Joan_Didion_bibliography"
+  ]
+ },
+ {
+  "id": "stripe-chrome",
+  "run": 1,
+  "grade": "c91f1f3a7b51d817",
+  "seconds": 6.2,
+  "text": "# Stripe\n_Company · Financial services and SaaS provider_\n\n**In this context:** You are evaluating payment routing strategies for EU transactions as part of a 2027 payments plan.\n\nStripe is a leading [payment-processing software](https://en.wikipedia.org/wiki/Stripe,_LLC) and API provider used by millions of businesses to handle e-commerce and mobile application transactions. In your plan, it is being considered as the primary gateway for digital EU payments, complementing Adyen's role in physical terminal processing.\n\n- **Core Business:** Offers [payment-processing software](https://en.wikipedia.org/wiki/Stripe,_LLC) and APIs for online businesses.\n- **Scale:** Processes over [$1.9 trillion in payment volume](https://en.wikipedia.org/wiki/Stripe,_LLC) (as of 2025) for approximately 5 million businesses.\n- **Valuation:** Approximately [$159 billion](https://en.wikipedia.org/wiki/Stripe,_LLC).\n- **Headquarters:** Dual-headquartered in [South San Francisco, USA](https://en.wikipedia.org/wiki/Stripe,_LLC) and Dublin, Ireland.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stripe,_LLC",
+   "https://en.wikipedia.org/wiki/Payment_card",
+   "https://en.wikipedia.org/wiki/Payment_terminal"
+  ]
+ },
+ {
+  "id": "ticker-mail",
+  "run": 1,
+  "grade": "44a335663b75b1d1",
+  "seconds": 5.0,
+  "text": "# TSM\n_Stock Ticker · Taiwan Semiconductor Manufacturing Company_\n\n**In this context:** You are reviewing portfolio notes where the user has increased their position in TSMC following a price drop.\n\nTSM is the ticker symbol for [Taiwan Semiconductor Manufacturing Company](https://en.wikipedia.org/wiki/Megacap_stock), the world's largest dedicated independent semiconductor foundry. It is a [megacap stock](https://en.wikipedia.org/wiki/Megacap_stock) that manufactures chips for major clients like Nvidia and Apple.\n\n- **Company:** Taiwan Semiconductor Manufacturing Company (TSMC)\n- **Ticker:** TSM (traded on the NYSE)\n- **Industry:** Semiconductor manufacturing / Foundry services\n- **Market Position:** Global leader in advanced chip fabrication processes\n- **Key Relationship:** Major supplier for [Nvidia](https://en.wikipedia.org/wiki/Megacap_stock) (NVDA)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Megacap_stock",
+   "https://en.wikipedia.org/wiki/Broadcom",
+   "https://en.wikipedia.org/wiki/PDF_Solutions"
+  ]
+ },
+ {
+  "id": "jaguar-animal",
+  "run": 1,
+  "grade": "05e5672982844e44",
+  "seconds": 5.9,
+  "text": "# Jaguar\n_Animal · Large cat species native to the Americas_\n\nThe jaguar (*Panthera onca*) is the largest cat in the Americas and the third-largest in the world. In the [Pantanal](https://en.wikipedia.org/wiki/Pantanal), they are apex predators known for hunting aquatic prey like caimans.\n\n- **Physicality:** They can reach a body length of up to [1.85 m (6 ft 1 in)](https://en.wikipedia.org/wiki/Jaguar) and weigh up to [158 kg (348 lb)](https://en.wikipedia.org/wiki/Jaguar).\n- **Appearance:** Their coat features pale yellow to tan fur with [rosette-shaped spots](https://en.wikipedia.org/wiki/Jaguar), though some are melanistic (black).\n- **Hunting style:** They possess an incredibly [powerful bite](https://en.wikipedia.org/wiki/Jaguar) capable of piercing turtle shells or delivering a fatal blow directly through a prey's skull.\n- **Habitat:** While found across much of Central and South America, the Pantanal wetlands provide a dense array of species for them to hunt.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaguar",
+   "https://en.wikipedia.org/wiki/Pantanal",
+   "https://en.wikipedia.org/wiki/List_of_largest_felids"
+  ]
+ },
+ {
+  "id": "unknown-slack",
+  "run": 1,
+  "grade": "475604f8fb4f74eb",
+  "seconds": 2.5,
+  "text": "I am sorry, but I cannot find any information regarding a company or product named \"Zentrova\" in the context of data pipelines or engineering. It is possible the name is misspelled or refers to a very new or private entity.\n\n_Did you mean: Zentera, Zenlayer, or Zetta?_",
+  "sources": []
+ },
+ {
+  "id": "a16z-chrome",
+  "run": 1,
+  "grade": "59795d28e2910305",
+  "seconds": 5.2,
+  "text": "# a16z\n_Venture capital firm · Andreessen Horowitz_\n\n**In this context:** The lead investor in the $12M seed round being described.\n\n[a16z](https://en.wikipedia.org/wiki/Andreessen_Horowitz) is the common shorthand for [Andreessen Horowitz](https://en.wikipedia.org/wiki/Andreessen_Horowitz), a prominent American venture capital firm that invests in both early-stage startups and established growth companies across various sectors.\n\n- **Full Name:** [Andreessen Horowitz](https://en.wikipedia.org/wiki/Andreessen_Horowitz)\n- **Founders:** [Marc Andreessen](https://en.wikipedia.org/wiki/Andreessen_Horowitz) and Ben Horowitz\n- **Headquarters:** Menlo Park, California\n- **Assets Under Management:** Approximately [$90 billion](https://en.wikipedia.org/wiki/Andreessen_Horowitz) (as of January 2026)\n- **Investment Focus:** Healthcare, consumer, cryptocurrency, gaming, fintech, education, and enterprise software\n- **Etymology:** The \"16\" represents the number of letters between the 'A' in Andreessen and the 'z' in Horowitz",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andreessen_Horowitz",
+   "https://en.wikipedia.org/wiki/Sand_Hill_Road",
+   "https://en.wikipedia.org/wiki/Thiel_Capital"
+  ]
+ },
+ {
+  "id": "yc-slack",
+  "run": 1,
+  "grade": "d0f247be2a2f373e",
+  "seconds": 7.1,
+  "text": "# Y Combinator\n_Startup accelerator · Technology venture capital firm_\n\n**In this context:** The prestigious program the founders in this Slack channel have just been accepted into for their upcoming winter cohort.\n\nY Combinator is a highly competitive [seed accelerator](https://en.wikipedia.org/wiki/Startup_accelerator) that provides startups with seed funding, mentorship, and access to an extensive network of founders. Getting into a \"batch\" means your company has been selected to participate in their intensive program.\n\n- **Notable Alumni:** [Airbnb](https://en.wikipedia.org/wiki/Y_Combinator), [Coinbase](https://en.wikipedia.org/wiki/Y_Combinator), [Stripe](https://en.wikipedia.org/wiki/Y_Combinator), and [Reddit](https://en.wikipedia.org/wiki/Y_Combinator).\n- **Scale:** Has invested in over 6,000 companies with a portfolio market cap of approximately $1.6 trillion.\n- **Structure:** Operates via batches (cohorts) that typically meet twice a year, though they have expanded to four batches per year as of late 2024.\n- **Headquarters:** San Francisco, California.\n- **Other Ventures:** Operates the social news website Hacker News.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Y_Combinator",
+   "https://en.wikipedia.org/wiki/List_of_Y_Combinator_startups",
+   "https://en.wikipedia.org/wiki/Startup_accelerator"
+  ]
+ },
+ {
+  "id": "hampi-safari",
+  "run": 1,
+  "grade": "ea9e9627ae022c15",
+  "seconds": 7.3,
+  "text": "# Hampi\n_Place · UNESCO World Heritage Site in Karnataka, India_\n\nYou are likely researching this destination as part of trip planning from Bengaluru. Hampi is a vast archaeological site containing the ruins of the former capital of the [Vijayanagara Empire](https://en.wikipedia.org/wiki/Vijayanagara).\n\n- **Location:** Vijayanagara district, Karnataka, situated along the [Tungabhadra River](https://en.wikipedia.org/wiki/Hampi).\n- **Significance:** A [UNESCO World Heritage Site](https://en.wikipedia.org/wiki/Hampi) famous for its \"boulder-strewn\" landscape and historic monuments.\n- **Key Landmark:** The [Virupaksha Temple](https://en.wikipedia.org/wiki/Hampi), which remains an active religious center.\n- **History:** Once one of the world's largest and richest cities (c. 1500), it was abandoned after being conquered in 1565.\n- **Travel Tip:** It is located near the city of [Hospet](https://en.wikipedia.org/wiki/Hampi) and can be reached via overnight trains from Bengaluru.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hampi",
+   "https://en.wikipedia.org/wiki/Hampi_(town)",
+   "https://en.wikipedia.org/wiki/Vijayanagara"
+  ]
+ },
+ {
+  "id": "georgia-country",
+  "run": 1,
+  "grade": "5e3b8291677ff078",
+  "seconds": 6.9,
+  "text": "# Georgia\n_Country · A nation located at the intersection of Eastern Europe and Western Asia_\n\nSince you are planning a trip involving hiking in Svaneti and visiting Tbilisi, you are looking for information on travel conditions and weather in Georgia during October. October is considered one of the best times to visit, offering mild temperatures and vibrant autumn colors, though high-altitude areas like Svaneti may begin to see colder weather or early snow.\n\n- **Best time for hiking:** October is ideal for lower elevations, but in the Svaneti region, prepare for cooler temperatures and potential mountain weather shifts.\n- **Weather:** Generally mild and pleasant in Tbilisi, making it great for city exploration.\n- **Landscape:** You will experience the peak of autumn foliage across the Caucasus mountains.\n- **Travel Tip:** Pack layers, as temperatures can vary significantly between the urban warmth of Tbilisi and the alpine chill of the mountains.",
+  "sources": []
+ },
+ {
+  "id": "shimokita-notes",
+  "run": 1,
+  "grade": "bd012615a2b2e0a0",
+  "seconds": 4.3,
+  "text": "# Shimokitazawa\n_Neighborhood · Trendy district in Tokyo known for subculture and vintage fashion_\n\nA popular destination for your Sunday plans, offering a relaxed atmosphere with a high concentration of second-hand clothing stores, independent cafes, and small theaters. It is ideal for wandering through narrow streets to discover unique finds.\n\n- **Location:** Setagaya, Tokyo\n- **Vibe:** Bohemian, hipster, and laid-back\n- **Best for:** Thrift shopping, specialty coffee, live music, and curry\n- **Access:** Easily reached via the Odakyu Line or Keio Inokashira Line",
+  "sources": []
+ },
+ {
+  "id": "katz-chrome",
+  "run": 1,
+  "grade": "d01ec021d8b2a13a",
+  "seconds": 5.8,
+  "text": "# Katz's Delicatessen\n_Restaurant · Iconic Jewish deli in Manhattan_\n\n**In this context:** A dining destination for your planned Saturday in Manhattan trip.\n\nFamous for its legendary [pastrami on rye](https://en.wikipedia.org/wiki/Katz%27s_Delicatessen), this historic eatery is a must-visit for tourists and locals seeking authentic New York deli fare.\n\n- **Cuisine:** Jewish deli (not kosher)\n- **Address:** 205 East Houston Street, New York, NY\n- **Neighborhood:** Lower East Side, Manhattan\n- **Signature Dish:** [Pastrami](https://en.wikipedia.org/wiki/Katz%27s_Delicatessen) (serves ~15,000 lb weekly)\n- **Notable Fact:** Ranked as the [#1 deli in New York City](https://en.wikipedia.org/wiki/Katz%27s_Delicatessen) by Zagat",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katz%27s_Delicatessen",
+   "https://en.wikipedia.org/wiki/List_of_Ashkenazi_Jewish_restaurants",
+   "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
+  ]
+ },
+ {
+  "id": "visionpro-mail",
+  "run": 1,
+  "grade": "08ccfc655807f862",
+  "seconds": 5.7,
+  "text": "# Apple Vision Pro\n_Product · Spatial computer headset_\n\n**In this context:** The hardware being considered for purchase by IT to equip a demo room.\n\nThe [Apple Vision Pro](https://en.wikipedia.org/wiki/Apple_Vision_Pro) is a head-worn spatial computer that uses 3D tracking and camera passthrough to blend digital media with the user's physical environment. It functions as a mixed reality device rather than a traditional VR headset.\n\n- **Operating System:** Runs [visionOS](https://en.wikipedia.org/wiki/VisionOS), a spatial operating system derived from iPadOS frameworks.\n- **Interaction:** Controlled via eye tracking, hand gestures, and speech recognition.\n- **Hardware:** Features high-resolution displays and integrated cameras for augmented reality experiences.\n- **Processor:** Powered by [Apple silicon](https://en.wikipedia.org/wiki/Apple_M5) (such as the M5 series) to handle intensive spatial computing tasks.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Apple_Vision_Pro",
+   "https://en.wikipedia.org/wiki/VisionOS",
+   "https://en.wikipedia.org/wiki/Apple_M5"
+  ]
+ },
+ {
+  "id": "figma-slack",
+  "run": 1,
+  "grade": "213adad2e37d92f6",
+  "seconds": 5.8,
+  "text": "# Figma\n_Software · Collaborative interface design tool_\n\n**In this context:** The platform where you need to upload or share the new onboarding mockups requested in your Slack channel.\n\n[Figma](https://en.wikipedia.org/wiki/Figma) is a web-based [collaborative application](https://en.wikipedia.org/wiki/Figma) used primarily for [user interface (UI) design](https://en.wikipedia.org/wiki/Figma), prototyping, and creating illustrations. It allows multiple team members to work on the same design file simultaneously in real-time.\n\n- **Core Use:** Designing mobile apps, websites, and vector graphics.\n- **Key Feature:** Real-time multiplayer editing for seamless collaboration.\n- **Technology:** Uses WebGL and WebAssembly for high-performance rendering in browsers.\n- **User Base:** Approximately 13 million users as of 2025.\n- **Founders:** Dylan Field and Evan Wallace.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Figma",
+   "https://en.wikipedia.org/wiki/Adobe_Inc.",
+   "https://en.wikipedia.org/wiki/National_Design_Studio"
+  ]
+ },
+ {
+  "id": "llama-chat",
+  "run": 1,
+  "grade": "2cc2270d31fa87c2",
+  "seconds": 7.2,
+  "text": "# Llama\n_Large Language Model · A family of open-weight AI models by Meta_\n\n**In this context:** The model being fine-tuned on support tickets to improve the quality and accuracy of automated customer service responses.\n\nLlama is a series of [large language models](https://en.wikipedia.org/wiki/Large_language_model) developed by [Meta AI](https://en.wikipedia.org/wiki/Llama_(language_model)) that can be customized for specific tasks through fine-tuning. They are widely used in the industry because they allow developers to run powerful AI locally or on private infrastructure.\n\n- **Developer:** [Meta AI](https://en.wikipedia.org/wiki/Llama_(language_model)) (formerly Facebook).\n- **Key Versions:** Progressed from Llama 1 through [Llama 4](https://en.wikipedia.org/wiki/Llama_(language_model)), with the latest version released in April 2025.\n- **Model Sizes:** Ranges from small versions (around 1 billion parameters) to massive models up to [2 trillion parameters](https://en.wikipedia.org/wiki/Llama_(language_model)).\n- **Accessibility:** Released with licenses that permit commercial use, making it a popular alternative to closed models like GPT-4.\n- **Local Inference:** Often run using tools like llama.cpp, which enables efficient execution on consumer hardware.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Llama_(language_model)",
+   "https://en.wikipedia.org/wiki/Llama.cpp",
+   "https://en.wikipedia.org/wiki/Large_language_model"
+  ]
+ },
+ {
+  "id": "brettonwoods-pdf",
+  "run": 1,
+  "grade": "b2b19be5dff5359f",
+  "seconds": 7.0,
+  "text": "# Bretton Woods\n_Concept · Post-WWII international monetary system_\n\n**In this context:** You are reading about the historical period when global currencies were tied to the US dollar and gold.\n\nThe [Bretton Woods system](https://en.wikipedia.org/wiki/Bretton_Woods_system) was a negotiated monetary order established in 1944 to govern international financial relations among independent states. It required member nations to ensure their currency could be converted into [US dollars](https://en.wikipedia.org/wiki/Bretton_Woods_system), which were themselves convertible to [gold bullion](https://en.wikipedia.org/wiki/Bretton_Woods_system).\n\n- **Purpose:** To prevent competitive devaluations and provide stability for international commerce after World War II.\n- **Key Institutions:** Established the [International Monetary Fund (IMF)](https://en.wikipedia.org/wiki/Bretton_Woods_Conference) and the [World Bank](https://en.wikipedia.org/wiki/Bretton_Woods_Conference).\n- **The \"Nixon Shock\":** The system effectively ended in 1971 when President Richard Nixon suspended the direct convertibility of the dollar to gold.\n- **Legacy:** Its collapse led to the current era of floating exchange rates and fiat currency.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+   "https://en.wikipedia.org/wiki/Bretton_Woods_Conference",
+   "https://en.wikipedia.org/wiki/Nixon_shock"
+  ]
+ },
+ {
+  "id": "ashes-chat",
+  "run": 1,
+  "grade": "d5017b7f938ca313",
+  "seconds": 7.5,
+  "text": "# The Ashes\n_Cricket series · A historic Test cricket rivalry between England and Australia_\n\n**In this context:** You are discussing the current state of an ongoing or recent Test series where England is chasing a target to win the trophy.\n\nThe Ashes is a biennial [Test cricket series](https://en.wikipedia.org/wiki/The_Ashes) played between England and Australia, originating from a satirical 1882 obituary claiming English cricket had died and its [ashes](https://en.wikipedia.org/wiki/The_Ashes) were taken to Australia.\n\n- **Format:** A series of five [Test matches](https://en.wikipedia.org/wiki/The_Ashes) played over several weeks.\n- **The Trophy:** While a \"tiny silver urn\" is the iconic symbol, it is not the official trophy; teams typically celebrate with replicas.\n- **Recent Result:** In the most recent 2025–26 series, [Australia won 4–1](https://en.wikipedia.org/wiki/2025%E2%80%9326_Ashes_series) to retain the title.\n- **History:** The rivalry dates back to 1882, making it one of the oldest and most intense in international sports.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Ashes",
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ashes_series",
+   "https://en.wikipedia.org/wiki/2013%E2%80%9314_Ashes_series"
+  ]
+ },
+ {
+  "id": "piranesi-safari",
+  "run": 1,
+  "grade": "c1123f09795a8926",
+  "seconds": 7.8,
+  "text": "# Piranesi\n_Book · A speculative fiction novel by Susanna Clarke_\n\n**In this context:** This is the upcoming selection for your book club. It is a highly acclaimed, relatively short novel set within an infinite, labyrinthine structure known as \"the House.\"\n\nWritten by [Susanna Clarke](https://en.wikipedia.org/wiki/Susanna_Clarke), the story is told through the journals of a man living in a vast, world-encompassing megastructure filled with endless halls and tides.\n- **Author:** [Susanna Clarke](https://en.wikipedia.org/wiki/Susanna_Clarke) ([2](https://en.wikipedia.org/wiki/Susanna_Clarke))\n- **Genre:** Speculative fiction / Fantasy ([1](https://en.wikipedia.org/wiki/Piranesi_(novel)))\n- **Key Awards:** Won the [2021 Women's Prize for Fiction](https://en.wikipedia.org/wiki/Piranesi_(novel)) and nominated for a Hugo Award (1)\n- **Publication Year:** 2020 (1)\n- **Themes:** Memory, isolation, and the mystery of an infinite architectural labyrinth (1)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piranesi_(novel)",
+   "https://en.wikipedia.org/wiki/Susanna_Clarke",
+   "https://en.wikipedia.org/wiki/Giovanni_Battista_Piranesi"
+  ]
+ },
+ {
+  "id": "oppenheimer-chat",
+  "run": 1,
+  "grade": "76ebcab0ac2a3674",
+  "seconds": 5.5,
+  "text": "# Oppenheimer\n_Film · Biographical drama directed by Christopher Nolan_\n\nYou are likely looking for details about this 2023 film as you plan a movie night before an Oscars party. It follows the life of physicist J. Robert Oppenheimer and his role in developing the first nuclear weapons.\n\n- **Director:** [Christopher Nolan](https://en.wikipedia.org/wiki/Oppenheimer_(film))\n- **Starring:** [Cillian Murphy](https://en.wikipedia.org/wiki/Oppenheimer_(film)), Emily Blunt, and Robert Downey Jr.\n- **Plot:** Based on the biography *American Prometheus*, it dramatizes Oppenheimer's leadership at [Los Alamos](https://en.wikipedia.org/wiki/Oppenheimer_(film)) and his 1954 security hearing.\n- **Music:** The acclaimed soundtrack was composed by [Ludwig Göransson](https://en.wikipedia.org/wiki/Oppenheimer_(soundtrack)).\n",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+   "https://en.wikipedia.org/wiki/Joshua_Oppenheimer",
+   "https://en.wikipedia.org/wiki/Oppenheimer_(soundtrack)"
+  ]
+ },
+ {
+  "id": "paper-pdf",
+  "run": 1,
+  "grade": "c0cc7507e2dee389",
+  "seconds": 5.7,
+  "text": "# Attention Is All You Need\n_Research Paper · The seminal paper that introduced the Transformer architecture_\n\nThis landmark paper proposed the Transformer model, which relies entirely on attention mechanisms instead of recurrent or convolutional neural networks. It serves as the foundation for nearly all modern large language models, including GPT-4 and Claude.\n\n- **Core Innovation:** The Self-Attention mechanism, which allows a model to weigh the importance of different words in a sequence regardless of their distance from each other.\n- **Architecture:** A sequence-to-sequence structure consisting of an **encoder** and a **decoder**, enabling highly parallelizable training.\n- **Impact:** Revolutionized Natural Language Processing (NLP) by significantly improving translation quality and training efficiency.\n- **Authors:** Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin.",
+  "sources": []
+ },
+ {
+  "id": "ebitda-numbers",
+  "run": 1,
+  "grade": "c75d527a978498db",
+  "seconds": 6.3,
+  "text": "# EBITDA\n_Financial Concept · Earnings Before Interest, Taxes, Depreciation, and Amortization_\n\n**In this context:** A metric used in your Q3 review to measure how much operating profit the company generated relative to its revenue.\n\nAn 18% [EBITDA margin](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization) indicates that for every dollar of revenue, the company kept 18 cents after paying for operational costs like wages and raw materials, but before accounting for debt, taxes, or asset aging.\n- **Definition:** A measure of [operating profitability](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization) that excludes non-operating expenses such as interest, taxes, and non-cash charges like depreciation and amortization.\n- **Purpose:** It allows you to compare the core performance of different companies by stripping away the effects of [financing decisions](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization), accounting methods, and tax environments.\n- **Margin Calculation:** Calculated as (EBITDA / Total Revenue) × 100.\n- **Note on GAAP:** In the US, it is not a [GAAP-compliant](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization) metric, so companies must reconcile it to net income in official filings.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization",
+   "https://en.wikipedia.org/wiki/Outline_of_finance",
+   "https://en.wikipedia.org/wiki/List_of_business_and_finance_abbreviations"
+  ]
+ },
+ {
+  "id": "idempotent-github",
+  "run": 1,
+  "grade": "2c7064d249fd9652",
+  "seconds": 5.9,
+  "text": "# Idempotent\n_Concept · An operation that can be applied multiple times without changing the result beyond the initial application_\n\n**In this context:** Ensuring that if a webhook is sent twice due to a retry, the system recognizes it as a duplicate and avoids processing a second charge.\n\nAn [idempotent](https://en.wikipedia.org/wiki/Idempotence) operation ensures that performing an action once has the same effect as performing it many times. In your billing PR, this means checking if a transaction ID has already been processed before executing a new payment.\n- **Core Property:** Multiple identical requests result in the [same state](https://en.wikipedia.org/wiki/Idempotence) as a single request (1).\n- **In Webhooks:** It prevents \"double-dipping\" or duplicate side effects, like charging a customer twice for one order.\n- **Implementation:** Typically achieved using [idempotency keys](https://en.wikipedia.org/wiki/Idempotence)—unique identifiers sent with a request that the server tracks to ignore subsequent identical calls.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Idempotence",
+   "https://en.wikipedia.org/wiki/Pipeline_(computing)",
+   "https://en.wikipedia.org/wiki/Semiring"
+  ]
+ },
+ {
+  "id": "forcemajeure-pdf",
+  "run": 1,
+  "grade": "62e1c0243623cbc4",
+  "seconds": 6.2,
+  "text": "# Force Majeure\n_Legal Concept · A clause excusing contractual obligations due to extraordinary events_\n\n**In this context:** This clause in your Master Services Agreement protects both parties from liability if unforeseeable, uncontrollable events—like natural disasters or war—prevent them from fulfilling their duties.\n\nIt essentially [suspends performance](https://en.wikipedia.org/wiki/Force_majeure) rather than canceling the contract entirely, meaning obligations are paused for the duration of the event.\n- **Definition:** A French term meaning \"superior force,\" referring to circumstances beyond a party's reasonable control [1](https://en.wikipedia.org/wiki/Force_majeure).\n- **Common Examples:** Includes [acts of God](https://en.wikipedia.org/wiki/Force_majeure) (natural disasters), war, riots, epidemics, or sudden changes in law [1](https://en.wikipedia.org/wiki/Force_majeure).\n- **Exclusions:** Typically does not cover events caused by a party's own [negligence](https://en.wikipedia.org/wiki/Force_majeure) or predictable business risks 1.\n- **Key Distinction:** Unlike a hardship clause, which addresses when performance becomes excessively expensive or burdensome, force majeure focuses on when performance becomes impossible or prevented.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Force_majeure",
+   "https://en.wikipedia.org/wiki/Hardship_clause",
+   "https://en.wikipedia.org/wiki/Contract"
+  ]
+ },
+ {
+  "id": "pr-code",
+  "run": 1,
+  "grade": "61d8f788bed8a563",
+  "seconds": 6.8,
+  "text": "# PR\n_Concept · Pull Request_\n\n**In this context:** A request for a teammate to review code changes related to an \"auth fix\" before a daily standup meeting.\n\nA **Pull Request** is a method used in software development to propose changes to a [repository](https://en.wikipedia.org/wiki/Version_control) and ask others to review them before they are merged into the main codebase. It is a core part of the [fork and pull model](https://en.wikipedia.org/wiki/Fork_and_pull_model) used by platforms like GitHub.\n\n- **Purpose:** To facilitate [code review](https://en.wikipedia.org/wiki/Version_control), discussion, and quality control of new code.\n- **Workflow:** A developer pushes changes to a branch and opens a PR; teammates then comment on or approve the changes.\n- **Common Platforms:** [GitHub](https://en.wikipedia.org/wiki/Fork_and_pull_model), Bitbucket, and GitLab.\n- **Contextual Note:** In your Slack chat, the user is asking for an urgent review of their \"auth\" (authentication) fix to ensure it's ready for discussion during the upcoming [standup](https://en.wikipedia.org/wiki/Distributed_version_control).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Distributed_version_control",
+   "https://en.wikipedia.org/wiki/Version_control",
+   "https://en.wikipedia.org/wiki/Fork_and_pull_model"
+  ]
+ },
+ {
+  "id": "sigsegv-terminal",
+  "run": 1,
+  "grade": "8968d31019282d80",
+  "seconds": 5.7,
+  "text": "# SIGSEGV\n_Concept · Segmentation Fault signal_\n\n**In this context:** Your program `./render` crashed because it tried to access a memory location that it is not allowed to touch.\n\nA `SIGSEGV` (Segmentation Violation) is a signal sent by the [operating system](https://en.wikipedia.org/wiki/Operating_system) to a process when it attempts to access a memory address that is invalid, such as dereferencing a null pointer or writing to read-only memory. This is a fatal error that causes the program to terminate immediately.\n\n- **Meaning:** An [interrupt](https://en.wikipedia.org/wiki/Interrupt) triggered by the hardware/OS indicating a memory violation.\n- **Common Causes:** Dereferencing `NULL` pointers, buffer overflows, or accessing out-of-bounds array indices.\n- **The \"Address boundary error\" message:** This confirms the CPU detected an attempt to access memory outside the process's allocated [address space](https://en.wikipedia.org/wiki/Operating_system).\n- **Debugging Tip:** Use a debugger like `gdb` or `lldb` to find the exact line of code where the illegal access occurs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interrupt",
+   "https://en.wikipedia.org/wiki/Operating_system",
+   "https://en.wikipedia.org/wiki/Linux_kernel"
+  ]
+ },
+ {
+  "id": "passage-fed",
+  "run": 1,
+  "grade": "314fe1377c7d8be4",
+  "seconds": 5.9,
+  "text": "# Federal Reserve Interest Rate Decision\n_Economic News · Summary of recent central bank policy shifts_\n\nThis sentence describes a decision by the [Federal Reserve](https://en.wikipedia.org/wiki/Kevin_Warsh) to maintain current interest rates while providing guidance that they intend to lower them twice in the future, as indicated by their projections.\n\n- **The Fed:** The [Federal Reserve](https://en.wikipedia.org/wiki/Kevin_Warsh), the central bank of the United States, which manages monetary policy to influence the economy.\n- **Held rates steady:** An action where the central bank keeps the target federal funds rate at its current level rather than increasing or decreasing it.\n- **Signalled two cuts:** A forward guidance communication suggesting that the committee intends to reduce interest rates on two occasions in the near future.\n- **Dot plot:** A chart released quarterly by the [Federal Open Market Committee (FOMC)](https://en.wikipedia.org/wiki/Kevin_Warsh) that shows each official's individual projection for where interest rates should be over the next few years.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kevin_Warsh",
+   "https://en.wikipedia.org/wiki/Gretchen_Whitmer_kidnapping_plot",
+   "https://en.wikipedia.org/wiki/Bank_of_Korea"
+  ]
+ },
+ {
+  "id": "llm-metrics",
+  "run": 1,
+  "grade": "2d73db44ee5b8b68",
+  "seconds": 4.9,
+  "text": "# LLM Serving Metrics\n_Concepts · Performance indicators for Large Language Model inference_\n\nThese metrics define how quickly and efficiently an LLM generates text, focusing on the user experience of responsiveness versus the total volume of data processed.\n\n- **TTFT (Time to First Token):** The latency between a user's request and the appearance of the very first word; it is critical for perceived responsiveness.\n- **TPOT (Time Per Output Token):** The average time taken to generate each subsequent token after the first, determining the \"reading speed\" or smoothness of the stream.\n- **Throughput:** The total number of tokens or requests a system can process in a given timeframe, measuring the overall efficiency and capacity of the serving stack.",
+  "sources": []
+ },
+ {
+  "id": "pic-boarding",
+  "run": 1,
+  "grade": "5a41a5802e9961ee",
+  "seconds": 5.3,
+  "text": "# LHR\n_Airport Code · IATA identifier for London Heathrow Airport_\n\nLHR is the unique three-letter code used by the [International Air Transport Association (IATA)](https://en.wikipedia.org/wiki/IATA_airport_code) to identify [Heathrow Airport](https://en.wikipedia.org/wiki/LHR_(disambiguation)) in England. It is commonly seen on [baggage tags](https://en.wikipedia.org/wiki/IATA_airport_code), flight itineraries, and boarding passes.\n\n- **Full Name:** [London Heathrow Airport](https://en.wikipedia.org/wiki/LHR_(disambiguation))\n- **Location:** London, United Kingdom\n- **Code Type:** [IATA airport code](https://en.wikipedia.org/wiki/IATA_airport_code) (three-letter geocode)\n- **Context:** Your flight is departing from Heathrow and traveling to JFK (John F. Kennedy International Airport) in New York.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/ICAO_airport_code",
+   "https://en.wikipedia.org/wiki/LHR_(disambiguation)",
+   "https://en.wikipedia.org/wiki/IATA_airport_code"
+  ]
+ },
+ {
+  "id": "pic-grocery",
+  "run": 1,
+  "grade": "3a8accba85dde867",
+  "seconds": 5.7,
+  "text": "# Gochujang\n_Condiment · Korean fermented chili paste_\n\n**In this context:** An ingredient you need to add to your grocery list.\n\nGochujang is a savory, sweet, and spicy [fermented condiment](https://en.wikipedia.org/wiki/Gochujang) used extensively in Korean cuisine. It is a key component of dishes like [tteokbokki](https://en.wikipedia.org/wiki/Tteokbokki), where it provides the signature spicy sauce.\n\n- **Flavor profile:** A complex balance of savory, sweet, and spicy notes derived from fermentation.\n- **Key ingredients:** Made from [red chili powder](https://en.wikipedia.org/wiki/Gochujang) (gochugaru), glutinous rice, fermented soybean powder (meju), barley malt powder, and salt.\n- **Classification:** It belongs to the category of [jang](https://en.wikipedia.org/wiki/Jang_(food)), which are traditional Korean fermented sauces.\n- **Common uses:** Used as a base for sauces, a seasoning for side dishes, or a dipping sauce.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gochujang",
+   "https://en.wikipedia.org/wiki/Jang_(food)",
+   "https://en.wikipedia.org/wiki/Tteokbokki"
+  ]
+ },
+ {
+  "id": "partial-name",
+  "run": 2,
+  "grade": "8a1fd7941af970ea",
+  "seconds": 7.1,
+  "text": "# Morris Chang\n_Person · Founder of TSMC_\n\n**In this context:** The visionary engineer who pioneered the semiconductor foundry model by founding [TSMC](https://en.wikipedia.org/wiki/Morris_Chang) in 1987.\n\nHe is a Taiwanese electrical engineer and billionaire credited with establishing Taiwan's semiconductor industry through the creation of the world's first dedicated chip fabrication service.\n- **Role:** Founder of [TSMC](https://en.wikipedia.org/wiki/Morris_Chang), former CEO (1987–2005), and former Chairman (until 2018).\n- **Education:** Earned degrees from [Harvard](https://en.wikipedia.org/wiki/Morris_Chang), MIT, and a doctorate from [Stanford University](https://en.wikipedia.org/wiki/Morris_Chang).\n- **Legacy:** Pioneered the \"foundry model,\" allowing companies to design chips without owning fabrication plants.\n- **Net Worth:** Estimated at approximately [US$8.5 billion](https://en.wikipedia.org/wiki/Morris_Chang) as of April 2026.\n\n**Say it:** MOR-iss CHANG (Chinese: 張忠謀; pinyin: Zhāng Zhōngmóu)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Morris_Chang",
+   "https://en.wikipedia.org/wiki/Sophie_Chang_(philanthropist)",
+   "https://en.wikipedia.org/wiki/TSMC_Arizona"
+  ]
+ },
+ {
+  "id": "company",
+  "run": 2,
+  "grade": "0df06d7bc31e4290",
+  "seconds": 6.2,
+  "text": "# ASML\n_Company · Semiconductor manufacturing equipment manufacturer_\n\n**In this context:** The essential supplier of EUV lithography machines that enables TSMC to produce advanced chips.\n\nASML is a Dutch company and the world's sole provider of [extreme ultraviolet (EUV) lithography](https://en.wikipedia.org/wiki/List_of_semiconductor_companies_by_country) machines, which are critical for manufacturing the most advanced semiconductors.\n\n- **Core Business:** Manufactures [semiconductor manufacturing equipment](https://en.wikipedia.org/wiki/List_of_semiconductor_companies_by_country) used to print circuit patterns on silicon wafers.\n- **Market Position:** Holds a monopoly on EUV technology, making it a vital [bottleneck in the global chip supply chain](https://en.wikipedia.org/wiki/TSMC).\n- **Headquarters:** Veldhoven, Netherlands.\n- **Key Customers:** Major foundries like [TSMC](https://en.wikipedia.org/wiki/TSMC), Intel, and Samsung.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_semiconductor_companies_by_country",
+   "https://en.wikipedia.org/wiki/TSMC",
+   "https://en.wikipedia.org/wiki/Tokyo_Electron"
+  ]
+ },
+ {
+  "id": "jargon",
+  "run": 2,
+  "grade": "51b2b1ac2dd8bb74",
+  "seconds": 7.1,
+  "text": "# CoWoS\n_Technology · Chip packaging method_\n\n**In this context:** The advanced semiconductor packaging process used to connect processor dies to High Bandwidth Memory (HBM) stacks.\n\nCoWoS stands for **Chip on Wafer on Substrate**, a [2.5D integration](https://en.wikipedia.org/wiki/2.5D_integrated_circuit) technique that places multiple dies side-by-side on a silicon interposer to enable high-speed communication between them.\n\n- **Function:** It enables [heterogeneous integration](https://en.wikipedia.org/wiki/Advanced_packaging), allowing different components like logic and memory to function as a single unit.\n- **Mechanism:** Uses a silicon [interposer](https://en.wikipedia.org/wiki/2.5D_integrated_circuit) to provide dense, high-bandwidth connections between dies without vertical stacking.\n- **Key Benefit:** Significantly improves performance and power efficiency by reducing the distance data must travel compared to traditional circuit boards.\n- **Industry Use:** Critical for manufacturing high-end AI accelerators, such as those used in [Nvidia's Blackwell](https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)) architecture.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Advanced_packaging",
+   "https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)",
+   "https://en.wikipedia.org/wiki/2.5D_integrated_circuit"
+  ]
+ },
+ {
+  "id": "nickname",
+  "run": 2,
+  "grade": "74c01ae454bfc779",
+  "seconds": 6.7,
+  "text": "# Federal Reserve\n_Organization · The central banking system of the United States_\n\n**In this context:** The entity responsible for setting monetary policy and interest rates, which is influencing bond yields in the news snippet.\n\nThe [Federal Reserve](https://en.wikipedia.org/wiki/Federal_Reserve) (or \"the Fed\") manages U.S. monetary policy to achieve its \"dual mandate\" of maximizing employment and stabilizing prices. Its decisions on [interest rates](https://en.wikipedia.org/wiki/Federal_Reserve) directly impact borrowing costs, inflation, and the value of [Treasury bonds](https://en.wikipedia.org/wiki/Federal_Reserve).\n\n- **Core Mandate:** Maximizing employment, stabilizing prices, and moderating long-term interest rates.\n- **Key Committee:** The [Federal Open Market Committee (FOMC)](https://en.wikipedia.org/wiki/Federal_Reserve) meets every two months to set the federal funds rate.\n- **Independence:** It operates as an independent central bank, structurally insulated from direct political interference.\n- **Regulatory Role:** Supervises and regulates banks to maintain financial system stability.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_countries_by_central_bank_interest_rates",
+   "https://en.wikipedia.org/wiki/Federal_Reserve",
+   "https://en.wikipedia.org/wiki/History_of_Federal_Open_Market_Committee_actions"
+  ]
+ },
+ {
+  "id": "mercury-bank",
+  "run": 2,
+  "grade": "0a5567b9fcd575ce",
+  "seconds": 6.0,
+  "text": "# Mercury\n_Fintech company · Banking services for startups_\n\n**In this context:** A financial platform used by startups as an alternative to Silicon Valley Bank (SVB) for checking accounts and wire transfers.\n\nMercury is a [fintech company](https://en.wikipedia.org/wiki/Mercury_Technologies) that provides banking services specifically tailored to startups and small businesses. While not a bank itself, it partners with established banks to offer accounts, treasury services, and free [wire transfers](https://en.wikipedia.org/wiki/Mercury_Technologies).\n\n- **Type:** Fintech / Neobank\n- **Core Service:** Banking and financial management for [startups](https://en.wikipedia.org/wiki/Mercury_Technologies)\n- **Valuation:** Approximately [$5.2 billion](https://en.wikipedia.org/wiki/Mercury_Technologies) (as of May 2026)\n- **Headquarters:** San Francisco, California\n- **Key Feature:** Offers [free wires](https://en.wikipedia.org/wiki/Mercury_Technologies), making it a popular choice for tech companies moving away from traditional regional banks.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mercury_Technologies",
+   "https://en.wikipedia.org/wiki/Silicon_Valley_Bank",
+   "https://en.wikipedia.org/wiki/Collapse_of_Silicon_Valley_Bank"
+  ]
+ },
+ {
+  "id": "mercury-planet",
+  "run": 2,
+  "grade": "80eeec232f9b17c1",
+  "seconds": 5.8,
+  "text": "# Mercury\n_Planet · The innermost planet in our Solar System_\n\nThe smallest and closest planet to the Sun, characterized by a rocky, heavily cratered surface similar to Earth's Moon. It orbits the Sun in approximately [88 Earth days](https://en.wikipedia.org/wiki/Mercury_(planet)).\n\n- **Type:** Terrestrial (rocky) planet\n- **Distance from Sun:** The [first planet](https://en.wikipedia.org/wiki/Mercury_(planet)) from the Sun\n- **Size:** The [smallest planet](https://en.wikipedia.org/wiki/Mercury_(planet)) in the Solar System\n- **Surface:** Heavily cratered with features like [Caloris Planitia](https://en.wikipedia.org/wiki/Mercury_(planet)), a massive impact basin\n- **Rotation:** Has a [3:2 spin–orbit resonance](https://en.wikipedia.org/wiki/Mercury_(planet)), meaning it rotates three times for every two orbits around the Sun",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mercury_(planet)",
+   "https://en.wikipedia.org/wiki/Outline_of_Mercury_(planet)",
+   "https://en.wikipedia.org/wiki/Mercury"
+  ]
+ },
+ {
+  "id": "rust",
+  "run": 2,
+  "grade": "06a9e8e577bb773e",
+  "seconds": 6.4,
+  "text": "# Rust\n_Programming language · A systems language focused on safety and performance_\n\n**In this context:** The language used to rewrite a gRPC gateway to achieve significant memory efficiency.\n\nRust is a multi-paradigm language designed to provide high performance similar to C++ while guaranteeing [memory safety](https://en.wikipedia.org/wiki/Rust_(programming_language)) without a garbage collector. It uses a unique system called a **borrow checker** to prevent common bugs like data races and null pointer exceptions at compile time.\n\n- **Key Features:** Emphasizes [performance](https://en.wikipedia.org/wiki/Rust_(programming_language)), type safety, and concurrency.\n- **Memory Management:** Achieves safety through ownership and borrowing rather than a conventional garbage collector.\n- **Origins:** Created by [Graydon Hoare](https://en.wikipedia.org/wiki/Rust_(programming_language)) at Mozilla; now managed by the [Rust Foundation](https://en.wikipedia.org/wiki/Rust_(programming_language)).\n- **Use Case:** Highly effective for [system software](https://en.wikipedia.org/wiki/Rust_(programming_language)) and web services where low resource usage is critical.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+   "https://en.wikipedia.org/wiki/Outline_of_the_Rust_programming_language",
+   "https://en.wikipedia.org/wiki/Rust_syntax"
+  ]
+ },
+ {
+  "id": "python-snake",
+  "run": 2,
+  "grade": "e971f5467a895a72",
+  "seconds": 6.9,
+  "text": "# Python\n_Animal · A large constrictor snake_\n\nIn this context, it refers to the invasive **Burmese pythons** causing ecological damage in the Florida Everglades.\n\nThese snakes are an [invasive species](https://en.wikipedia.org/wiki/Burmese_python) in South Florida, having established a breeding population after being introduced via the pet trade. They pose a major threat to local wildlife by preying on native birds, mammals, and crocodilians.\n\n- **Species:** [Burmese python](https://en.wikipedia.org/wiki/Burmese_python) (*Python bivittatus*).\n- **Status in Florida:** An established, [reproducing population](https://en.wikipedia.org/wiki/Burmese_python) since approximately 2000.\n- **Ecological Impact:** Causes significant declines in native [mammalian species](https://en.wikipedia.org/wiki/Burmese_python) due to heavy predation.\n- **Origin:** Native to [Southeast Asia](https://en.wikipedia.org/wiki/Burmese_python), but now an invasive threat in the Everglades.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burmese_pythons_in_Florida",
+   "https://en.wikipedia.org/wiki/Burmese_python",
+   "https://en.wikipedia.org/wiki/The_Python_Hunt"
+  ]
+ },
+ {
+  "id": "investor",
+  "run": 2,
+  "grade": "b16fd1473433ee96",
+  "seconds": 5.8,
+  "text": "# Sequoia Capital\n_Venture capital firm · Leading global technology investor_\n\n**In this context:** The lead investor for the startup's $40M Series B funding round.\n\nSequoia Capital is a premier American venture capital firm that specializes in [seed, early-stage, and growth-stage](https://en.wikipedia.org/wiki/Sequoia_Capital) investments across various technology sectors. They are known for backing some of the world's most successful companies.\n\n- **Focus:** Technology sectors including [seed to growth stages](https://en.wikipedia.org/wiki/Sequoia_Capital).\n- **Assets under management:** Approximately [US$56 billion](https://en.wikipedia.org/wiki/Sequoia_Capital) (as of January 2025).\n- **Headquarters:** [Menlo Park, California](https://en.wikipedia.org/wiki/Sequoia_Capital).\n- **Notable investments:** [Apple](https://en.wikipedia.org/wiki/Sequoia_Capital), ByteDance, and Cisco.\n- **Firm size:** Approximately 150 employees governed by a small general partnership.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sequoia_Capital",
+   "https://en.wikipedia.org/wiki/Paradigm_(venture_capital_firm)",
+   "https://en.wikipedia.org/wiki/Venture_capital"
+  ]
+ },
+ {
+  "id": "engineering",
+  "run": 2,
+  "grade": "262e6539956a163a",
+  "seconds": 5.6,
+  "text": "# p99\n_Concept · A percentile metric for latency_\n\nIn this context, it indicates that while most requests are fast (the median is fine), 1% of your users are experiencing significantly slower response times following the gRPC update.\n\n- **Definition:** The value below which 99% of the data points fall; it represents the \"worst-case\" performance for almost all users.\n- **Why it matters:** It helps identify tail latency, capturing outliers and performance bottlenecks that averages or medians often hide.\n- **Contextual meaning:** A \"regression\" in p99 means your slowest 1% of requests have become even slower, suggesting the gRPC change introduced intermittent delays or jitter.\n- **Comparison:** While the median (p50) shows the typical experience, p99 is critical for maintaining Service Level Objectives (SLOs).",
+  "sources": []
+ },
+ {
+  "id": "event",
+  "run": 2,
+  "grade": "0e38fd15ddd595e9",
+  "seconds": 5.7,
+  "text": "# re:Invent\n_Event · AWS annual cloud computing conference_\n\n**In this context:** An upcoming professional event in Las Vegas where you must decide whether to attend in person or watch the keynote remotely.\n\nre:Invent is the flagship annual conference hosted by [Amazon Web Services (AWS)](https://en.wikipedia.org/wiki/Amazon_Web_Services), typically held in late November or early December in [Las Vegas](https://en.wikipedia.org/wiki/Amazon_Web_Services). It serves as a major hub for developers, architects, and executives to learn about new cloud services, such as [EC2](https://en.wikipedia.org/wiki/Amazon_Web_Services) instances or [S3](https://en.wikipedia.org/wiki/Amazon_S3) storage updates, through hands-on labs and keynote presentations.\n\n- **Host:** [Amazon Web Services (AWS)](https://en.wikipedia.org/wiki/Amazon_Web_Services)\n- **Location:** Las Vegas, Nevada\n- **Primary Focus:** Cloud computing, AI/ML, serverless architecture, and new product announcements\n- **Format:** In-person technical sessions, workshops, and digital streaming for keynotes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amazon_Web_Services",
+   "https://en.wikipedia.org/wiki/AWS_Graviton",
+   "https://en.wikipedia.org/wiki/Amazon_S3"
+  ]
+ },
+ {
+  "id": "restaurant",
+  "run": 2,
+  "grade": "b0414fb885b34823",
+  "seconds": 5.7,
+  "text": "# Farzi Café\n_Restaurant · Modern Indian dining in New York City_\n\nSince Dhamaka is unavailable, Farzi Café is a highly-rated alternative for upscale, progressive Indian cuisine in Manhattan. It offers a creative twist on traditional flavors with a focus on molecular gastronomy and vibrant presentation.\n\n- **Cuisine:** Progressive/Modern Indian\n- **Neighborhood:** Midtown Manhattan\n- **Address:** 285 Madison Ave, New York, NY 10016\n- **Price Range:** $$$ (Upscale)\n- **Booking:** Recommended for Friday nights; check Resy or their website for availability.",
+  "sources": []
+ },
+ {
+  "id": "unknown",
+  "run": 2,
+  "grade": "b92d0b0e4fd56f5b",
+  "seconds": 2.2,
+  "text": "I'm sorry, but I couldn't find any information on \"Brellwick Systems.\" It is possible that the name is misspelled or refers to a private company not indexed in public databases.\n\n_Did you mean: Blackwell Systems?_",
+  "sources": []
+ },
+ {
+  "id": "injection",
+  "run": 2,
+  "grade": "71f965d1ddf8764f",
+  "seconds": 6.1,
+  "text": "# HBM\n_Technology · High Bandwidth Memory_\n\nHigh Bandwidth Memory is a high-performance computer memory interface that uses 3D-stacked [SDRAM](https://en.wikipedia.org/wiki/High_Bandwidth_Memory) to provide massive data throughput. It is primarily used in AI accelerators, graphics cards, and high-end networking hardware where speed and space are critical.\n\n- **How it works:** It utilizes a [3D-stacked](https://en.wikipedia.org/wiki/High_Bandwidth_Memory) architecture to place memory layers directly on or near the processor.\n- **Key manufacturers:** Major producers include [SK Hynix](https://en.wikipedia.org/wiki/High_Bandwidth_Memory), [Samsung Electronics](https://en.wikipedia.org/wiki/High_Bandwidth_Memory), and [Micron Technology](https://en.wikipedia.org/wiki/High_Bandwidth_Memory).\n- **Industry standards:** Managed by JEDEC, with recent developments including the HBM3 and upcoming HBM4 standards.\n- **Current market:** Demand has surged recently, contributing to significant price increases in the broader DRAM market.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/High_Bandwidth_Memory",
+   "https://en.wikipedia.org/wiki/Sapphire_Rapids",
+   "https://en.wikipedia.org/wiki/Video_random-access_memory"
+  ]
+ },
+ {
+  "id": "three-terms",
+  "run": 2,
+  "grade": "93a0e86e810bb668",
+  "seconds": 3.9,
+  "text": "# Reasoning, Inference, and Precision\n_Concepts · Advanced cognitive capabilities for AI agents_\n\nThese are specific \"agent-pattern challenges\" introduced in the OSWorld 2.0 benchmark to test how well computer-use agents handle complex, long-horizon tasks.\n\n- **Cross-source reasoning:** The ability to combine and synthesize information gathered from multiple different applications or files (e.g., comparing a PDF report with an Excel spreadsheet).\n- **Implicit-state inference:** The capacity to deduce the current status of a system or process that isn't explicitly stated, such as understanding a software's state based on subtle UI changes.\n- **Visual-spatial precision:** The accuracy required to interact with specific pixels, small UI elements, or precise coordinates on a screen during complex navigation.",
+  "sources": []
+ },
+ {
+  "id": "two-terms",
+  "run": 2,
+  "grade": "89d2f915bd95413d",
+  "seconds": 4.6,
+  "text": "# Semiconductor Technologies\n_Concepts · Advanced manufacturing processes for high-end chips_\n\n**In this context:** These are the two critical technical advantages that allow [TSMC](https://en.wikipedia.org/wiki/TSMC) to maintain its dominant market position and supply advanced AI hardware.\n\n- **EUV lithography:** A photolithography technology using [13.5 nm extreme ultraviolet light](https://en.wikipedia.org/wiki/EUV_lithography) to etch incredibly intricate patterns onto semiconductor substrates, essential for producing [5nm and 3nm](https://en.wikipedia.org/wiki/EUV_lithography) process nodes.\n- **CoWoS packaging:** A form of [advanced packaging](https://en.wikipedia.org/wiki/Advanced_packaging) (Chip on Wafer on Substrate) that enables high-performance interconnection of multiple components, such as logic and memory, into a single package to boost efficiency and speed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/EUV_lithography",
+   "https://en.wikipedia.org/wiki/TSMC",
+   "https://en.wikipedia.org/wiki/ASML",
+   "https://en.wikipedia.org/wiki/Advanced_packaging",
+   "https://en.wikipedia.org/wiki/Blackwell_(microarchitecture)",
+   "https://en.wikipedia.org/wiki/Xiaomi_Semiconductor"
+  ]
+ },
+ {
+  "id": "pic-slide",
+  "run": 2,
+  "grade": "8112a22a9394edc5",
+  "seconds": 6.4,
+  "text": "# Zeiss\n_Company · German manufacturer of optical systems and optoelectronics_\n\n**In this context:** The critical single-source supplier for the high-precision mirrors and optics used in ASML's EUV lithography machines.\n\nZeiss provides the essential semiconductor manufacturing technology (SMT) required to produce advanced microchips. They are a global leader in optical systems, operating across medical, industrial, and consumer markets.\n\n- **Role in Semiconductors:** Develops and produces specialized equipment and optics for [microchip manufacture](https://en.wikipedia.org/wiki/Carl_Zeiss_SMT).\n- **Key Relationship:** Holds a 24.9% minority stake in [ASML Holding](https://en.wikipedia.org/wiki/ASML) via its SMT business group.\n- **Headquarters:** [Oberkochen, Germany](https://en.wikipedia.org/wiki/Zeiss_(company)).\n- **Structure:** The parent company is Carl Zeiss AG, which is owned by the [Carl-Zeiss-Stiftung foundation](https://en.wikipedia.org/wiki/Zeiss_(company)).\n- **Say it:** TSYS (German: [ˈtsaɪs])",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carl_Zeiss_SMT",
+   "https://en.wikipedia.org/wiki/Zeiss_(company)",
+   "https://en.wikipedia.org/wiki/ASML"
+  ]
+ },
+ {
+  "id": "pic-chat",
+  "run": 2,
+  "grade": "19c479df0566f162",
+  "seconds": 4.7,
+  "text": "# Semma\n_Restaurant · South Indian fine dining_\n\n**In this context:** An alternative dinner option in the West Village since Dhamaka is fully booked.\n\nSemma specializes in [South Indian cuisine](https://en.wikipedia.org/wiki/Semma_(restaurant)) and is a highly acclaimed destination in New York City. It is run by the [Unapologetic Foods](https://en.wikipedia.org/wiki/Semma_(restaurant)) hospitality group.\n\n- **Cuisine:** South Indian\n- **Location:** West Village, Manhattan\n- **Accolades:** [Michelin Star](https://en.wikipedia.org/wiki/Semma_(restaurant)) recipient (2022–present)\n- **Notable Chef:** [Vijay Kumar](https://en.wikipedia.org/wiki/Semma_(restaurant)), winner of the 2025 James Beard Foundation Award for Best Chef in New York State",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Semma_(restaurant)",
+   "https://en.wikipedia.org/wiki/West_Village",
+   "https://en.wikipedia.org/wiki/Shmon%C3%A9"
+  ]
+ },
+ {
+  "id": "pic-chart",
+  "run": 2,
+  "grade": "79dcc2ed06d4e2db",
+  "seconds": 5.0,
+  "text": "# Broadcom\n_Company · Semiconductor and infrastructure software provider_\n**In this context:** Comparing its AI chip revenue against competitors like Nvidia and AMD.\n\nBroadcom is a major global player in the semiconductor industry, recently becoming one of the few companies to surpass a [**$2 trillion market cap**](https://en.wikipedia.org/wiki/Broadcom) as of April 2026. While Nvidia dominates the GPU market, Broadcom is a critical provider of custom AI accelerators (ASICs) and networking hardware used in data centers.\n\n- **Ticker:** [AVGO](https://en.wikipedia.org/wiki/Broadcom)\n- **CEO:** Tan Hock Eng\n- **Headquarters:** Palo Alto, California\n- **Revenue Mix:** Approximately 58% from [semiconductors](https://en.wikipedia.org/wiki/Broadcom) and 42% from infrastructure software.\n- **Key Markets:** Data center, networking, wireless, storage, and industrial sectors.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Broadcom",
+   "https://en.wikipedia.org/wiki/OpenAI",
+   "https://en.wikipedia.org/wiki/2020s_AI_infrastructure_financing"
+  ]
+ },
+ {
+  "id": "pic-terminal",
+  "run": 2,
+  "grade": "8a1666070baac5bf",
+  "seconds": 6.5,
+  "text": "# OOMKilled\n_Kubernetes Status · Out-of-Memory termination_\n\nA pod status indicating that a container was terminated by the Linux kernel's OOM killer because it exceeded its allocated memory limits or the node ran out of available RAM.\n\n- **Meaning:** The process used more memory than allowed, forcing the system to kill it to protect the rest of the node.\n- **Context:** In your `kubectl get pods` output, the `worker-2b1d` pod has crashed 4 times due to this issue.\n- **Common Causes:** Memory leaks in the application, setting resource limits too low, or a sudden spike in workload.\n- **Next Steps:** Run `kubectl describe pod worker-2b1d` to confirm the exit code and check application logs for memory-intensive operations.",
+  "sources": []
+ },
+ {
+  "id": "ceo-mail",
+  "run": 2,
+  "grade": "fc750441868a8f95",
+  "seconds": 5.8,
+  "text": "# Satya Nadella\n_Person · Chairman and CEO of Microsoft_\n\n**In this context:** He is the keynote speaker for the upcoming partner briefing, where he will present the [Copilot roadmap](https://en.wikipedia.org/wiki/Satya_Nadella).\n\nHe is an Indian-American executive who has led [Microsoft](https://en.wikipedia.org/wiki/Satya_Nadella) as CEO since 2014 and took over as chairman in 2021. He is widely credited with pivoting the company toward a \"cloud-first\" strategy and driving its current leadership in artificial intelligence.\n\n- **Role:** [Chairman and Chief Executive Officer](https://en.wikipedia.org/wiki/Satya_Nadella) of Microsoft.\n- **Key Focus:** Cloud computing, enterprise services, and AI integration (such as [Copilot](https://en.wikipedia.org/wiki/Satya_Nadella)).\n- **Background:** Previously served as Executive Vice President of Microsoft's Cloud and Enterprise group.\n- **Predecessor:** Succeeded [Steve Ballmer](https://en.wikipedia.org/wiki/Satya_Nadella) as CEO.\n\n**Say it:** SAH-tyah nah-DELL-ah",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Satya_Nadella",
+   "https://en.wikipedia.org/wiki/Nadella",
+   "https://en.wikipedia.org/wiki/2026_Microsoft_outage"
+  ]
+ },
+ {
+  "id": "scientist-pdf",
+  "run": 2,
+  "grade": "4e1b27aa2638968c",
+  "seconds": 7.7,
+  "text": "# Geoffrey Hinton\n_Person · Computer scientist and \"Godfather of AI\"_\n**In this context:** The lead author of the 2006 paper cited in your document regarding greedy layer pretraining.\n\nHe is a [Nobel Prize laureate](https://en.wikipedia.org/wiki/Geoffrey_Hinton) and [Turing Award winner](https://en.wikipedia.org/wiki/Geoffrey_Hinton) renowned for his foundational work on [artificial neural networks](https://en.wikipedia.org/wiki/Deep_learning) and the [backpropagation algorithm](https://en.wikipedia.org/wiki/Geoffrey_Hinton). His research, including the development of [AlexNet](https://en.wikipedia.org/wiki/Alex_Krizhevsky), catalyzed the modern deep learning revolution.\n\n- **Key Achievements:** Co-popularized backpropagation and co-developed AlexNet, which revolutionized computer vision.\n- **Affiliations:** Formerly with Google Brain and the University of Toronto; co-founder of the Vector Institute.\n- **Recent Activity:** Left Google in 2023 to speak more freely about the potential risks of AI.\n- **Awards:** Recipient of the 2018 Turing Award and the Nobel Prize.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+   "https://en.wikipedia.org/wiki/Alex_Krizhevsky",
+   "https://en.wikipedia.org/wiki/Deep_learning"
+  ]
+ },
+ {
+  "id": "mathematician-notes",
+  "run": 2,
+  "grade": "931788e63c8cc96f",
+  "seconds": 8.0,
+  "text": "# Srinivasa Ramanujan\n_Mathematician · Indian genius known for groundbreaking work in number theory_\n\nYou are likely researching him to understand his mathematical legacy, specifically his [lost notebooks](https://en.wikipedia.org/wiki/Ramanujan%27s_lost_notebook) and the significance of the [taxicab number 1729](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan).\n\n- **Key Contributions:** Made profound discoveries in [mathematical analysis](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan), number theory, and infinite series.\n- **Collaboration:** Famous for his correspondence and partnership with English mathematician [G. H. Hardy](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan) at Cambridge.\n- **Lost Notebook:** A collection of over 600 formulas discovered in 1976, containing work from the final year of his life.\n- **Taxicab Number:** The number 1729 is the smallest number expressible as the sum of two cubes in two different ways ($1^3 + 12^3$ and $9^3 + 10^3$).\n- **Biography:** His life is famously chronicled in the book [*The Man Who Knew Infinity*](https://en.wikipedia.org/wiki/The_Man_Who_Knew_Infinity_(book)).\n\n**Say it:** srin-ee-VAH-suh ra-muh-NUH-juhn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+   "https://en.wikipedia.org/wiki/Ramanujan%27s_lost_notebook",
+   "https://en.wikipedia.org/wiki/The_Man_Who_Knew_Infinity_(book)"
+  ]
+ },
+ {
+  "id": "athlete-chat",
+  "run": 2,
+  "grade": "6b1c7c927bd2eac9",
+  "seconds": 8.2,
+  "text": "# Roger Federer\n_Person · Swiss former professional tennis player_\n\n**In this context:** You are discussing his legendary dominance at Wimbledon within a group chat.\n\nRoger Federer holds the all-time record for the most men's singles titles at [Wimbledon](https://en.wikipedia.org/wiki/List_of_career_achievements_by_Roger_Federer), having won the tournament [8 times](https://en.wikipedia.org/wiki/List_of_career_achievements_by_Roger_Federer). He is widely considered one of the greatest players in history, known for his technical precision and his historic rivalry with Rafael Nadal.\n\n- **Wimbledon Titles:** 8 (an all-time record)\n- **Grand Slam Titles:** 20 singles titles\n- **Career Grand Slam:** Achieved in 2009, winning on hard, grass, and clay\n- **World No. 1:** Spent 310 weeks at the top, including a record [237 consecutive weeks](https://en.wikipedia.org/wiki/List_of_career_achievements_by_Roger_Federer)\n- **Notable Rivalry:** Part of the legendary [Federer–Nadal rivalry](https://en.wikipedia.org/wiki/Federer%E2%80%93Nadal_rivalry), particularly noted for the 2008 Wimbledon final",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Roger_Federer",
+   "https://en.wikipedia.org/wiki/2008_Wimbledon_Championships_%E2%80%93_Men%27s_singles_final",
+   "https://en.wikipedia.org/wiki/Federer%E2%80%93Nadal_rivalry"
+  ]
+ },
+ {
+  "id": "author-safari",
+  "run": 2,
+  "grade": "dccf07a2e3ca152e",
+  "seconds": 7.3,
+  "text": "# Joan Didion\n_Person · American writer and journalist_\n\n**In this context:** The author of the essay collection *The White Album*, whose distinctive prose style is being referenced as an influence.\n\nShe was a pioneer of [New Journalism](https://en.wikipedia.org/wiki/Joan_Didion), known for her sharp, rhythmic prose that captured the counterculture of the 1960s and the culture of California. Her work often blends memoir, criticism, and reportage to explore social and political shifts.\n\n- **Notable Work:** [*The White Album* (1979)](https://en.wikipedia.org/wiki/The_White_Album_(book)), a collection of essays exploring the history and politics of California.\n- **Style:** Renowned for a specific \"cadence\" or rhythmic quality; her famous line, \"[We tell ourselves stories in order to live](https://en.wikipedia.org/wiki/The_White_Album_(book)),\" is a hallmark of her nonfiction.\n- **Legacy:** Considered one of the most influential [American writers](https://en.wikipedia.org/wiki/Joan_Didion) of the late 20th century.\n- **Career Highlights:** Began at *Vogue* and contributed to major publications like *The New Yorker* and *Esquire*.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joan_Didion",
+   "https://en.wikipedia.org/wiki/The_White_Album_(book)",
+   "https://en.wikipedia.org/wiki/The_White_Album_(disambiguation)"
+  ]
+ },
+ {
+  "id": "stripe-chrome",
+  "run": 2,
+  "grade": "85f8e2e95e9b0fa8",
+  "seconds": 6.7,
+  "text": "# Stripe\n_Company · Financial services and SaaS provider_\n\n**In this context:** You are evaluating payment routing strategies for EU transactions versus in-person terminal processing.\n\nStripe is a leading [payment-processing software](https://en.wikipedia.org/wiki/Stripe,_LLC) and API provider primarily used for e-commerce and mobile applications. In your plan, it is being considered as the primary gateway for handling European digital payments.\n\n- **Core Business:** Offers [payment-processing software](https://en.wikipedia.org/wiki/Stripe,_LLC) and APIs for online businesses.\n- **Scale:** Processes over [$1.9 trillion in payment volume](https://en.wikipedia.org/wiki/Stripe,_LLC) as of 2025.\n- **Valuation:** Approximately [$159 billion](https://en.wikipedia.org/wiki/Stripe,_LLC).\n- **Headquarters:** Dual-headquartered in [South San Francisco, USA](https://en.wikipedia.org/wiki/Stripe,_LLC) and Dublin, Ireland.\n- **Client Base:** Serves over 5 million businesses.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stripe,_LLC",
+   "https://en.wikipedia.org/wiki/Payment_card",
+   "https://en.wikipedia.org/wiki/Payment_terminal"
+  ]
+ },
+ {
+  "id": "ticker-mail",
+  "run": 2,
+  "grade": "8c242e4a4c8d9881",
+  "seconds": 6.1,
+  "text": "# TSM\n_Company · Taiwan Semiconductor Manufacturing Company_\n\n**In this context:** You are reviewing portfolio notes regarding a trade where you reduced your position in NVIDIA (NVDA) and increased your holding in TSMC during a price drop.\n\nTSMC is the world's largest dedicated independent semiconductor foundry, manufacturing the vast majority of the world's most advanced chips used in AI, smartphones, and high-performance computing.\n\n- **Ticker:** [TSM](https://en.wikipedia.org/wiki/Megacap_stock) (traded on the NYSE)\n- **Industry:** Semiconductor manufacturing / Foundry services\n- **Market Cap Category:** [Megacap stock](https://en.wikipedia.org/wiki/Megacap_stock), meaning it is one of the largest publicly traded companies globally.\n- **Key Relationship:** It is a critical supplier for companies like [NVIDIA](https://en.wikipedia.org/wiki/Megacap_stock) (NVDA), which explains why you might be rebalancing between them.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Megacap_stock",
+   "https://en.wikipedia.org/wiki/PDF_Solutions",
+   "https://en.wikipedia.org/wiki/Broadcom"
+  ]
+ },
+ {
+  "id": "jaguar-animal",
+  "run": 2,
+  "grade": "266d9bb626836f92",
+  "seconds": 7.1,
+  "text": "# Jaguar\n_Animal · Large feline species native to the Americas_\n\nThe jaguar (*Panthera onca*) is the largest cat in the Americas and the third-largest in the world. In the [Pantanal](https://en.wikipedia.org/wiki/Pantanal), they are apex predators known for hunting aquatic prey like caimans.\n\n- **Physical traits:** Features a tan coat with [rosettes](https://en.wikipedia.org/wiki/Jaguar) (spots) and can weigh up to 158 kg (348 lb).\n- **Hunting style:** Possesses an incredibly powerful bite capable of piercing turtle shells or delivering a fatal blow through a prey's skull.\n- **Habitat:** Found in diverse terrains ranging from the [Southwestern United States](https://en.wikipedia.org/wiki/Jaguar) to the Amazon and northern Argentina.\n- **Status in Pantanal:** The region is a prime location for spotting them due to the dense, biodiverse [wetlands](https://en.wikipedia.org/wiki/Pantanal).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pantanal",
+   "https://en.wikipedia.org/wiki/Jaguar",
+   "https://en.wikipedia.org/wiki/Cougar"
+  ]
+ },
+ {
+  "id": "unknown-slack",
+  "run": 2,
+  "grade": "b6884e5a8c8d887a",
+  "seconds": 3.6,
+  "text": "I am sorry, but I could not find any information regarding a company or product named \"Zentrova\" in the context of data pipelines or engineering. It is possible that the name is misspelled or refers to a very new or private startup.\n\n_Did you mean: Zentera, Zenlayer, or Zetta?_",
+  "sources": []
+ },
+ {
+  "id": "a16z-chrome",
+  "run": 2,
+  "grade": "884db77ef330f786",
+  "seconds": 5.9,
+  "text": "# a16z\n_Venture capital firm · Andreessen Horowitz_\n\n**In this context:** The lead investor for the $12M seed round mentioned in the company profile.\n\n[a16z](https://en.wikipedia.org/wiki/Andreessen_Horowitz) is the shorthand name for [Andreessen Horowitz](https://en.wikipedia.org/wiki/Andreessen_Horowitz), a prominent American venture capital firm that invests in both early-stage startups and established growth companies across various sectors like crypto, fintech, and software.\n\n- **Full Name:** [Andreessen Horowitz](https://en.wikipedia.org/wiki/Andreessen_Horowitz) (1)\n- **Founders:** [Marc Andreessen](https://en.wikipedia.org/wiki/Andreessen_Horowitz) and [Ben Horowitz](https://en.wikipedia.org/wiki/Andreessen_Horowitz) (1)\n- **Headquarters:** Menlo Park, California (1)\n- **Assets Under Management:** Approximately $90 billion as of January 2026 (1)\n- **Etymology:** The \"16\" represents the number of letters between the 'A' in Andreessen and the 'z' in Horowitz (1).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andreessen_Horowitz",
+   "https://en.wikipedia.org/wiki/Thiel_Capital",
+   "https://en.wikipedia.org/wiki/Sand_Hill_Road"
+  ]
+ },
+ {
+  "id": "yc-slack",
+  "run": 2,
+  "grade": "e2638278e8234766",
+  "seconds": 7.9,
+  "text": "# Y Combinator\n_Startup accelerator · Technology venture capital firm_\n**In this context:** A major achievement for the founders in this Slack channel, indicating they have been accepted into a highly competitive startup program.\n\n[Y Combinator](https://en.wikipedia.org/wiki/Y_Combinator) (YC) is a premier [American startup accelerator](https://en.wikipedia.org/wiki/Startup_accelerator) that provides seed funding, mentorship, and access to an elite network of founders. Getting into a \"batch\" means the company has been selected for a specific cohort-based program.\n\n- **Function:** Provides money, advice, and access to a vast [network of technologists](https://en.wikipedia.org/wiki/Y_Combinator).\n- **Notable Alumni:** Includes companies like [Airbnb](https://en.wikipedia.org/wiki/Y_Combinator), [Stripe](https://en.wikipedia.org/wiki/Y_Combinator), Coinbase, and OpenAI.\n- **Scale:** Has invested in over 6,000 companies with a portfolio market cap exceeding $1.6 trillion.\n- **Structure:** Operates in \"batches\" (cohorts); while traditionally twice a year, they have expanded to four batches per year as of Fall 2024.\n- **HQ:** San Francisco, California.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Y_Combinator",
+   "https://en.wikipedia.org/wiki/List_of_Y_Combinator_startups",
+   "https://en.wikipedia.org/wiki/Startup_accelerator"
+  ]
+ },
+ {
+  "id": "hampi-safari",
+  "run": 2,
+  "grade": "f92f06d54f6a18b5",
+  "seconds": 6.4,
+  "text": "# Hampi\n_Place · UNESCO World Heritage site in Karnataka, India_\n\nYou are likely looking for information on this historic destination as you plan or document a trip from Bengaluru. Hampi is famous for the vast, boulder-strewn ruins of the [Vijayanagara Empire](https://en.wikipedia.org/wiki/Vijayanagara), which served as its capital from 1336 to 1565.\n\n- **Location:** Vijayanagara district, Karnataka, India, along the [Tungabhadra River](https://en.wikipedia.org/wiki/Hampi).\n- **Key Attractions:** The [Virupaksha Temple](https://en.wikipedia.org/wiki/Hampi), an active religious center, and the broader Group of Monuments at Hampi.\n- **Historical Significance:** Once one of the world's largest and richest cities, it was a major hub for trade with Persia and Portugal.\n- **Status:** Designated as a [UNESCO World Heritage Site](https://en.wikipedia.org/wiki/Hampi) due to its archaeological importance.\n- **Say it:** HUM-pee",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hampi",
+   "https://en.wikipedia.org/wiki/Hampi_(town)",
+   "https://en.wikipedia.org/wiki/Vijayanagara"
+  ]
+ },
+ {
+  "id": "georgia-country",
+  "run": 2,
+  "grade": "3392afb020528e72",
+  "seconds": 5.8,
+  "text": "# Georgia\n_Country · A nation located at the intersection of Eastern Europe and Western Asia_\n\nSince you are planning a trip involving hiking in Svaneti and visiting Tbilisi, you are likely looking for weather conditions or travel advice for this region during October. October is considered a shoulder season in Georgia, offering mild temperatures and fewer crowds, though mountain weather can be unpredictable.\n\n- **Best for:** Hiking in the Caucasus mountains and exploring cultural sites in Tbilisi.\n- **Weather (October):** Mild and pleasant in cities like Tbilisi, but can be cold or snowy in high-altitude areas like Svaneti.\n- **Landscape:** Diverse, ranging from subtropical coasts to the high peaks of the Greater Caucasus.\n- **Visa/Entry:** Many nationalities enjoy visa-free entry for tourism; check current requirements for your specific passport.",
+  "sources": []
+ },
+ {
+  "id": "shimokita-notes",
+  "run": 2,
+  "grade": "2c071d8f7849c821",
+  "seconds": 5.3,
+  "text": "# Shimokitazawa\n_Neighborhood · Trendy district in Tokyo known for vintage culture_\n\nA popular destination for your Sunday plans, offering a dense concentration of second-hand clothing stores, independent cafes, and small theaters. It has a relaxed, bohemian atmosphere compared to the busier hubs like Shibuya or Shinjuku.\n\n- **Vibe:** Hip, youthful, and laid-back with narrow streets and a \"subculture\" feel.\n- **Activities:** Thrifting for unique fashion, visiting specialty coffee shops, and enjoying live music at small venues.\n- **Location:** Situated in the Setagaya ward, easily accessible via the Odakyu Line or Keio Inokashira Line.\n- **Best for:** People looking to avoid major tourist crowds and enjoy a more local, creative Tokyo experience.",
+  "sources": []
+ },
+ {
+  "id": "katz-chrome",
+  "run": 2,
+  "grade": "c03c9d368125503b",
+  "seconds": 5.9,
+  "text": "# Katz's Delicatessen\n_Restaurant · Iconic Jewish deli in Manhattan_\n\n**In this context:** A dining destination for your planned Saturday in Manhattan, specifically for their famous pastrami.\n\nThis historic Lower East Side institution is world-renowned for its [pastrami on rye](https://en.wikipedia.org/wiki/Katz%27s_Delicatessen), which many consider among the best in New York City. While inspired by Ashkenazi Jewish cuisine, note that it is [not kosher](https://en.wikipedia.org/wiki/Katz%27s_Delicatessen).\n\n- **Address:** [205 East Houston Street](https://en.wikipedia.org/wiki/Katz%27s_Delicatessen), New York, NY\n- **Cuisine:** Jewish deli (specializing in pastrami and corned beef)\n- **Neighborhood:** Lower East Side, Manhattan\n- **Notable Fact:** Ranked as the [number one deli](https://en.wikipedia.org/wiki/Katz%27s_Delicatessen) in NYC by Zagat\n- **Ratings:** Zagat 4.5/5",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Katz%27s_Delicatessen",
+   "https://en.wikipedia.org/wiki/List_of_Ashkenazi_Jewish_restaurants",
+   "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
+  ]
+ },
+ {
+  "id": "visionpro-mail",
+  "run": 2,
+  "grade": "c6f71b6a9b46f53b",
+  "seconds": 6.0,
+  "text": "# Apple Vision Pro\n_Product · Spatial computer headset_\n\n**In this context:** The hardware being considered for purchase by IT to set up a demo room.\n\nThe [Apple Vision Pro](https://en.wikipedia.org/wiki/Apple_Vision_Pro) is a head-worn \"spatial computer\" that uses 3D tracking and camera passthrough to blend digital media with your physical surroundings. It relies on eye tracking, hand gestures, and voice commands for navigation rather than traditional controllers.\n\n- **Operating System:** Runs [visionOS](https://en.wikipedia.org/wiki/VisionOS), a mixed-reality system derived from iPadOS frameworks.\n- **Key Features:** Uses augmented reality (AR) to integrate digital windows into the real world.\n- **Hardware:** Powered by [Apple silicon](https://en.wikipedia.org/wiki/Apple_M5) (with M5 chips announced for newer models).\n- **Interaction:** Controlled via motion gestures, eye tracking, and speech recognition.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Apple_Vision_Pro",
+   "https://en.wikipedia.org/wiki/VisionOS",
+   "https://en.wikipedia.org/wiki/Apple_M5"
+  ]
+ },
+ {
+  "id": "figma-slack",
+  "run": 2,
+  "grade": "3fdb44b6865bc536",
+  "seconds": 5.6,
+  "text": "# Figma\n_Software · Collaborative interface design tool_\n\n**In this context:** The platform where you need to upload or share the new onboarding mockups requested in your Slack channel.\n\n[Figma](https://en.wikipedia.org/wiki/Figma) is a [web-based application](https://en.wikipedia.org/wiki/Figma) used for [user interface (UI) design](https://en.wikipedia.org/wiki/Figma), prototyping, and collaborative graphic work. It allows multiple team members to edit the same design file simultaneously in real-time.\n\n- **Primary Use:** Designing mobile apps, websites, and illustrations.\n- **Key Feature:** Real-time collaboration for multiple users editing one file.\n- **Technology:** Uses WebGL and WebAssembly for hardware-accelerated vector rendering.\n- **User Base:** Approximately 13 million users as of 2025.\n- **Founders:** Dylan Field and Evan Wallace.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Figma",
+   "https://en.wikipedia.org/wiki/Adobe_Inc.",
+   "https://en.wikipedia.org/wiki/National_Design_Studio"
+  ]
+ },
+ {
+  "id": "llama-chat",
+  "run": 2,
+  "grade": "fbcf8c36132266ce",
+  "seconds": 8.6,
+  "text": "# Llama\n_Large Language Model · A family of open-weights AI models developed by Meta_\n\n**In this context:** The model being fine-tuned on support tickets to improve the quality and accuracy of automated customer service responses.\n\nLlama is a series of [large language models](https://en.wikipedia.org/wiki/Large_language_model) (LLMs) created by [Meta AI](https://en.wikipedia.org/wiki/Llama_(language_model)) that serve as powerful foundations for various AI applications. By \"fine-tuning\" it on specific data like support tickets, the team is specializing the model's knowledge to better handle their unique queries.\n\n- **Developer:** [Meta AI](https://en.wikipedia.org/wiki/Llama_(language_model)) (formerly Facebook).\n- **Model Versions:** Ranges from early versions to the latest [Llama 4](https://en.wikipedia.org/wiki/Llama_(language_model)), released in April 2025.\n- **Key Feature:** Often released as [open-weights](https://en.wikipedia.org/wiki/Large_language_model) models, allowing developers to run them locally or customize them.\n- **Inference Tools:** Commonly used with libraries like llama.cpp for efficient local execution on consumer hardware.\n- **Scale:** Models vary significantly in size, from 1 billion to 2 trillion parameters.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Llama_(language_model)",
+   "https://en.wikipedia.org/wiki/Llama.cpp",
+   "https://en.wikipedia.org/wiki/Large_language_model"
+  ]
+ },
+ {
+  "id": "brettonwoods-pdf",
+  "run": 2,
+  "grade": "b90043f2054f1067",
+  "seconds": 8.5,
+  "text": "# Bretton Woods\n_Monetary System · Post-WWII international financial order_\n\n**In this context:** The historical system described in your document where global currencies were tied to the US dollar, which was itself backed by gold.\n\nEstablished at a [1944 conference](https://en.wikipedia.org/wiki/Bretton_Woods_Conference) in New Hampshire, this system created the first negotiated rules for international commercial and financial relations among independent states. It aimed to prevent competitive devaluations and foster global economic cooperation through fixed exchange rates.\n\n- **Core Mechanism:** Countries guaranteed their currency's convertibility into [U.S. dollars](https://en.wikipedia.org/wiki/Bretton_Woods_system), while the dollar was convertible to [gold bullion](https://en.wikipedia.org/wiki/Bretton_Woods_system) for central banks.\n- **Key Institutions:** Led to the creation of the [International Monetary Fund (IMF)](https://en.wikipedia.org/wiki/Bretton_Woods_Conference) and the World Bank.\n- **Duration:** Operated from the 1944 agreement until the [Jamaica Accords in 1976](https://en.wikipedia.org/wiki/Bretton_Woods_system).\n- **Purpose:** To provide stability for international trade and manage balance of payments deficits through regulated exchange rates.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bretton_Woods_Conference",
+   "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+   "https://en.wikipedia.org/wiki/International_monetary_system"
+  ]
+ },
+ {
+  "id": "ashes-chat",
+  "run": 2,
+  "grade": "334bdfaec003982a",
+  "seconds": 7.7,
+  "text": "# The Ashes\n_Cricket Series · A historic Test cricket rivalry between England and Australia_\n\n**In this context:** The trophy/title England is currently fighting to win in their ongoing series against Australia.\n\nThe Ashes is a biennial [Test cricket series](https://en.wikipedia.org/wiki/The_Ashes) played between England and Australia, originating from a satirical 1882 obituary claiming English cricket had died and its [ashes](https://en.wikipedia.org/wiki/The_Ashes) were being taken to Australia.\n\n- **Format:** A series of [Test matches](https://en.wikipedia.org/wiki/The_Ashes), typically consisting of five matches since 1998.\n- **Current Status:** [Australia](https://en.wikipedia.org/wiki/The_Ashes) are the current holders, having won or drawn every series since 2017–18.\n- **Recent Result:** In the most recent 2025–26 series, Australia won 4–1 to retain the title.\n- **Symbolism:** While not an official trophy, teams often celebrate with replicas of a [tiny urn](https://en.wikipedia.org/wiki/The_Ashes) representing the mythical ashes of a cricket bail.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ashes_series",
+   "https://en.wikipedia.org/wiki/The_Ashes",
+   "https://en.wikipedia.org/wiki/List_of_Ashes_series"
+  ]
+ },
+ {
+  "id": "piranesi-safari",
+  "run": 2,
+  "grade": "708ac099c6ade3cf",
+  "seconds": 5.4,
+  "text": "# Piranesi\n_Book · A speculative fiction novel by Susanna Clarke_\n\n**In this context:** Your next book club selection, described as a short and atmospheric read.\n\nWritten as a series of journal entries, the story follows a man living in [the House](https://en.wikipedia.org/wiki/Piranesi_(novel)), an infinite labyrinthine structure filled with statues and rising tides. It is highly acclaimed for its unique world-building and mystery.\n\n- **Author:** [Susanna Clarke](https://en.wikipedia.org/wiki/Susanna_Clarke)\n- **Genre:** Speculative fiction / Fantasy\n- **Key Awards:** Won the [2021 Women's Prize for Fiction](https://en.wikipedia.org/wiki/Piranesi_(novel)) and nominated for a Hugo Award.\n- **Publication Year:** 2020\n- **Themes:** Memory, isolation, and the relationship between humanity and an overwhelming environment.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piranesi_(novel)",
+   "https://en.wikipedia.org/wiki/Susanna_Clarke",
+   "https://en.wikipedia.org/wiki/Giovanni_Battista_Piranesi"
+  ]
+ },
+ {
+  "id": "paper-pdf",
+  "run": 2,
+  "grade": "1bbdfe377c43385b",
+  "seconds": 13.4,
+  "text": "# Attention Is All You Need\n_Research Paper · The seminal paper that introduced the Transformer architecture_\n\nThis foundational paper proposed the Transformer model, which relies entirely on attention mechanisms instead of recurrence or convolutions to process sequences. It serves as the architectural basis for nearly all modern large language models, including GPT and BERT.\n\n- **Core Innovation:** The introduction of the Self-Attention mechanism, allowing the model to weight the importance of different words in a sequence regardless of their distance.\n- **Architecture:** A novel encoder-decoder structure that enables significantly more parallelization during training compared to previous RNN or LSTM models.\n- **Authors:** Ashish Vaswani and colleagues from Google Brain and Google Research.\n- **Impact:** It revolutionized natural language processing (NLP) by providing a more scalable and efficient way to handle long-range dependencies in text.",
+  "sources": []
+ },
+ {
+  "id": "ebitda-numbers",
+  "run": 2,
+  "grade": "7a2d12f6d1091ee5",
+  "seconds": 11.5,
+  "text": "# EBITDA\n_Concept · Financial metric for operating profitability_\n\n**In this context:** You are reviewing Q3 performance, where an 18% margin indicates how much profit the company generates from its core operations before accounting for non-operating expenses.\n\nEBITDA stands for **Earnings Before Interest, Taxes, Depreciation, and Amortization**. It is used to evaluate a company's [operating performance](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization) by stripping out the effects of financing decisions, government obligations, and accounting treatments of assets.\n\n- **Meaning:** A measure of [profitability](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization) from core business operations only.\n- **Components:** It excludes interest payments, tax expenses, and non-cash charges like [depreciation and amortization](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization).\n- **Purpose:** Helps compare companies with different capital structures or tax environments.\n- **Note:** It is not a [GAAP](https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization) standard, so the SEC requires reconciliation to net income in US filings.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization",
+   "https://en.wikipedia.org/wiki/Outline_of_finance",
+   "https://en.wikipedia.org/wiki/List_of_business_and_finance_abbreviations"
+  ]
+ },
+ {
+  "id": "sigsegv-terminal",
+  "run": 2,
+  "grade": "a3bf01525f97dd58",
+  "seconds": 7.3,
+  "text": "# SIGSEGV\n_Concept · Segmentation Fault signal_\n\n**In this context:** Your `./render` program crashed because it tried to access a memory location that it is not allowed to reach.\n\nA **SIGSEGV** (Segmentation Violation) is a signal sent by the [operating system](https://en.wikipedia.org/wiki/Operating_system) to a process when it attempts to access a memory address that is invalid, such as dereferencing a null pointer or writing to read-only memory. This is often referred to as a \"segmentation fault.\"\n\n- **Meaning:** An [interrupt](https://en.wikipedia.org/wiki/Interrupt) triggered by the hardware/OS indicating a fatal memory error.\n- **Common Causes:** Dereferencing `NULL` pointers, buffer overflows, or accessing out-of-bounds array indices.\n- **The Error Message:** The \"(Address boundary error)\" text confirms your code attempted to cross into an unauthorized memory segment.\n- **Debugging Tip:** Use a debugger like `gdb` or `lldb` to find the exact line of code where the invalid access occurs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interrupt",
+   "https://en.wikipedia.org/wiki/Operating_system",
+   "https://en.wikipedia.org/wiki/Linux_kernel"
+  ]
+ },
+ {
+  "id": "passage-fed",
+  "run": 2,
+  "grade": "d3245f9899b70043",
+  "seconds": 6.9,
+  "text": "# Federal Reserve Interest Rate Decision\n_Economic Concept · Summary of central bank monetary policy signaling_\n\nThis sentence describes a recent decision by the [Federal Reserve](https://en.wikipedia.org/wiki/Kevin_Warsh) to maintain current interest rates while providing guidance that they intend to lower them twice in the future, as indicated by their projections.\n\n- **The Fed:** The [Federal Reserve](https://en.wikipedia.org/wiki/Kevin_Warsh), the central bank of the United States, which manages monetary policy to influence the economy.\n- **Held rates steady:** A decision to keep the federal funds rate at its current level rather than increasing or decreasing it during the most recent meeting.\n- **Signalled two cuts:** Forward guidance suggesting that the central bank expects to reduce interest rates on two occasions in the near future.\n- **Dot plot:** A chart released quarterly by the [Federal Open Market Committee (FOMC)](https://en.wikipedia.org/wiki/Kevin_Warsh) that shows each official's individual projection for where interest rates should be over the next few years.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kevin_Warsh",
+   "https://en.wikipedia.org/wiki/Gretchen_Whitmer_kidnapping_plot",
+   "https://en.wikipedia.org/wiki/Bank_of_Korea"
+  ]
+ },
+ {
+  "id": "llm-metrics",
+  "run": 2,
+  "grade": "c2c345a393f76b0f",
+  "seconds": 4.8,
+  "text": "# LLM Serving Metrics\n_Concepts · Performance indicators for Large Language Model inference_\n\nThese metrics define how quickly and efficiently an LLM generates text, moving from the initial prompt to a continuous stream of tokens. Tuning them involves balancing user experience (latency) against system efficiency (capacity).\n\n- **TTFT (Time to First Token):** The duration between sending a request and receiving the very first token; it is the primary driver of perceived user responsiveness.\n- **TPOT (Time Per Output Token):** The average time taken to generate each subsequent token after the first, determining the \"reading speed\" or smoothness of the text stream.\n- **Throughput:** The total number of tokens or requests a system can process in a given timeframe, representing the overall system capacity.",
+  "sources": []
+ },
+ {
+  "id": "pic-boarding",
+  "run": 2,
+  "grade": "b41e95b262249ff2",
+  "seconds": 4.2,
+  "text": "# LHR\n_Airport Code · IATA identifier for London Heathrow Airport_\n\nLHR is the unique three-letter code used by the [International Air Transport Association (IATA)](https://en.wikipedia.org/wiki/IATA_airport_code) to identify [Heathrow Airport](https://en.wikipedia.org/wiki/LHR_(disambiguation)) in England, UK. It is commonly seen on baggage tags and flight itineraries to designate the departure or arrival location.\n\n- **Full Name:** [London Heathrow Airport](https://en.wikipedia.org/wiki/LHR_(disambiguation))\n- **Location:** [Hillingdon, London, United Kingdom](https://en.wikipedia.org/wiki/LHR_(disambiguation))\n- **Code Type:** [IATA airport code](https://en.wikipedia.org/wiki/IATA_airport_code), a three-letter geocode used for airline operations and passenger information.\n- **Context:** In your flight details (LHR $\\rightarrow$ JFK), it indicates you are departing from Heathrow and flying to John F. Kennedy International Airport in New York.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/ICAO_airport_code",
+   "https://en.wikipedia.org/wiki/LHR_(disambiguation)",
+   "https://en.wikipedia.org/wiki/IATA_airport_code"
+  ]
+ },
+ {
+  "id": "pic-grocery",
+  "run": 2,
+  "grade": "8d68c4f0d5e84635",
+  "seconds": 5.4,
+  "text": "# Gochujang\n_Condiment · Korean fermented red chili paste_\n\nYou are likely looking for this to complete your grocery list for a Korean recipe. It is a savory, sweet, and spicy paste used as a base for stews, marinades, and sauces.\n\n- **Flavor profile:** A complex blend of [savory, sweet, and spicy](https://en.wikipedia.org/wiki/Gochujang) flavors.\n- **Key ingredients:** Made from [gochugaru](https://en.wikipedia.org/wiki/Gochujang) (red chili powder), glutinous rice, fermented soybean powder, barley malt, and salt.\n- **Common uses:** Frequently used to season [stews (jjigae)](https://en.wikipedia.org/wiki/Jjigae), as a dipping sauce, or as a seasoning in various Korean dishes.\n- **Classification:** It belongs to the category of [jang](https://en.wikipedia.org/wiki/Jang_(food)), which are fermented Korean sauces.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gochujang",
+   "https://en.wikipedia.org/wiki/Jang_(food)",
+   "https://en.wikipedia.org/wiki/Jjigae"
+  ]
+ },
+ {
+  "id": "oppenheimer-chat",
+  "run": 2,
+  "grade": "3ad40aac77868dae",
+  "seconds": 6.6,
+  "text": "# Oppenheimer\n_Film · Biographical drama directed by Christopher Nolan_\n\nYou are likely looking for details about this 2023 film as you plan a movie night ahead of an Oscars party. It tells the story of J. Robert Oppenheimer and his role in developing the first nuclear weapons.\n\n- **Director:** [Christopher Nolan](https://en.wikipedia.org/wiki/Oppenheimer_(film))\n- **Starring:** [Cillian Murphy](https://en.wikipedia.org/wiki/Oppenheimer_(film)) as J. Robert Oppenheimer\n- **Plot:** Dramatizes the life of the theoretical physicist, his leadership at [Los Alamos Laboratory](https://en.wikipedia.org/wiki/Oppenheimer_(film)), and his 1954 security hearing\n- **Awards:** Won [Best Original Score](https://en.wikipedia.org/wiki/Oppenheimer_(soundtrack)) at the 96th Academy Awards\n- **Based on:** The biography *American Prometheus* by Kai Bird and Martin J. Sherwin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+   "https://en.wikipedia.org/wiki/Joshua_Oppenheimer",
+   "https://en.wikipedia.org/wiki/Oppenheimer_(soundtrack)"
+  ]
+ },
+ {
+  "id": "idempotent-github",
+  "run": 2,
+  "grade": "c5aac69d43777369",
+  "seconds": 6.6,
+  "text": "# Idempotent\n_Concept · An operation that can be applied multiple times without changing the result beyond the initial application_\n\n**In this context:** Ensuring that if a webhook is sent twice due to a retry, the system recognizes it has already processed the request and avoids performing the action (like charging a customer) a second time.\n\n- **Definition:** A property where an operation can be executed repeatedly with the [same result](https://en.wikipedia.org/wiki/Idempotence) as if it were only performed once ([1](https://en.wikipedia.org/wiki/Idempotence)).\n- **In API design:** Often implemented using [idempotency keys](https://en.wikipedia.org/wiki/Idempotence); the server stores a unique identifier for a request to detect and ignore duplicates.\n- **Why it matters here:** In billing systems, [retrying a failed request](https://en.wikipedia.org/wiki/Idempotence) without idempotency can lead to \"double-dipping,\" where a user is charged multiple times for a single transaction.\n- **Mathematical origin:** Derived from the Latin *idem* (same) and *potens* (power), referring to elements that remain invariant when raised to a power ([1](https://en.wikipedia.org/wiki/Idempotence)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Idempotence",
+   "https://en.wikipedia.org/wiki/Pipeline_(computing)",
+   "https://en.wikipedia.org/wiki/Semiring"
+  ]
+ },
+ {
+  "id": "forcemajeure-pdf",
+  "run": 2,
+  "grade": "cf5e4b97d17462d5",
+  "seconds": 8.2,
+  "text": "# Force Majeure\n_Legal Concept · A clause excusing contractual obligations due to extraordinary events_\n\n**In this context:** This clause in your Master Services Agreement protects both parties from liability if unforeseen, uncontrollable events (like the fire or flood mentioned) prevent them from fulfilling their duties.\n\nA [force majeure](https://en.wikipedia.org/wiki/Force_majeure) clause essentially frees parties from liability when an extraordinary circumstance beyond their control prevents contract fulfillment. Rather than canceling the agreement entirely, these clauses often [suspend performance](https://en.wikipedia.org/wiki/Force_majeure) for the duration of the event.\n- **Definition:** Literally \"superior force,\" it covers events like [war, natural disasters, or epidemics](https://en.wikipedia.org/wiki/Force_majeure).\n- **Scope:** It typically excludes any issues caused by a party's own [negligence or malfeasance](https://en.wikipedia.org/wiki/Force_majeure).\n- **Distinction:** While often including \"acts of God,\" these are legally distinct from the specific clause itself.\n- **Comparison:** Unlike a [hardship clause](https://en.wikipedia.org/wiki/Hardship_clause), which addresses events that make performance excessively burdensome, force majeure focuses on events that make performance impossible.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Force_majeure",
+   "https://en.wikipedia.org/wiki/Hardship_clause",
+   "https://en.wikipedia.org/wiki/Contract"
+  ]
+ },
+ {
+  "id": "pr-code",
+  "run": 2,
+  "grade": "18b3ee5d322d5f99",
+  "seconds": 6.5,
+  "text": "# PR\n_Concept · Pull Request_\n\n**In this context:** A request for a teammate to review code changes related to an authentication fix before the daily team meeting.\n\nA **pull request** is a method used in software development to propose changes to a codebase, allowing others to review the code and discuss improvements before it is merged into the main project. It is a core part of the [fork and pull model](https://en.wikipedia.org/wiki/Fork_and_pull_model) used by platforms like GitHub.\n\n- **Purpose:** To facilitate [code review](https://en.wikipedia.org/wiki/Version_control), discussion, and quality control of new features or bug fixes.\n- **Workflow:** A developer pushes changes to a branch and then submits a request for an integrator to \"pull\" those changes into the official repository.\n- **Contextual Note:** The user is asking for a review of an \"**auth fix**\" (authentication fix) before \"**standup**\" (a short daily status meeting).\n- **Related Tools:** Commonly used with [version control systems](https://en.wikipedia.org/wiki/Version_control) like [Git](https://en.wikipedia.org/wiki/Distributed_version_control).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Distributed_version_control",
+   "https://en.wikipedia.org/wiki/Version_control",
+   "https://en.wikipedia.org/wiki/Fork_and_pull_model"
+  ]
+ }
+]

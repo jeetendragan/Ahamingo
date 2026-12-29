@@ -6,6 +6,9 @@ What the cases are and how they're graded is in the [benchmark's README](../READ
 | Run | App | Model | Search | Judge | Answers | Right | Facts | False details | Found nothing | Full card |
 |---|---|---|---|---|---|---|---|---|---|---|
 | [2026-12-28-backup-search-yahoo](2026-12-28-backup-search-yahoo/run.json) | 1.0.1 | gemma4:26b | Yahoo only | gemma4:26b | 147 (49 cases) | 95% | 79% | 6 | 0 | 6.4 s |
+| [2026-12-28-1.0.3-yahoo](2026-12-28-1.0.3-yahoo/run.json) | 1.0.3 | gemma4:26b | Yahoo only | gemma4:26b | 150 (50 cases) | 93% | 79% | 0 | 0 | 7.2 s |
+| [2026-12-28-1.0.3-wikipedia](2026-12-28-1.0.3-wikipedia/run.json) | 1.0.3 (before its last change) | gemma4:26b | Wikipedia only | gemma4:26b | 147 (49 cases) | 93% | 81% | - | 8 | 6.0 s |
+| [2026-12-28-1.0.1-yahoo](2026-12-28-1.0.1-yahoo/run.json) | 1.0.1 | gemma4:26b | Yahoo only | gemma4:26b | 150 (50 cases) | 93% | 77% | 8 | 0 | 7.0 s |
 | [2026-12-27-backup-search-wikipedia](2026-12-27-backup-search-wikipedia/run.json) | 1.0.1 | gemma4:26b | Wikipedia only | gemma4:26b | 147 (49 cases) | 94% | 82% | 4 | 8 | 6.6 s |
 | [2026-12-13-qwen3-vl-8b](2026-12-13-qwen3-vl-8b/run.json) | before 1.0 | qwen3-vl:8b | Web (SearXNG) | cli:sonnet | 53 (53 cases) | 87% | 79% | 14 | 0 | 9.2 s |
 | [2026-12-13-qwen3-vl-4b](2026-12-13-qwen3-vl-4b/run.json) | before 1.0 | qwen3-vl:4b | Web (SearXNG) | cli:sonnet | 53 (53 cases) | 79% | 73% | 20 | 0 | 7.5 s |
