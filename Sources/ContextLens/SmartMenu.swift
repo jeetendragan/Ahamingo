@@ -2,8 +2,8 @@ import AppKit
 import SwiftUI
 
 // The one-shortcut menu: a small panel by the pointer (or by the selection, when there is one) with the few
-// things you most likely want to do. It opens with nothing highlighted and nothing ever runs by itself (auto-selecting
-// the first option confused people): ↓ or Tab highlights the first, Return runs only a highlighted row. Guesses: SmartActions.swift.
+// things you most likely want to do. It opens with the first row highlighted, so Return runs it, but nothing ever runs by
+// itself (no countdown, no auto-run). Guesses: SmartActions.swift.
 
 @MainActor
 final class SmartMenuModel: ObservableObject {
@@ -16,8 +16,8 @@ final class SmartMenuModel: ObservableObject {
 
     let cues: SmartCues
     @Published private(set) var rows: [Row]
-    /// -1: nothing highlighted, which is how the menu opens.
-    @Published var highlighted = -1
+    /// The menu opens on the first row; while untouched it stays on the first row as the model reorders them.
+    @Published var highlighted = 0
     @Published var draft = ""
     /// The model is still thinking about the order.
     @Published private(set) var thinking = false
@@ -65,7 +65,7 @@ final class SmartMenuModel: ObservableObject {
     func move(_ d: Int) {
         guard !rows.isEmpty else { return }
         touched = true
-        highlighted = highlighted < 0 ? (d > 0 ? 0 : rows.count - 1) : (highlighted + d + rows.count) % rows.count
+        highlighted = (highlighted + d + rows.count) % rows.count
     }
 
     func hover(_ i: Int) {
@@ -79,7 +79,7 @@ final class SmartMenuModel: ObservableObject {
         run?(rows[i].action, nil)
     }
 
-    /// Return: the typed words, else the highlighted row; with neither, nothing.
+    /// Return: the typed words, else the highlighted row.
     func submit() {
         let t = draft.trimmed
         if t.isEmpty { return pick(highlighted) }

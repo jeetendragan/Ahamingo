@@ -61,24 +61,25 @@ import Testing
 }
 
 @MainActor @Suite struct SmartMenuPickTests {
-    /// Nothing is chosen for you. The menu opens with nothing highlighted and Return alone does nothing.
-    @Test func opensWithNothingHighlightedAndReturnWaits() {
+    /// The first row is highlighted when the menu opens (Return runs it), and stays the first row while the model
+    /// reorders an untouched menu. Nothing runs until Return or a pick.
+    @Test func opensOnTheFirstRowAndReturnRunsIt() {
         let vm = SmartMenuModel(cues: SmartCues(), actions: [.explain, .summarizeView], earlier: nil)
         var ran: SmartAction?
         vm.run = { a, _ in ran = a }
+        #expect(vm.highlighted == 0)
         vm.apply(SmartVerdict(order: ["sum_view", "explain"]), by: "test")
-        #expect(vm.highlighted == -1)
-        vm.submit()
         #expect(ran == nil)
-        vm.move(1)
         #expect(vm.highlighted == 0)
         vm.submit()
         #expect(ran == .summarizeView)
     }
 
-    @Test func upFromNothingGoesToTheLast() {
+    @Test func upFromTheFirstGoesToTheLast() {
         let vm = SmartMenuModel(cues: SmartCues(), actions: [.explain, .summarizeView, .ask], earlier: nil)
         vm.move(-1)
         #expect(vm.highlighted == 2)
+        vm.move(1)
+        #expect(vm.highlighted == 0)
     }
 }
