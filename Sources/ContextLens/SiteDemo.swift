@@ -128,6 +128,8 @@ enum SiteDemo {
                 if which.contains("lookup") { try await lookup(dir, a[i + 2]) }
                 if which.contains("link") { try await link(dir) }
                 if which.contains("fact") { try await fact(dir, a[i + 2]) }
+                if which.contains("claim") { try await claim(dir, a[i + 2]) }
+                if which.contains("term") { try await term(dir, a[i + 2]) }
                 if which.contains("sum") { try await sum(dir) }
                 if which.contains("cite") { try await cite(dir) }
                 if which.contains("picture") { try await picture(dir, a[i + 2]) }
@@ -142,7 +144,7 @@ enum SiteDemo {
     /// Notices that depend on where and when you read (Wikipedia picks some by city) stay out of the picture.
     private static let tidy = "document.querySelectorAll('#siteNotice,#centralNotice,.cn-fundraising,.vector-sitenotice-container').forEach(e=>e.remove());"
 
-    static func page(_ url: URL, width: CGFloat, height: CGFloat, zoom: CGFloat = 1, find: String?, before: String = "") async throws -> Page {
+    static func page(_ url: URL, width: CGFloat, height: CGFloat, zoom: CGFloat = 1, find: String?, before: String = "", settle: Double = 0) async throws -> Page {
         let c = WKWebViewConfiguration()
         c.websiteDataStore = .nonPersistent()
         let web = WKWebView(frame: CGRect(x: 0, y: 0, width: width, height: height), configuration: c)
@@ -154,7 +156,7 @@ enum SiteDemo {
         for _ in 0..<150 where web.isLoading { try await Task.sleep(for: .milliseconds(100)) }
         try await Task.sleep(for: .seconds(2))
         _ = try? await web.evaluateJavaScript(tidy + before + ";0")
-        try await Task.sleep(for: .milliseconds(700))
+        try await Task.sleep(for: .seconds(0.7 + settle))
         let js = """
         const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), nodes = []; let all = '';
         while (w.nextNode()) { const n = w.currentNode; if (!n.parentElement.closest('script,style,noscript')) { nodes.push([n, all.length]); all += n.data } }
@@ -635,6 +637,75 @@ enum SiteDemo {
         stage.cardAt = CGPoint(x: 356, y: 80)
         stage.card = vm
         vm.begin(.ask(q), context: c, client: OllamaClient(model: model, webSearch: true))
+        await cam.answer(vm)
+        await cam.roll(4)
+        await cam.finish()
+    }
+
+    /// A public post on X, as anyone sees it signed out (X's own embed page), and whether what it says is true.
+    private static func claim(_ dir: URL, _ model: String) async throws {
+        let stage = Stage(), words = "A day on Venus is longer than a year on Venus"
+        let post = "https://x.com/UberFacts/status/1963357081710329870"
+        stage.page = try await page(URL(string: "https://platform.twitter.com/embed/Tweet.html?id=1963357081710329870&dnt=true")!,
+                                    width: size.width, height: size.height, find: words,
+                                    before: "document.body.style.cssText='width:350px;margin:70px 0 0 16px';"
+                                        + "document.querySelectorAll('img').forEach(i=>{i.loading='eager';i.decoding='sync'});"
+                                        + "setTimeout(()=>{document.title=[...document.images].map(i=>i.src+' '+i.complete+' '+i.naturalWidth+' '+getComputedStyle(i).opacity).join('|')},4000);", settle: 5)
+        guard let at = stage.page?.words.last else { return print("no words; the page reads:\n\(stage.page?.text ?? "")") }
+        var c = CapturedContext()
+        c.appName = "Safari"; c.windowTitle = "UberFacts on X"; c.url = post; c.selection = words
+        c.pageText = stage.page?.text
+        print("images: \(stage.page?.title ?? "")\npage text:\n\(c.pageText ?? "")\n")
+        let cam = try Camera(stage, dir, "claim")
+        await cam.roll(1)
+        await cam.move(to: CGPoint(x: at.maxX, y: at.midY))
+        stage.selected = true
+        await cam.roll(0.5)
+        stage.key = "⌘1"
+        await cam.roll(0.5)
+        let m = menu(c)
+        stage.menuAt = CGPoint(x: min(at.maxX + 14, 460), y: min(at.maxY + 10, 420))
+        stage.menu = m
+        await cam.roll(0.7)
+        stage.key = ""
+        await cam.type("Is this true?") { m.draft.append($0) }
+        await cam.roll(0.3)
+        await press("↩", cam)
+        let q = m.draft
+        stage.menu = nil
+        let vm = LensViewModel()
+        stage.cardAt = CGPoint(x: 374, y: 70)
+        stage.card = vm
+        vm.begin(.ask(q), context: c, client: OllamaClient(model: model, webSearch: true))
+        await cam.answer(vm)
+        await cam.roll(4)
+        await cam.finish()
+    }
+
+    /// Shorthand in a made-up team chat, explained for what it means there.
+    private static func term(_ dir: URL, _ model: String) async throws {
+        let stage = Stage(), word = "k8s"
+        stage.page = try await page(URL(fileURLWithPath: "Scripts/demo/chat.html"), width: size.width, height: size.height, find: word)
+        guard let at = stage.page?.words.first else { return print("no words") }
+        var c = CapturedContext()
+        c.appName = "Safari"; c.windowTitle = stage.page?.title; c.selection = word; c.pageText = stage.page?.text
+        c.hoveredSentence = "I'm moving the order page to k8s tonight, so it can add more copies of itself when a crowd shows up."
+        let cam = try Camera(stage, dir, "term")
+        await cam.roll(1)
+        await cam.move(to: CGPoint(x: at.midX, y: at.midY + 3))
+        stage.selected = true
+        await cam.roll(0.5)
+        stage.key = "⌘1"
+        await cam.roll(0.5)
+        stage.menuAt = CGPoint(x: at.maxX + 14, y: at.maxY + 10)
+        stage.menu = menu(c)
+        await cam.roll(0.9)
+        await press("↩", cam)
+        stage.menu = nil
+        let vm = LensViewModel()
+        stage.cardAt = CGPoint(x: 374, y: 70)
+        stage.card = vm
+        vm.begin(.explain, context: c, client: OllamaClient(model: model, webSearch: true))
         await cam.answer(vm)
         await cam.roll(4)
         await cam.finish()

@@ -16,6 +16,10 @@ _Select something, press ⌘1 and pick what you want. The answer opens in a card
 
 _Select a sum and press ⌘1. The answer is already there, and Return copies it._
 
+<img src="images/claim.jpg" width="600" alt="A post on X by UberFacts, with its words selected: A day on Venus is longer than a year on Venus. Beside it, Ahamingo's card answers the question Is this true? Yes: Venus takes about 243 Earth days to turn once and about 224.7 to orbit the Sun. Both numbers are links, and the sources are listed below.">
+
+_Not sure about a post? Select it and ask "Is this true?" The answer links the pages behind it._
+
 ## What it does
 
 - **Explain** the word under your pointer or the text you selected, using the page around it to get the right meaning.
