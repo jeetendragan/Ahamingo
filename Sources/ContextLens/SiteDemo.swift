@@ -3,10 +3,10 @@ import AVFoundation
 import SwiftUI
 import WebKit
 
-/// `ContextLens --site-demo <out folder> <local model> [lookup|link|fact|picture|cite …] [-personPhotos NO]`: films the website's demos without
+/// `ContextLens --site-demo <out folder> <local model> [lookup|link|fact|picture|cite|sum …] [-personPhotos NO]`: films the website's demos without
 /// using the screen, and exits. The menu, the cards and the answers are real (an open source model, no Claude); the pages are
 /// pictures of real ones, and the pointer, the key caps and the typing are staged. Waits are played faster, and say so.
-/// `cite` needs no model: it replays an answer saved from `picture`, and films the preview of its source as it really opens.
+/// `sum` needs no model: the app works sums out itself. `cite` needs none either: it replays an answer saved from `picture`, and films the preview of its source as it really opens.
 @MainActor
 enum SiteDemo {
     nonisolated static let size = CGSize(width: 800, height: 700)
@@ -32,6 +32,9 @@ enum SiteDemo {
         var onPreview: (URL, String) -> Void = { _, _ in }
         /// On a link the pointer is a hand, as in the app.
         @Published var hand = false
+        /// The app's small note by the pointer (TermHUD), and where it is.
+        @Published var note = ""
+        var noteAt = CGPoint.zero
         let state = WebState()
         let blank = WKWebView()
     }
@@ -86,6 +89,13 @@ enum SiteDemo {
                         .offset(x: stage.menuAt.x, y: stage.menuAt.y)
                         .id(ObjectIdentifier(m))
                 }
+                if !stage.note.isEmpty {
+                    Text(stage.note).font(.system(size: 12, weight: .medium))
+                        .padding(.horizontal, 10).padding(.vertical, 5)
+                        .background(Self.frosted, in: Capsule()).overlay(Capsule().strokeBorder(.quaternary))
+                        .shadow(color: .black.opacity(0.2), radius: 6, y: 2)
+                        .offset(x: stage.noteAt.x, y: stage.noteAt.y)
+                }
                 let cursor = stage.hand ? NSCursor.pointingHand : NSCursor.arrow
                 Image(nsImage: cursor.image)
                     .offset(x: stage.pointer.x - cursor.hotSpot.x, y: stage.pointer.y - cursor.hotSpot.y)
@@ -118,6 +128,7 @@ enum SiteDemo {
                 if which.contains("lookup") { try await lookup(dir, a[i + 2]) }
                 if which.contains("link") { try await link(dir) }
                 if which.contains("fact") { try await fact(dir, a[i + 2]) }
+                if which.contains("sum") { try await sum(dir) }
                 if which.contains("cite") { try await cite(dir) }
                 if which.contains("picture") { try await picture(dir, a[i + 2]) }
             } catch { print("error:", error.localizedDescription) }
@@ -179,9 +190,9 @@ enum SiteDemo {
         private let w: Int, h: Int, size: CGSize, dir: URL, name: String
         private var clock = 0.0, last = Date()
 
-        init(_ stage: Stage, _ dir: URL, _ name: String, size: CGSize = SiteDemo.size, bitRate: Int = 1_100_000) throws {
+        init(_ stage: Stage, _ dir: URL, _ name: String, size: CGSize = SiteDemo.size, bitRate: Int = 1_100_000, scale: CGFloat = 1.5) throws {
             self.stage = stage; self.dir = dir; self.name = name; self.size = size
-            w = Int(size.width * 1.5 / 2) * 2; h = Int(size.height * 1.5 / 2) * 2
+            w = Int(size.width * scale / 2) * 2; h = Int(size.height * scale / 2) * 2
             host = NSHostingView(rootView: Scene(stage: stage, size: size))
             host.frame = NSRect(origin: .zero, size: size)
             window = NSWindow(contentRect: host.frame, styleMask: [.borderless], backing: .buffered, defer: false)
@@ -518,7 +529,7 @@ enum SiteDemo {
         let looks = await looks(at: asked.0, title: asked.1, focus: vm.focus(for: asked.0), size: stage.previewSize)
         cam.cut()
 
-        let t0 = Date(), end = looks.last?.at ?? 0
+        let t0 = Date(), end = (looks.last?.at ?? 0) - 1   // held after that: the page's animated picture starts over with a blank
         while Date().timeIntervalSince(t0) < end {
             let t = Date().timeIntervalSince(t0)
             if let l = looks.last(where: { $0.at <= t }) ?? looks.first {
@@ -528,16 +539,70 @@ enum SiteDemo {
             cam.frame()
             try? await Task.sleep(for: .milliseconds(8))
         }
-        await cam.roll(1.2)
+        await cam.roll(2.2)
 
         // The still: the steps together, with the passage lit as it is right after the page opens.
-        if let lit = looks.last(where: { $0.at < end - 2.2 }) { stage.preview = lit.page }
+        if let lit = looks.last(where: { $0.at < end - 1.2 }) { stage.preview = lit.page }
         stage.menu = m
         await cam.roll(0)
         try await Task.sleep(for: .milliseconds(500))
         try cam.still("overview.png")
         stage.menu = nil
         try await Task.sleep(for: .milliseconds(300))
+        await cam.finish()
+    }
+
+    /// A sum in a note: its answer is the menu's first row, Return copies it, and it's pasted in.
+    private static func sum(_ dir: URL) async throws {
+        let stage = Stage(), note = URL(fileURLWithPath: "Scripts/demo/budget.html"), words = "12*189*3+860"
+        let size = CGSize(width: 600, height: 525)   // smaller than the others, so the menu reads well in the grid
+        stage.pointer = CGPoint(x: 420, y: 440)
+        guard let v = QuickMath.evaluate(words) else { return print("not a sum") }
+        let blank = try await page(note, width: size.width, height: size.height, find: words)
+        stage.page = blank
+        let pasted = try await page(note, width: size.width, height: size.height, find: nil,
+                                    before: "document.getElementById('answer').textContent=' \(QuickMath.format(v, grouping: false))';")
+        guard let at = stage.page?.words.first else { return print("no words") }
+        var c = CapturedContext()
+        c.appName = "TextEdit"; c.windowTitle = stage.page?.title; c.selection = words; c.pageText = stage.page?.text
+        let m = { let cues = SmartCues(c, bundle: "com.apple.TextEdit", editable: true)
+            return SmartMenuModel(cues: cues, actions: SmartGuess.candidates(cues).sorted { $0.score > $1.score }.prefix(6).map(\.action), earlier: nil) }()
+        print("menu \(m.rows.map(\.id)), first \(m.rows.first?.action.title(m.cues) ?? "-"), highlighted \(m.highlighted)")
+        let cam = try Camera(stage, dir, "sum", size: size, scale: 2)
+        await cam.roll(0.8)
+        await cam.move(to: CGPoint(x: at.maxX, y: at.midY))
+        stage.selected = true
+        await cam.roll(0.6)
+        stage.key = "⌘1"
+        await cam.roll(0.5)
+        stage.menuAt = CGPoint(x: at.maxX + 14, y: at.maxY + 10)
+        stage.menu = m
+        await cam.roll(0.8)
+        stage.key = ""
+        await cam.roll(1.4)
+        await press("↩", cam)
+        stage.menu = nil
+        stage.noteAt = CGPoint(x: stage.pointer.x + 14, y: stage.pointer.y + 14)
+        stage.note = "= \(QuickMath.format(v))  ·  copied"
+        await cam.roll(1.6)
+        stage.note = ""
+        await cam.move(to: CGPoint(x: at.maxX + 30, y: at.midY), 0.5)
+        stage.selected = false
+        await cam.roll(0.3)
+        stage.key = "⌘V"
+        await cam.roll(0.4)
+        stage.page = pasted
+        await cam.roll(0.6)
+        stage.key = ""
+        await cam.move(to: CGPoint(x: at.maxX + 150, y: at.maxY + 90), 0.6)
+        await cam.roll(2)
+        // The picture shown before it plays: the menu with the answer on top.
+        stage.page = blank
+        stage.selected = true
+        stage.menu = m
+        stage.pointer = CGPoint(x: at.maxX, y: at.midY)
+        try await Task.sleep(for: .milliseconds(300))
+        try cam.still("sum.png")
         await cam.finish()
     }
 

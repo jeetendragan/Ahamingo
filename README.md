@@ -10,7 +10,11 @@ Ahamingo is a menu bar app for the Mac. Point at a name, company, word or senten
 
 <img src="images/overview.png" alt="An article with the words EUV lithography selected. Below them, Ahamingo's menu offers to explain them, two suggested questions and a box to ask anything. Beside the article, a card explains the words, with links, sources and follow-up questions. The pointer rests on a linked source in the card, and its Wikipedia page is open to the right of the card, scrolled to the passage, which is highlighted in yellow.">
 
-_Select something, press ⌘1 and pick what you want. The answer opens in a card. Rest the pointer on a linked source, and its page opens beside the card with the passage highlighted for a moment. The steps are shown together here; [watch them one by one](https://jeetendragan.github.io/Ahamingo/#sources)._
+_Select something, press ⌘1 and pick what you want. The answer opens in a card. Rest the pointer on a linked source, and its page opens beside the card with the passage highlighted. The steps are shown together here; [watch them one by one](https://jeetendragan.github.io/Ahamingo/#sources)._
+
+<img src="images/sum.png" width="480" alt="A note about a team trip with the sum 12*189*3+860 selected. Ahamingo's menu is open below it, and its first option, already highlighted, is the answer: = 7,664.">
+
+_Select a sum and press ⌘1. The answer is already there, and Return copies it._
 
 ## What it does
 
